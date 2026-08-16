@@ -135,6 +135,9 @@ func players_combination() -> bool:
 func view_obstructed() -> bool:
 	for peerID in return_peers_in_radius():
 		var player: Player = GameManager.get_player_by_id(peerID)
+		if player.global_position.distance_to(self.global_position) > 40:
+			return true
+		
 		var boolArray: Array[bool] = []
 		
 		for marker: Marker3D in visuallyObscuredMarkers:

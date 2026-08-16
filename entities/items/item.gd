@@ -41,19 +41,20 @@ func _ready() -> void:
 
 
 func check_if_only_one():
-	if onlyThisAmtCanExist < 1:
+	if onlyThisAmtCanExist <= 0:
 		return
 	
 	var amtSeen: int = 0
-	for string: String in ItemManager.onlyOneArray:
-		if string == onlyOneString:
-			if amtSeen >= onlyThisAmtCanExist:
-				delete_item.rpc()
-				return
-			else:
-				ItemManager.onlyOneArray.append(onlyOneString)
-			
+	var array: Array[String] = ItemManager.certainAmtArray
+	
+	for str: String in array:
+		if str == onlyOneString:
 			amtSeen += 1
+	
+	if amtSeen >= onlyThisAmtCanExist:
+		delete_item.rpc(); return
+	
+	array.append(onlyOneString)
 
 
 func setup_item():

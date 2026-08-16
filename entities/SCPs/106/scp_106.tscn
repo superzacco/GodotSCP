@@ -137,7 +137,6 @@ path_height_offset = 0.5
 avoidance_enabled = true
 height = 1.5
 radius = 0.3
-debug_enabled = true
 
 [connection signal="body_entered" from="TeleportZone" to="." method="_on_teleportzone_body_entered"]
 [connection signal="area_exited" from="ChaseRadius" to="." method="_on_chase_radius_area_exited"]

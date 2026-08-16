@@ -65,7 +65,6 @@ transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -1.598
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6, 0.0458822, 4.1)
 
 [node name="Skeleton3D" parent="doors/KeycardDoor/door/Armature" index="0"]
-bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
 bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
 
 [node name="door2-col" parent="doors/KeycardDoor/door/Armature/Skeleton3D" index="0"]
@@ -91,7 +90,6 @@ keycardLevel = 2
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 4.7, -3.9514, 5.79098)
 
 [node name="Skeleton3D" parent="doors/locked/door/Armature" index="0"]
-bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
 bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
 
 [node name="door2-col" parent="doors/locked/door/Armature/Skeleton3D" index="0"]

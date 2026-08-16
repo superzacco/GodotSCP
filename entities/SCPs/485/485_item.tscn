@@ -15,9 +15,11 @@ size = Vector3(0.35, 0.1, 0.1)
 [node name="SCP485" node_paths=PackedStringArray("functionItem") instance=ExtResource("1_bisa4")]
 inventorySprite = ExtResource("2_rfcwx")
 inventoryName = "SCP-485"
-itemName = "item485s"
+itemName = "item485"
 equippable = true
 functionItem = NodePath("485")
+onlyThisAmtCanExist = 1
+onlyOneString = "scp_485"
 
 [node name="485" parent="." index="2" instance=ExtResource("2_xgiph")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
