@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bw6celucs6fjf" path="res://rooms/Models/LConStorage001.blend" id="1_6oiug"]
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_t0wr1"]
-[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://rooms/keycard_door.tscn" id="2_a7uwg"]
+[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="2_a7uwg"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="3_a7uwg"]
 [ext_resource type="PackedScene" uid="uid://clio6gtdcd1hb" path="res://rooms/Models/props/table.blend" id="4_ovpt2"]
 [ext_resource type="PackedScene" uid="uid://ces1beju6rp5e" path="res://rooms/Models/props/shelf01.blend" id="5_5bsik"]

@@ -3,6 +3,8 @@ class_name DoorButton
 
 signal activated
 
+@export var animationPlayer: AnimationPlayer
+
 @export var doorsToControl: Array[Door]
 @export var rejectionTxtNoKeycard: String = "You need a keycard to open this door."
 @export var rejectionText: String
@@ -27,6 +29,9 @@ func _ready() -> void:
 
 
 func on_pressed():
+	animationPlayer.stop()
+	animationPlayer.play("press")
+	
 	if wontOpen:
 		reject_open.rpc()
 		return
@@ -90,10 +95,6 @@ func get_keycard() -> Keycard:
 
 @rpc("reliable", "call_local", "any_peer")
 func reject_open():
-	if !equipped_item_is_keycard(): 
-		SignalBus.show_interaction_text.emit(rejectionTxtNoKeycard)
-		return
-	
 	$Fail.play()
 	if multiplayer.get_unique_id() == multiplayer.get_remote_sender_id():
 		if buttonType == ButtonTypes.BUTTON:
@@ -101,6 +102,11 @@ func reject_open():
 		else:
 			SignalBus.show_interaction_text.emit(rejectionTextKeycard)
 			GlobalPlayerVariables.inventory.clear_equip()
+	
+	if !equipped_item_is_keycard(): 
+		SignalBus.show_interaction_text.emit(rejectionTxtNoKeycard)
+		return
+	
 
 
 @rpc("reliable", "call_local", "any_peer")

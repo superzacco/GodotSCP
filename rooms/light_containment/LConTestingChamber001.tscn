@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_2jav0"]
 [ext_resource type="PackedScene" uid="uid://dukyu6qamdkkx" path="res://rooms/Models/LConHallTestingOffice001.blend" id="1_kh10s"]
-[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://rooms/keycard_door.tscn" id="2_xaxhs"]
-[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://rooms/door.tscn" id="3_xaxhs"]
+[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="2_xaxhs"]
+[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://entities/map/door.tscn" id="3_xaxhs"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="4_t6k5v"]
 [ext_resource type="PackedScene" uid="uid://bvvt0ft5h2acn" path="res://rooms/Models/props/bench.blend" id="5_rl33a"]
 [ext_resource type="PackedScene" uid="uid://ces1beju6rp5e" path="res://rooms/Models/props/shelf01.blend" id="6_ywymj"]

@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://c7rgmb2eiq6td"]
 
-[ext_resource type="Script" uid="uid://bim4xj0veqqml" path="res://rooms/button.gd" id="1_melfm"]
-[ext_resource type="PackedScene" uid="uid://ckpahc334cthm" path="res://rooms/Models/button.blend" id="2_82p41"]
+[ext_resource type="Script" uid="uid://bim4xj0veqqml" path="res://entities/map/button.gd" id="1_melfm"]
+[ext_resource type="PackedScene" uid="uid://c2yy0lel1wf46" path="res://rooms/Models/props/button.glb" id="2_nltal"]
 [ext_resource type="AudioStream" uid="uid://bubr0tua8g3a1" path="res://audio/interaction/button.ogg" id="3_aeum8"]
 [ext_resource type="AudioStream" uid="uid://c680a7ghpgxq5" path="res://audio/interaction/button_fail.ogg" id="4_s73s8"]
 
@@ -11,13 +11,16 @@ size = Vector3(0.25, 0.25, 0.03)
 [sub_resource type="BoxShape3D" id="BoxShape3D_aeum8"]
 size = Vector3(0.25, 0.4, 0.1)
 
-[node name="Button" type="StaticBody3D" groups=["button"]]
+[node name="Button" type="StaticBody3D" node_paths=PackedStringArray("animationPlayer") groups=["button"]]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_melfm")
+animationPlayer = NodePath("button2/AnimationPlayer")
 
-[node name="button" parent="." instance=ExtResource("2_82p41")]
-transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
+[node name="button2" parent="." instance=ExtResource("2_nltal")]
+
+[node name="button" parent="button2/Armature/Skeleton3D" index="0"]
+transform = Transform3D(0.85, 0, 0, 0, 0.85, -9.31323e-10, 0, -9.31323e-10, 0.85, 0, 0, -4.47035e-08)
 
 [node name="Area3D" type="Area3D" parent="." groups=["interactables"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -0.5)
@@ -43,3 +46,5 @@ bus = &"Sound Effects"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0018982, 0.0022583, 0)
 shape = SubResource("BoxShape3D_aeum8")
+
+[editable path="button2"]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=13 format=3 uid="uid://c5u47f2nm250v"]
 
-[ext_resource type="Script" uid="uid://b4hkt371bto7b" path="res://rooms/door.gd" id="1_k0b0q"]
+[ext_resource type="Script" uid="uid://b4hkt371bto7b" path="res://entities/map/door.gd" id="1_k0b0q"]
 [ext_resource type="AudioStream" uid="uid://sel20olb4ej" path="res://audio/door/ElevatorOpen0.ogg" id="2_32xy4"]
 [ext_resource type="AudioStream" uid="uid://b7wkd8xapcg75" path="res://audio/door/ElevatorOpen1.ogg" id="3_bd18s"]
 [ext_resource type="AudioStream" uid="uid://dsund5urlkjgj" path="res://audio/door/ElevatorOpen2.ogg" id="4_mb2mo"]
@@ -11,7 +11,7 @@
 [ext_resource type="AudioStream" uid="uid://bns07jalibbvv" path="res://audio/door/DoorOpen0.ogg" id="10_lhu1w"]
 [ext_resource type="AudioStream" uid="uid://6lqvdnc7dich" path="res://audio/door/DoorClose0.ogg" id="11_8w5a3"]
 [ext_resource type="AudioStream" uid="uid://cq3n6dw3jwkfx" path="res://audio/scps/173/DoorOpen173.ogg" id="12_48vdd"]
-[ext_resource type="PackedScene" uid="uid://3fj6oi00l83" path="res://rooms/elevator_button.tscn" id="12_k0b0q"]
+[ext_resource type="PackedScene" uid="uid://3fj6oi00l83" path="res://entities/map/elevator_button.tscn" id="12_k0b0q"]
 
 [node name="ElevatorDoor" type="StaticBody3D" node_paths=PackedStringArray("animationPlayer") groups=["door"]]
 collision_layer = 256

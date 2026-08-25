@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_fbxh1"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="4_0473f"]
 [ext_resource type="PackedScene" uid="uid://cltjlti2xfwbr" path="res://rooms/Models/EntCheckpointEntrance.blend" id="5_kauqb"]
-[ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://rooms/elevator.tscn" id="6_0473f"]
+[ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://entities/map/elevator.tscn" id="6_0473f"]
 [ext_resource type="PackedScene" uid="uid://dbjb5srvh6e8t" path="res://rooms/Models/props/barrier_3m.blend" id="6_q6vxc"]
 [ext_resource type="PackedScene" uid="uid://clh1jetdbvjpl" path="res://rooms/Models/props/metal_detector.blend" id="7_mlwdc"]
 [ext_resource type="PackedScene" uid="uid://c4c2v1tqbvhui" path="res://rooms/Models/big_door.blend" id="7_y3ee2"]

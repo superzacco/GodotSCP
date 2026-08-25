@@ -5,9 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_6g1yh"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="4_4l6kl"]
 [ext_resource type="PackedScene" uid="uid://bx83gcgcd87r3" path="res://rooms/Models/HCon049Elevators.blend" id="5_aj3ed"]
-[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://rooms/keycard_door.tscn" id="6_wx20m"]
-[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://rooms/door.tscn" id="7_4l6kl"]
-[ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://rooms/elevator.tscn" id="17_eqt2g"]
+[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="6_wx20m"]
+[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://entities/map/door.tscn" id="7_4l6kl"]
+[ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://entities/map/elevator.tscn" id="17_eqt2g"]
 
 [node name="HCon" type="Node3D"]
 script = ExtResource("1_aj3ed")

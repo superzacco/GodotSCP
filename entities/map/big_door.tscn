@@ -1,14 +1,14 @@
 [gd_scene load_steps=13 format=3 uid="uid://d12eugvcfftyc"]
 
 [ext_resource type="PackedScene" uid="uid://c4c2v1tqbvhui" path="res://rooms/Models/big_door.blend" id="1_ol6ec"]
-[ext_resource type="Script" uid="uid://b4hkt371bto7b" path="res://rooms/door.gd" id="2_oic51"]
+[ext_resource type="Script" uid="uid://b4hkt371bto7b" path="res://entities/map/door.gd" id="2_oic51"]
 [ext_resource type="AudioStream" uid="uid://cxwqfxlhtk2nt" path="res://audio/door/BigDoorOpen0.ogg" id="3_dxj0x"]
 [ext_resource type="AudioStream" uid="uid://c57fjv4406o4m" path="res://audio/door/BigDoorOpen1.ogg" id="4_yfkp1"]
 [ext_resource type="AudioStream" uid="uid://dhl6nvhuq6raa" path="res://audio/door/BigDoorOpen2.ogg" id="5_piuoq"]
 [ext_resource type="AudioStream" uid="uid://u03j184e6q2s" path="res://audio/door/BigDoorClose0.ogg" id="6_mkitg"]
 [ext_resource type="AudioStream" uid="uid://ds6pac2y5m33g" path="res://audio/door/BigDoorClose1.ogg" id="7_cwjtv"]
 [ext_resource type="AudioStream" uid="uid://bepwta6osrs4h" path="res://audio/door/BigDoorClose2.ogg" id="8_5v8jb"]
-[ext_resource type="PackedScene" uid="uid://43b63rsi0bu" path="res://rooms/keycardbutton.tscn" id="9_eb36k"]
+[ext_resource type="PackedScene" uid="uid://43b63rsi0bu" path="res://entities/map/keycardbutton.tscn" id="9_eb36k"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eb36k"]
 size = Vector3(1.747, 9, 0.568)

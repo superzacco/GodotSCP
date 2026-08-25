@@ -3,13 +3,13 @@
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_njtbk"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="2_xaeff"]
 [ext_resource type="PackedScene" uid="uid://bxxnvxr1if2hq" path="res://rooms/Models/SpawnRoom.blend" id="3_xaeff"]
-[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://rooms/door.tscn" id="4_aslt0"]
+[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://entities/map/door.tscn" id="4_aslt0"]
 [ext_resource type="Script" uid="uid://dbvbcm4dqb0jd" path="res://util/stfu_audioplayer.gd" id="5_25uhd"]
 [ext_resource type="AudioStream" uid="uid://c8qr46gac7r6u" path="res://audio/ambient/Alarm0.ogg" id="9_lcceb"]
 [ext_resource type="PackedScene" uid="uid://b5pov58cv2r8a" path="res://entities/items/papers/documents/173_document.tscn" id="10_25uhd"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="10_88tpj"]
 [ext_resource type="Script" uid="uid://bxrqgyl7v0k40" path="res://entities/map/173_trigger.gd" id="11_up3nw"]
-[ext_resource type="PackedScene" uid="uid://hbsdij7dutfn" path="res://rooms/celldoor.tscn" id="12_g0g5g"]
+[ext_resource type="PackedScene" uid="uid://hbsdij7dutfn" path="res://entities/map/celldoor.tscn" id="12_g0g5g"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_lcceb"]
 radius = 30.0

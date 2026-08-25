@@ -11,8 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://clio6gtdcd1hb" path="res://rooms/Models/props/table.blend" id="8_pp006"]
 [ext_resource type="PackedScene" uid="uid://bvvt0ft5h2acn" path="res://rooms/Models/props/bench.blend" id="9_avfiv"]
 [ext_resource type="PackedScene" uid="uid://bogo1qqfqjh7y" path="res://rooms/Models/props/filecabinet.blend" id="11_feel7"]
-[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://rooms/keycard_door.tscn" id="12_pp006"]
-[ext_resource type="PackedScene" uid="uid://gnt4w7c6am81" path="res://rooms/lever.tscn" id="13_avfiv"]
+[ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="12_pp006"]
+[ext_resource type="PackedScene" uid="uid://gnt4w7c6am81" path="res://entities/map/lever.tscn" id="13_avfiv"]
 [ext_resource type="Script" uid="uid://f7uakbpm57cu" path="res://rooms/light_containment/security_room.gd" id="13_feel7"]
 
 [node name="LConSecurityHall" type="Node3D" groups=["room"]]

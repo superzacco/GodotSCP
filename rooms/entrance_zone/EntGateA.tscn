@@ -6,8 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="4_uwywp"]
 [ext_resource type="PackedScene" uid="uid://c86ebxw0p7xqf" path="res://rooms/Models/EntGateA.blend" id="5_pyrb0"]
 [ext_resource type="PackedScene" uid="uid://c4c2v1tqbvhui" path="res://rooms/Models/big_door.blend" id="5_uwywp"]
-[ext_resource type="PackedScene" uid="uid://d12eugvcfftyc" path="res://rooms/big_door.tscn" id="6_sgrtb"]
-[ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://rooms/elevator.tscn" id="8_uwywp"]
+[ext_resource type="PackedScene" uid="uid://d12eugvcfftyc" path="res://entities/map/big_door.tscn" id="6_sgrtb"]
+[ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://entities/map/elevator.tscn" id="8_uwywp"]
 
 [node name="EntGateA" type="Node3D"]
 script = ExtResource("1_pyrb0")

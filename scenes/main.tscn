@@ -1,7 +1,7 @@
 [gd_scene load_steps=94 format=3 uid="uid://iyctvu16a6uw"]
 
 [ext_resource type="Script" uid="uid://cli3usb286dqn" path="res://levelgen/generate_level.gd" id="1_yc10j"]
-[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://rooms/door.tscn" id="2_jscy8"]
+[ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://entities/map/door.tscn" id="2_jscy8"]
 [ext_resource type="PackedScene" uid="uid://cx1ergchu2j1f" path="res://rooms/light_containment/spawnroom.tscn" id="3_pm3ni"]
 [ext_resource type="PackedScene" uid="uid://c0ltomxgby0du" path="res://rooms/checkpoint/LConToHconCheckpoint.tscn" id="4_fv21b"]
 [ext_resource type="PackedScene" uid="uid://dw3hwsiih5tal" path="res://rooms/light_containment/914_chamber.tscn" id="4_og1vs"]
@@ -86,7 +86,7 @@
 [ext_resource type="AudioStream" uid="uid://bkak1kdex6dsy" path="res://audio/scps/079/Broadcast7.ogg" id="61_ygd8o"]
 [ext_resource type="NavigationMesh" uid="uid://w5dww2pihs38" path="res://levelgen/navmesh.tres" id="70_ksmap"]
 [ext_resource type="PackedScene" uid="uid://dcowoxl70jkxy" path="res://entities/items/cards/keycard01.tscn" id="71_ygd8o"]
-[ext_resource type="PackedScene" uid="uid://djwk83tg7nipm" path="res://scenes/pocket_dimension.tscn" id="72_xrs0c"]
+[ext_resource type="PackedScene" uid="uid://djwk83tg7nipm" path="res://rooms/pocket_dimension.tscn" id="72_xrs0c"]
 [ext_resource type="PackedScene" uid="uid://bclsa0mrujt1x" path="res://entities/SCPs/106/scp_106.tscn" id="73_kjtvk"]
 [ext_resource type="Script" uid="uid://cjgxc8csbdga" path="res://scenes/items_node.gd" id="75_ygd8o"]
 [ext_resource type="PackedScene" uid="uid://6icr8b8e7lkb" path="res://entities/SCPs/096/scp_096.tscn" id="81_ndrjj"]
