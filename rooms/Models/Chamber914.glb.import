@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cr8gmnwn7mk7i"
+uid="uid://b5llf4raffa3q"
 path="res://.godot/imported/Chamber914.glb-b3d632f3e80c7a425d5107db1eaf44a6.scn"
 
 [deps]
@@ -41,6 +41,14 @@ _subresources={
 "ceilingtile": {
 "use_external/enabled": true,
 "use_external/path": "uid://b7uo56mwii1vn"
+},
+"glass": {
+"use_external/enabled": true,
+"use_external/path": ""
+},
+"white": {
+"use_external/enabled": true,
+"use_external/path": ""
 },
 "whitewallbottom": {
 "use_external/enabled": true,

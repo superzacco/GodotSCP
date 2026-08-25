@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bl0j4k75lmwdp"
+uid="uid://dbee8ygdtul5x"
 path="res://.godot/imported/door_lcon.glb-16b99e0080e238306def50da42373339.scn"
 
 [deps]
@@ -34,6 +34,10 @@ animation/import_rest_as_RESET=false
 import_script/path=""
 _subresources={
 "materials": {
+"Material.004": {
+"use_external/enabled": true,
+"use_external/path": ""
+},
 "door.001": {
 "use_external/enabled": true,
 "use_external/path": "uid://h7xmxtd7ufxv"

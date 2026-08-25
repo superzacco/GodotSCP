@@ -3,7 +3,7 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://bgj0fvlfxdile"
+uid="uid://rktwexj78l3s"
 path="res://.godot/imported/LConHall002.glb-1a029bebeb09cd1b92856bcc535ece86.scn"
 
 [deps]
@@ -45,13 +45,6 @@ _subresources={
 "Material.003": {
 "use_external/enabled": true,
 "use_external/path": "uid://c23fwuw7abcnw"
-}
-},
-"nodes": {
-"PATH:Concrete floor": {
-"generate/physics": true,
-"physics/layer": 3,
-"physics/mask": 3
 }
 }
 }

@@ -29,8 +29,9 @@ func _ready() -> void:
 
 
 func on_pressed():
-	animationPlayer.stop()
-	animationPlayer.play("press")
+	if animationPlayer:
+		animationPlayer.stop()
+		animationPlayer.play("press")
 	
 	if wontOpen:
 		reject_open.rpc()
@@ -99,14 +100,14 @@ func reject_open():
 	if multiplayer.get_unique_id() == multiplayer.get_remote_sender_id():
 		if buttonType == ButtonTypes.BUTTON:
 			SignalBus.show_interaction_text.emit(rejectionText)
-		else:
-			SignalBus.show_interaction_text.emit(rejectionTextKeycard)
-			GlobalPlayerVariables.inventory.clear_equip()
-	
-	if !equipped_item_is_keycard(): 
-		SignalBus.show_interaction_text.emit(rejectionTxtNoKeycard)
-		return
-	
+			return
+		elif buttonType == ButtonTypes.KEYCARD:
+			if equipped_item_is_keycard():
+				SignalBus.show_interaction_text.emit(rejectionTextKeycard)
+				GlobalPlayerVariables.inventory.clear_equip()
+			else:
+				SignalBus.show_interaction_text.emit(rejectionTxtNoKeycard)
+				return
 
 
 @rpc("reliable", "call_local", "any_peer")

@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://cprgdtnc3bad7"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_gpops"]
-[ext_resource type="PackedScene" uid="uid://b158b8qeksa6p" path="res://rooms/Models/LConBend001.blend" id="2_4w26r"]
+[ext_resource type="PackedScene" uid="uid://bixcyvr24grmt" path="res://rooms/Models/LConBend001.glb" id="2_sar2t"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_j8tdl"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_n5mrr"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_sar2t"]
@@ -9,8 +9,7 @@
 [node name="LConBend001" type="Node3D" groups=["room"]]
 script = ExtResource("1_gpops")
 
-[node name="LConBend001" parent="." instance=ExtResource("2_4w26r")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+[node name="LConBend002" parent="." instance=ExtResource("2_sar2t")]
 
 [node name="Points" type="Node3D" parent="."]
 
@@ -23,4 +22,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, -7.5)
 [node name="RoomArea" parent="." instance=ExtResource("4_n5mrr")]
 
 [node name="Light" parent="." instance=ExtResource("5_sar2t")]
-transform = Transform3D(0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, 0.707107, -0.5, 1.82444, -0.5)
+transform = Transform3D(0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, 0.707107, -0.5, 2.61698, -0.5)

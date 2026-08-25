@@ -1,7 +1,7 @@
 [gd_scene load_steps=13 format=3 uid="uid://ckpckhl646a40"]
 
 [ext_resource type="Script" uid="uid://byljttceuoaka" path="res://entities/SCPs/914.gd" id="1_tpx0i"]
-[ext_resource type="PackedScene" uid="uid://pfbor7xbbdjn" path="res://rooms/Models/914.blend" id="2_rw2e6"]
+[ext_resource type="PackedScene" uid="uid://c2eaev47bak2n" path="res://rooms/Models/914.glb" id="2_bqhuw"]
 [ext_resource type="Texture2D" uid="uid://bhdxr61b0sktg" path="res://entities/ui/914.png" id="3_rw2e6"]
 [ext_resource type="AudioStream" uid="uid://bubr0tua8g3a1" path="res://audio/interaction/button.ogg" id="9_5rrng"]
 [ext_resource type="AudioStream" uid="uid://fm2w87eck4xq" path="res://audio/scps/914/Refining.ogg" id="10_mjqu1"]
@@ -46,8 +46,8 @@ onetooneDict = Dictionary[String, String]({
 doorL = NodePath("InputChamber/DoorL")
 doorR = NodePath("OutputChamber/DoorR")
 refiningAudioPlayer = NodePath("Refining")
-knob = NodePath("914model/Knob")
-key = NodePath("914model/Key")
+knob = NodePath("914/Knob")
+key = NodePath("914/Key")
 turningKeyUI = NodePath("KeyUI/TextureRect")
 outputPoint = NodePath("OutputChamber/OutputPoint")
 
@@ -65,10 +65,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.11444, -1.5)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5)
 shape = SubResource("BoxShape3D_5rrng")
 
-[node name="914model" parent="." instance=ExtResource("2_rw2e6")]
-
-[node name="Key" parent="914model" index="2"]
-transform = Transform3D(1, 0, 0, 0, 2, 0, 0, 0, 2, 0, -0.1, -1.59416)
+[node name="914" parent="." instance=ExtResource("2_bqhuw")]
 
 [node name="KeyUI" type="Control" parent="."]
 layout_mode = 3
@@ -130,9 +127,35 @@ omni_range = 2.5
 omni_attenuation = 0.5
 
 [node name="DoorL" parent="InputChamber" instance=ExtResource("16_jjtnl")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.28688, -0.0480342, -0.648507)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.31178, -0.0480342, -0.648507)
 
-[node name="doorframe" parent="InputChamber/DoorL/door" index="1"]
+[node name="door2-col" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
+
+[node name="doorside_2" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
+
+[node name="door-col" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
+visible = false
+
+[node name="door" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D/door-col" index="0"]
+visible = false
+
+[node name="StaticBody3D" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D/door-col/door" index="0"]
+visible = false
+
+[node name="CollisionShape3D" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D/door-col/door/StaticBody3D" index="0"]
+visible = false
+
+[node name="doorside_1" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+visible = false
+
+[node name="doorside_1" parent="InputChamber/DoorL/door_lcon/Armature/Skeleton3D/doorside_1" index="0"]
+visible = false
+
+[node name="doorframe" parent="InputChamber/DoorL/door_lcon" index="1"]
 visible = false
 
 [node name="Button" parent="InputChamber/DoorL" index="1"]
@@ -165,7 +188,33 @@ omni_attenuation = 0.5
 [node name="DoorR" parent="OutputChamber" instance=ExtResource("16_jjtnl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.71312, -0.0480342, -0.648507)
 
-[node name="doorframe" parent="OutputChamber/DoorR/door" index="1"]
+[node name="door2-col" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
+
+[node name="doorside_2" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
+
+[node name="door-col" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
+visible = false
+
+[node name="door" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D/door-col" index="0"]
+visible = false
+
+[node name="StaticBody3D" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D/door-col/door" index="0"]
+visible = false
+
+[node name="CollisionShape3D" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D/door-col/door/StaticBody3D" index="0"]
+visible = false
+
+[node name="doorside_1" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+visible = false
+
+[node name="doorside_1" parent="OutputChamber/DoorR/door_lcon/Armature/Skeleton3D/doorside_1" index="0"]
+visible = false
+
+[node name="doorframe" parent="OutputChamber/DoorR/door_lcon" index="1"]
 visible = false
 
 [node name="Button" parent="OutputChamber/DoorR" index="1"]
@@ -200,8 +249,8 @@ shape = SubResource("SphereShape3D_bqhuw")
 [connection signal="body_entered" from="914Area" to="." method="_on_area_body_entered"]
 [connection signal="body_exited" from="914Area" to="." method="_on_area_body_exited"]
 
-[editable path="914model"]
+[editable path="914"]
 [editable path="InputChamber/DoorL"]
-[editable path="InputChamber/DoorL/door"]
+[editable path="InputChamber/DoorL/door_lcon"]
 [editable path="OutputChamber/DoorR"]
-[editable path="OutputChamber/DoorR/door"]
+[editable path="OutputChamber/DoorR/door_lcon"]

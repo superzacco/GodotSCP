@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://d2hyye36naqib"]
+
+[ext_resource type="Texture2D" uid="uid://d27mtjnaelsyu" path="res://rooms/Textures/dirtymetal.jpg" id="1_1wjui"]
+
+[resource]
+albedo_texture = ExtResource("1_1wjui")
+texture_filter = 5

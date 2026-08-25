@@ -4,3 +4,4 @@
 
 [resource]
 albedo_texture = ExtResource("1_rd12i")
+texture_filter = 5

@@ -1,0 +1,56 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://bixcyvr24grmt"
+path="res://.godot/imported/LConBend001.glb-2eba48b2d8198c15f4464445d23e6110.scn"
+
+[deps]
+
+source_file="res://rooms/Models/LConBend001.glb"
+dest_files=["res://.godot/imported/LConBend001.glb-2eba48b2d8198c15f4464445d23e6110.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"ceilin": {
+"use_external/enabled": true,
+"use_external/path": "uid://d2hyye36naqib"
+},
+"floor": {
+"use_external/enabled": true,
+"use_external/path": "uid://cd6by70xopuqp"
+},
+"top": {
+"use_external/enabled": true,
+"use_external/path": "uid://dl23msrr2ob31"
+},
+"wall": {
+"use_external/enabled": true,
+"use_external/path": "uid://du66fhqd4k44f"
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1
