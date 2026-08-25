@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://cd6by70xopuqp"]
+
+[ext_resource type="Texture2D" uid="uid://c7jrioc6taqrl" path="res://rooms/Textures/concretefloor.jpg" id="1_dyj1d"]
+[ext_resource type="Texture2D" uid="uid://daylvsuxav07e" path="res://rooms/Textures/normals/concrete_floor.png" id="2_nypa4"]
+
+[resource]
+albedo_texture = ExtResource("1_dyj1d")
+metallic_specular = 0.0
+normal_enabled = true
+normal_texture = ExtResource("2_nypa4")
+texture_filter = 5

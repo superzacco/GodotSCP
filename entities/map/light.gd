@@ -76,6 +76,7 @@ func start_flicker():
 	await $Animations.animation_finished
 	spotlight.light_energy = brightness
 	omnilight.light_energy = omniBrightness
+	sprite.transparency = 0.4
 
 
 func spark():

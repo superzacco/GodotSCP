@@ -2,6 +2,8 @@ extends CharacterBody3D
 
 @export var enabled: bool = false
 
+@export var timeBeforeRelocate: float
+
 @export var speed: float
 @export var agent: NavigationAgent3D
 
@@ -19,7 +21,6 @@ extends CharacterBody3D
 var playersState := {} # // playerID ---> {91829382 : {"visible": onScreen, "blinking": blinking}}
 var playersInRadius: Array[Player]
 var nearPlayer: bool = false
-var relocating: bool = false
 
 var playersInKillRange: Array[Player] = []
 var nearDoor: Door 
@@ -83,6 +84,7 @@ func process_server():
 	
 	nearPlayer = true if playersInRadius.size() > 0 else false
 	if (players_blinking() or !players_looking() or players_combination() or view_obstructed()) and nearPlayer:
+		print("rying move")
 		try_kill_players()
 		
 		agent.target_position = find_closest_player().global_position
@@ -178,19 +180,18 @@ func relocate(room: Room, playAmbiance: bool = false):
 
 func confirm_relocate():
 	print("close to player.")
-	relocating = false
 	relocateTimer.stop()
 
 
 
 @rpc("any_peer", "call_local", "reliable")
-func try_relocate(playAmbiance: bool = false):
+func try_relocate(playAmbiance := false, delay := true):
 	if !multiplayer.is_server():
 		return
 	
 	print("trying relocate (starting timer)...")
-	relocateTimer.start()
-	relocating = true
+	if delay: relocateTimer.start(20.0)
+	else: relocateTimer.start(1.0)
 	await relocateTimer.timeout
 	
 	if self.global_position.y < -200:
@@ -205,15 +206,17 @@ func try_relocate(playAmbiance: bool = false):
 	var roomPlyrDist: float = find_closest_player().global_position.distance_to(room.global_position)
 	
 	if !room.can173Spawn:
-		try_relocate()
+		print("173 cannot spawn in selected room!")
+		try_relocate(false, false)
 		return
 	if roomPlyrDist > tooFarFromPlayers or roomPlyrDist < tooCloseToPlayers:
 		print("too close or too far from players! dist: %s" % roomPlyrDist)
-		try_relocate()
+		if roomPlyrDist > tooFarFromPlayers:
+			try_relocate()
 		return
 	if nearbyRooms.size() <= 0:
 		print("no nearby rooms!")
-		try_relocate()
+		try_relocate(false, false)
 		return
 	
 	print("Found Room: %s! -- Distance: %sm" % [room.name, roomPlyrDist])

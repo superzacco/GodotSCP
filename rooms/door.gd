@@ -24,8 +24,10 @@ var opening: bool = false
 
 func _ready() -> void:
 	if !openOnSpawn: close()
-	await SignalBus.level_generation_finished
-	if !openOnSpawn: close()
+	
+	if !Engine.is_editor_hint():
+		await SignalBus.level_generation_finished
+		if !openOnSpawn: close()
 	
 	if multiplayer.is_server():
 		if ZFunc.randInPercent(4) and closableBy079 == true:

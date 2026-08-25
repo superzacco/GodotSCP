@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://c23fwuw7abcnw"]
+
+[ext_resource type="Texture2D" uid="uid://cjj35pr2xvihj" path="res://rooms/Textures/whitewall1.png" id="1_5bg28"]
+[ext_resource type="Texture2D" uid="uid://d1j0uouc3j33k" path="res://rooms/Textures/normals/whitewall1_specular.png" id="2_fqk7q"]
+
+[resource]
+albedo_texture = ExtResource("1_5bg28")
+normal_enabled = true
+normal_texture = ExtResource("2_fqk7q")
+heightmap_scale = 16.0
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_flip_tangent = true
+texture_filter = 5

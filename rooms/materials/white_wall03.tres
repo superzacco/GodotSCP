@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://du66fhqd4k44f"]
+
+[ext_resource type="Texture2D" uid="uid://boqjxot1t0rvq" path="res://rooms/Textures/whitewall.jpg" id="1_4qt2l"]
+[ext_resource type="Texture2D" uid="uid://cnk60ojjmvdck" path="res://rooms/Textures/normals/whitewall4_specular.png" id="2_veli2"]
+
+[resource]
+albedo_texture = ExtResource("1_4qt2l")
+normal_enabled = true
+normal_scale = 0.1
+normal_texture = ExtResource("2_veli2")
+texture_filter = 5

@@ -89,10 +89,10 @@ tracks/3/path = NodePath("LightGlowSprite:transparency")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.162805, 0.166667, 0.42222, 0.433333, 1.18615, 1.19331, 1.21667, 1.55632, 1.57968, 1.75851, 1.78187, 1.87557, 1.89893, 2.5),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.162805, 0.166667, 0.42222, 0.433333, 1.18615, 1.19331, 1.21667, 1.55632, 1.57968, 1.75851, 1.78187, 1.87557, 1.89893, 2.43333, 2.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [0.0, 0.9, 0.0, 0.9, 0.0, 0.0, 0.9, 0.0, 0.9, 0.0, 0.9, 0.0, 0.9, 0.0, 0.0]
+"values": [0.0, 0.9, 0.0, 0.9, 0.0, 0.0, 0.9, 0.0, 0.9, 0.0, 0.9, 0.0, 0.9, 0.0, 0.0, 0.4]
 }
 
 [sub_resource type="Animation" id="Animation_hxvnp"]
@@ -143,10 +143,10 @@ tracks/3/path = NodePath("LightGlowSprite:transparency")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0.266667, 0.290026, 1.2823, 1.29561, 1.31896, 2.09904),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0.266667, 0.290026, 1.2823, 1.29561, 1.31896, 2, 2.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [0.9, 0.0, 0.0, 0.9, 0.0, 0.0]
+"values": [0.9, 0.0, 0.0, 0.9, 0.0, 0.0, 0.4]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_s3vq8"]
@@ -169,7 +169,7 @@ flickerSounds = Array[AudioStream]([ExtResource("2_hxvnp"), ExtResource("3_a1pd1
 
 [node name="LightGlowSprite" type="Sprite3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0624244, 0)
-transparency = 0.4
+transparency = 0.26373
 cast_shadow = 0
 pixel_size = 0.004
 billboard = 1

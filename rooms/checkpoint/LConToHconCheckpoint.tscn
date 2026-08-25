@@ -75,21 +75,17 @@ keycardLevel = 3
 [node name="Door" parent="Checkpoint/doors" instance=ExtResource("5_jal28")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.00417, 0.0426216, 0.00045833)
 
-[node name="Skeleton3D" parent="Checkpoint/doors/Door/door/Armature" index="0"]
-bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
-bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
-
-[node name="door2-col" parent="Checkpoint/doors/Door/door/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
-
-[node name="doorside_2" parent="Checkpoint/doors/Door/door/Armature/Skeleton3D" index="1"]
-transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
-
-[node name="door-col" parent="Checkpoint/doors/Door/door/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
-
-[node name="doorside_1" parent="Checkpoint/doors/Door/door/Armature/Skeleton3D" index="3"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+[node name="door" parent="Checkpoint/doors/Door" index="0"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 0
+auto_translate_mode = 0
+editor_description = ""
+script = null
 
 [node name="Button" parent="Checkpoint/doors/Door" index="1"]
 visible = false
@@ -108,21 +104,17 @@ shape = SubResource("SphereShape3D_i7sdm")
 [node name="Door2" parent="Checkpoint/doors" instance=ExtResource("5_jal28")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.40961, 0.0426216, 0.000458717)
 
-[node name="Skeleton3D" parent="Checkpoint/doors/Door2/door/Armature" index="0"]
-bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
-bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
-
-[node name="door2-col" parent="Checkpoint/doors/Door2/door/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
-
-[node name="doorside_2" parent="Checkpoint/doors/Door2/door/Armature/Skeleton3D" index="1"]
-transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
-
-[node name="door-col" parent="Checkpoint/doors/Door2/door/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
-
-[node name="doorside_1" parent="Checkpoint/doors/Door2/door/Armature/Skeleton3D" index="3"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+[node name="door" parent="Checkpoint/doors/Door2" index="0"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 0
+auto_translate_mode = 0
+editor_description = ""
+script = null
 
 [node name="Button" parent="Checkpoint/doors/Door2" index="1"]
 visible = false
@@ -236,6 +228,18 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.5, 
 [node name="BigDoor" parent="Doors" instance=ExtResource("10_jal28")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 2.71676, 0.359164, 3.51056)
 
+[node name="big_door" parent="Doors/BigDoor" index="0"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 0
+auto_translate_mode = 0
+editor_description = ""
+script = null
+
 [node name="Keycardbutton2" parent="Doors/BigDoor" index="1"]
 visible = false
 disabled = true
@@ -247,14 +251,50 @@ disabled = true
 [node name="code_door" parent="Doors" instance=ExtResource("12_46p4f")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -6.50219, 0.0591895, -5.10343)
 
+[node name="door" parent="Doors/code_door" index="0"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 0
+auto_translate_mode = 0
+editor_description = ""
+script = null
+
 [node name="codeKeypad2" parent="Doors/code_door" index="1"]
 disabled = true
 
-[node name="ButtonsCamera" parent="Doors/code_door/codeKeypad" index="0"]
+[node name="ButtonsCamera" parent="Doors/code_door/codeKeypad" index="12"]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, -0.1, -0.212778)
+
+[node name="code_button" parent="Doors/code_door/codeKeypad" index="13"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 0
+auto_translate_mode = 0
+editor_description = ""
+script = null
 
 [node name="code_door2" parent="Doors" instance=ExtResource("12_46p4f")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8022, 0.0591895, 0.796565)
+
+[node name="door" parent="Doors/code_door2" index="0"]
+_import_path = NodePath("")
+unique_name_in_owner = false
+process_mode = 0
+process_priority = 0
+process_physics_priority = 0
+process_thread_group = 0
+physics_interpolation_mode = 0
+auto_translate_mode = 0
+editor_description = ""
+script = null
 
 [node name="codeKeypad2" parent="Doors/code_door2" index="1"]
 disabled = true
@@ -289,15 +329,9 @@ lockAfterActivating = true
 [editable path="Checkpoint/Light5"]
 [editable path="Checkpoint/Light6"]
 [editable path="Checkpoint/doors/Door"]
-[editable path="Checkpoint/doors/Door/door"]
 [editable path="Checkpoint/doors/Door2"]
-[editable path="Checkpoint/doors/Door2/door"]
 [editable path="Doors/BigDoor"]
-[editable path="Doors/BigDoor/big_door"]
 [editable path="Doors/code_door"]
-[editable path="Doors/code_door/door"]
 [editable path="Doors/code_door/codeKeypad"]
-[editable path="Doors/code_door/codeKeypad/code_button"]
 [editable path="Doors/code_door2"]
-[editable path="Doors/code_door2/door"]
 [editable path="Doors/big_door"]
