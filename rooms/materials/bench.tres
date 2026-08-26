@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://b442vka84xjnk"]
+
+[ext_resource type="Texture2D" uid="uid://xxqjr7f4w30y" path="res://rooms/Textures/bed-table.jpg" id="1_s11gf"]
+
+[resource]
+albedo_texture = ExtResource("1_s11gf")
+texture_filter = 5

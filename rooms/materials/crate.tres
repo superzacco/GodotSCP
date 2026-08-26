@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://d1h7tr5ceftl5"]
+
+[ext_resource type="Texture2D" uid="uid://beqdoovxg7l76" path="res://rooms/Textures/crtbev.jpg" id="1_donyw"]
+
+[resource]
+albedo_texture = ExtResource("1_donyw")
+texture_filter = 5

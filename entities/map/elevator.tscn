@@ -1,8 +1,8 @@
 [gd_scene load_steps=8 format=3 uid="uid://tph0uqe2gh5r"]
 
 [ext_resource type="Script" uid="uid://ct7di6l642pov" path="res://entities/map/elevator.gd" id="1_1x1si"]
-[ext_resource type="PackedScene" uid="uid://b0rcj7g0kr06u" path="res://rooms/Models/elevator.blend" id="1_wg4in"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="2_1x1si"]
+[ext_resource type="PackedScene" uid="uid://dj1vuc2kv7jy3" path="res://rooms/Models/elevator.glb" id="2_dfm51"]
 [ext_resource type="AudioStream" uid="uid://cik7f01ysnkka" path="res://audio/rooms/elevator/Beep.ogg" id="2_jdirr"]
 [ext_resource type="AudioStream" uid="uid://dphoe5gy2ucy3" path="res://audio/rooms/elevator/Moving.ogg" id="3_tl7px"]
 [ext_resource type="PackedScene" uid="uid://c5u47f2nm250v" path="res://entities/map/elevator_door.tscn" id="6_tl7px"]
@@ -17,7 +17,7 @@ door = NodePath("Door")
 beepPlayer = NodePath("Beep")
 movingPlayer = NodePath("Moving")
 
-[node name="elevator" parent="." instance=ExtResource("1_wg4in")]
+[node name="elevator2" parent="." instance=ExtResource("2_dfm51")]
 
 [node name="Light" parent="." instance=ExtResource("2_1x1si")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 2.28071, -0.9)
@@ -37,11 +37,11 @@ volume_db = -12.0
 [node name="Door" parent="." instance=ExtResource("6_tl7px")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.1)
 
-[node name="doorside2-col" parent="Door/elevator_door/Armature/Skeleton3D" index="0"]
-transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 1.5, -1.19209e-07, 0)
+[node name="doorside2-col" parent="Door/elevator_door2/Armature/Skeleton3D" index="0"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 1.5, -5.96046e-08, 0)
 
-[node name="doorside1-col" parent="Door/elevator_door/Armature/Skeleton3D" index="1"]
-transform = Transform3D(-7.54979e-08, -1, 7.10543e-15, -1, 7.54979e-08, -1.50996e-07, 1.50996e-07, -7.10543e-15, -1, 1.5, 0.0105998, 0)
+[node name="doorside1-col" parent="Door/elevator_door2/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-7.54979e-08, -1, 7.10543e-15, -1, 7.54979e-08, -1.50996e-07, 1.50996e-07, -7.10543e-15, -1, 1.5, 0.0105997, 0)
 
 [node name="Button" parent="Door" index="4" node_paths=PackedStringArray("extraToControl")]
 extraToControl = NodePath("../..")
@@ -62,4 +62,4 @@ shape = SubResource("BoxShape3D_r3h82")
 [connection signal="body_exited" from="InsideArea" to="." method="_on_inside_area_body_exited"]
 
 [editable path="Door"]
-[editable path="Door/elevator_door"]
+[editable path="Door/elevator_door2"]

@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://byf4byblbixrw"]
+
+[ext_resource type="Texture2D" uid="uid://do7pgnrt3a21s" path="res://rooms/Textures/tilefloor.jpg" id="1_xktea"]
+[ext_resource type="Texture2D" uid="uid://dwxfe4m4ufdp0" path="res://rooms/Textures/normals/tile_floor.png" id="2_yv6s1"]
+
+[resource]
+albedo_texture = ExtResource("1_xktea")
+metallic_specular = 0.0
+normal_enabled = true
+normal_texture = ExtResource("2_yv6s1")
+texture_filter = 5

@@ -44,11 +44,15 @@ _subresources={
 },
 "glass": {
 "use_external/enabled": true,
-"use_external/path": ""
+"use_external/path": "uid://ffk81ujvyxy0"
+},
+"metal": {
+"use_external/enabled": true,
+"use_external/path": "uid://d2hyye36naqib"
 },
 "white": {
 "use_external/enabled": true,
-"use_external/path": ""
+"use_external/path": "uid://pguvw301x06s"
 },
 "whitewallbottom": {
 "use_external/enabled": true,
@@ -61,6 +65,23 @@ _subresources={
 "whitewalltopbottom": {
 "use_external/enabled": true,
 "use_external/path": "uid://du66fhqd4k44f"
+}
+},
+"nodes": {
+"PATH:Fence": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:platform": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:room": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
 }
 }
 }

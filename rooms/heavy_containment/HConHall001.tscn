@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://7ro1b7portdx"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_gqq0d"]
-[ext_resource type="PackedScene" uid="uid://dxjipil7bow4j" path="res://rooms/Models/HConHall001.blend" id="1_p2jl8"]
+[ext_resource type="PackedScene" uid="uid://cmdprqkoflavb" path="res://rooms/Models/HConHall001.glb" id="2_gqq0d"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="2_ry6i8"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_rsmk2"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="4_g2e56"]
@@ -9,7 +9,7 @@
 [node name="HConHall001" type="Node3D"]
 script = ExtResource("1_gqq0d")
 
-[node name="HConHall001" parent="." instance=ExtResource("1_p2jl8")]
+[node name="HConHall002" parent="." instance=ExtResource("2_gqq0d")]
 
 [node name="Points" type="Node3D" parent="."]
 
@@ -22,9 +22,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, -7.5)
 [node name="RoomArea" parent="." instance=ExtResource("3_rsmk2")]
 
 [node name="Light" parent="." instance=ExtResource("4_g2e56")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.84131, 4)
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 1.49539, 0.94131, 4)
 brightness = 0.75
 
 [node name="Light2" parent="." instance=ExtResource("4_g2e56")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.84131, -4)
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 1.49539, 0.94131, -4)
+brightness = 0.75
+
+[node name="Light3" parent="." instance=ExtResource("4_g2e56")]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -1.49323, 0.94131, 4)
+brightness = 0.75
+
+[node name="Light4" parent="." instance=ExtResource("4_g2e56")]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -1.49323, 0.94131, -4)
 brightness = 0.75

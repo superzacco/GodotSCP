@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://ffk81ujvyxy0"]
+
+[ext_resource type="Texture2D" uid="uid://brqu0vgegdyi4" path="res://rooms/Textures/glass.png" id="1_i7ep3"]
+
+[resource]
+transparency = 1
+blend_mode = 4
+albedo_texture = ExtResource("1_i7ep3")
+metallic_specular = 0.0

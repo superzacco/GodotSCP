@@ -7,7 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://u03j184e6q2s" path="res://audio/door/BigDoorClose0.ogg" id="6_mkitg"]
 [ext_resource type="AudioStream" uid="uid://ds6pac2y5m33g" path="res://audio/door/BigDoorClose1.ogg" id="7_cwjtv"]
 [ext_resource type="AudioStream" uid="uid://bepwta6osrs4h" path="res://audio/door/BigDoorClose2.ogg" id="8_5v8jb"]
-[ext_resource type="PackedScene" uid="uid://va0omytowcev" path="res://rooms/Models/big_door.glb" id="8_dxn5x"]
+[ext_resource type="PackedScene" uid="uid://va0omytowcev" path="res://rooms/Models/props/big_door.glb" id="8_dxn5x"]
 [ext_resource type="PackedScene" uid="uid://43b63rsi0bu" path="res://entities/map/keycardbutton.tscn" id="9_eb36k"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eb36k"]

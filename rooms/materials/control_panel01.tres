@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cgy2er57ade18"]
+
+[ext_resource type="Texture2D" uid="uid://korgdqdmj5y6" path="res://rooms/Textures/controlpanel.jpg" id="1_15o6e"]
+
+[resource]
+albedo_texture = ExtResource("1_15o6e")
+texture_filter = 5

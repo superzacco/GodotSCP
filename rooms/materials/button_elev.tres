@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cn2v6j5wve0cp"]
+
+[ext_resource type="Texture2D" uid="uid://hs1hirdkjxqh" path="res://rooms/Textures/buttonelevator.png" id="1_egnpd"]
+
+[resource]
+albedo_texture = ExtResource("1_egnpd")

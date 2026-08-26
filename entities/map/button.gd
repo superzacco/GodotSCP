@@ -97,17 +97,19 @@ func get_keycard() -> Keycard:
 @rpc("reliable", "call_local", "any_peer")
 func reject_open():
 	$Fail.play()
-	if multiplayer.get_unique_id() == multiplayer.get_remote_sender_id():
-		if buttonType == ButtonTypes.BUTTON:
-			SignalBus.show_interaction_text.emit(rejectionText)
+	if multiplayer.get_unique_id() != multiplayer.get_remote_sender_id():
+		return
+	
+	if buttonType == ButtonTypes.BUTTON:
+		SignalBus.show_interaction_text.emit(rejectionText)
+		return
+	elif buttonType == ButtonTypes.KEYCARD:
+		if equipped_item_is_keycard():
+			SignalBus.show_interaction_text.emit(rejectionTextKeycard)
+			GlobalPlayerVariables.inventory.clear_equip()
+		else:
+			SignalBus.show_interaction_text.emit(rejectionTxtNoKeycard)
 			return
-		elif buttonType == ButtonTypes.KEYCARD:
-			if equipped_item_is_keycard():
-				SignalBus.show_interaction_text.emit(rejectionTextKeycard)
-				GlobalPlayerVariables.inventory.clear_equip()
-			else:
-				SignalBus.show_interaction_text.emit(rejectionTxtNoKeycard)
-				return
 
 
 @rpc("reliable", "call_local", "any_peer")

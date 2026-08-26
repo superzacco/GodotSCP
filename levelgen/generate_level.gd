@@ -572,8 +572,10 @@ func room_replacer(necessaryRoomArray: Array, replacableRoomArray: Array):
 	for i in necessaryRoomArray.size():
 		var roomToReplceIdx: int = mapRNG.randi_range(0, replacableRoomArray.size()-1)
 		if roomToReplceIdx == -1 or replacableRoomArray.size() == 0:
-			printerr("Missing some necessary rooms! There are more required rooms than there were replacable rooms. %s was not placed" % necessaryRoomArray[i])
-			push_error("Missing some necessary rooms! There are more required rooms than there were replacable rooms. %s was not placed" % necessaryRoomArray[i])
+			var errorStr := "Missing some necessary rooms! There are more required rooms than there were replacable rooms. %s was not placed" % necessaryRoomArray[i]
+			Commands.console.println(errorStr, Commands.errorColor)
+			printerr(errorStr)
+			push_error(errorStr)
 			break
 		
 		var replacedRoom: Node3D = replacableRoomArray[roomToReplceIdx]

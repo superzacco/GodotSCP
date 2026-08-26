@@ -7,7 +7,7 @@
 [ext_resource type="AudioStream" uid="uid://dqlnhcil2dsdb" path="res://audio/door/ElevatorClose0.ogg" id="5_351km"]
 [ext_resource type="AudioStream" uid="uid://botuq87hxxeoo" path="res://audio/door/ElevatorClose1.ogg" id="6_shu0q"]
 [ext_resource type="AudioStream" uid="uid://byjtps1lpig5x" path="res://audio/door/ElevatorClose2.ogg" id="7_5xeaa"]
-[ext_resource type="PackedScene" uid="uid://bs2qtqqjjeb8k" path="res://rooms/Models/elevator_door.blend" id="8_ql406"]
+[ext_resource type="PackedScene" uid="uid://bkdx7mrq3i8fg" path="res://rooms/Models/props/elevator_door.glb" id="8_d6s0s"]
 [ext_resource type="AudioStream" uid="uid://bns07jalibbvv" path="res://audio/door/DoorOpen0.ogg" id="10_lhu1w"]
 [ext_resource type="AudioStream" uid="uid://6lqvdnc7dich" path="res://audio/door/DoorClose0.ogg" id="11_8w5a3"]
 [ext_resource type="AudioStream" uid="uid://cq3n6dw3jwkfx" path="res://audio/scps/173/DoorOpen173.ogg" id="12_48vdd"]
@@ -17,25 +17,17 @@
 collision_layer = 256
 collision_mask = 256
 script = ExtResource("1_k0b0q")
-animationPlayer = NodePath("elevator_door/AnimationPlayer")
+animationPlayer = NodePath("elevator_door2/AnimationPlayer")
 openSounds = Array[AudioStream]([ExtResource("2_32xy4"), ExtResource("3_bd18s"), ExtResource("4_mb2mo")])
 closeSounds = Array[AudioStream]([ExtResource("5_351km"), ExtResource("6_shu0q"), ExtResource("7_5xeaa")])
 
-[node name="elevator_door" parent="." instance=ExtResource("8_ql406")]
+[node name="elevator_door2" parent="." instance=ExtResource("8_d6s0s")]
 
-[node name="doorside2-col" parent="elevator_door/Armature/Skeleton3D" index="0"]
-transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 1.5, -1.19209e-07, 0)
+[node name="doorside2-col" parent="elevator_door2/Armature/Skeleton3D" index="0"]
+transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 1.5, -5.96046e-08, 0)
 
-[node name="StaticBody3D" parent="elevator_door/Armature/Skeleton3D/doorside2-col/doorside2" index="0"]
-collision_layer = 256
-collision_mask = 256
-
-[node name="doorside1-col" parent="elevator_door/Armature/Skeleton3D" index="1"]
-transform = Transform3D(-7.54979e-08, -1, 7.10543e-15, -1, 7.54979e-08, -1.50996e-07, 1.50996e-07, -7.10543e-15, -1, 1.5, 0.0105998, 0)
-
-[node name="StaticBody3D" parent="elevator_door/Armature/Skeleton3D/doorside1-col/doorside1" index="0"]
-collision_layer = 256
-collision_mask = 256
+[node name="doorside1-col" parent="elevator_door2/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-7.54979e-08, -1, 7.10543e-15, -1, 7.54979e-08, -1.50996e-07, 1.50996e-07, -7.10543e-15, -1, 1.5, 0.0105997, 0)
 
 [node name="Open" type="AudioStreamPlayer3D" parent="."]
 stream = ExtResource("10_lhu1w")
@@ -62,4 +54,4 @@ transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 1.1, 0
 [node name="Button2" parent="." instance=ExtResource("12_k0b0q")]
 transform = Transform3D(1, 0, -1.74846e-07, 0, 1, 0, 1.74846e-07, 0, 1, -1.1, 0, -0.22)
 
-[editable path="elevator_door"]
+[editable path="elevator_door2"]

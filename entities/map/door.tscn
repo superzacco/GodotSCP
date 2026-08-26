@@ -10,7 +10,7 @@
 [ext_resource type="AudioStream" uid="uid://cbg8bi7wyqqc6" path="res://audio/door/DoorClose1.ogg" id="6_i7sdm"]
 [ext_resource type="AudioStream" uid="uid://cq3n6dw3jwkfx" path="res://audio/scps/173/DoorOpen173.ogg" id="6_pgugy"]
 [ext_resource type="AudioStream" uid="uid://cbw6tchvkoh1w" path="res://audio/door/DoorClose2.ogg" id="7_w5vcm"]
-[ext_resource type="PackedScene" uid="uid://dbee8ygdtul5x" path="res://rooms/Models/door_lcon.glb" id="9_f58wl"]
+[ext_resource type="PackedScene" uid="uid://dbee8ygdtul5x" path="res://rooms/Models/props/door_lcon.glb" id="9_f58wl"]
 [ext_resource type="AudioStream" uid="uid://dajso7k31f8h2" path="res://audio/scps/079/079DoorClose.ogg" id="11_i7sdm"]
 [ext_resource type="Script" uid="uid://be7jc5jhm5co0" path="res://entities/map/079_close_area.gd" id="11_ivvos"]
 [ext_resource type="AudioStream" uid="uid://d0h3la227wqia" path="res://audio/scps/096/DoorBreak.ogg" id="14_f58wl"]
@@ -29,8 +29,8 @@ animationPlayer = NodePath("door_lcon/AnimationPlayer")
 openSounds = Array[AudioStream]([ExtResource("4_1nf8s"), ExtResource("3_r0iwn"), ExtResource("4_ivvos")])
 closeSounds = Array[AudioStream]([ExtResource("5_pgugy"), ExtResource("6_i7sdm"), ExtResource("7_w5vcm")])
 openableBy173 = true
-doorCols = [NodePath("door_lcon/Armature/Skeleton3D/door2-col/door2/StaticBody3D/CollisionShape3D"), NodePath("door_lcon/Armature/Skeleton3D/door-col/door/StaticBody3D/CollisionShape3D")]
-doorMeshes = [NodePath("door_lcon/Armature/Skeleton3D/doorside_2/doorside_2"), NodePath("door_lcon/Armature/Skeleton3D/doorside_1/doorside_1")]
+doorCols = [null, NodePath("")]
+doorMeshes = [null, NodePath("")]
 
 [node name="door_lcon" parent="." instance=ExtResource("9_f58wl")]
 

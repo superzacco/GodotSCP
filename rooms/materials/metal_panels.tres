@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://deppjs0tcxpv5"]
+
+[ext_resource type="Texture2D" uid="uid://cbhwfcbvl776i" path="res://rooms/Textures/metalpanels.jpg" id="1_pyw8n"]
+[ext_resource type="Texture2D" uid="uid://lc2nl72oki58" path="res://rooms/Textures/normals/metalpanels.png" id="2_advi1"]
+
+[resource]
+albedo_texture = ExtResource("1_pyw8n")
+normal_enabled = true
+normal_texture = ExtResource("2_advi1")

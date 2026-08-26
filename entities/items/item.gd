@@ -25,7 +25,7 @@ enum ItemType {
 }
 
 @export_group("Map Setup")
-@export var otherSpawnPoints: Array[Node3D]
+@export var otherSpawnPoints: Array[Marker3D]
 @export var onlyThisAmtCanExist: int = 0
 @export var onlyOneString: String
 @export var chanceToSpawn: float = 100

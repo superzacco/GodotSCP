@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cwqpgu6h04tbn"]
+
+[ext_resource type="Texture2D" uid="uid://cj67ik3n5lubx" path="res://rooms/Textures/flat_monitor.jpg" id="1_neywb"]
+
+[resource]
+albedo_texture = ExtResource("1_neywb")
+texture_filter = 5

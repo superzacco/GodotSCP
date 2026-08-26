@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://c7wi07ikjg20a"]
+
+[ext_resource type="Texture2D" uid="uid://3ptxygu8y8ol" path="res://rooms/Textures/white.png" id="1_txjof"]
+
+[resource]
+albedo_color = Color(0.75, 0.75, 0.75, 1)
+albedo_texture = ExtResource("1_txjof")
+heightmap_scale = 16.0
+heightmap_deep_parallax = true
+heightmap_min_layers = 8
+heightmap_max_layers = 32
+heightmap_flip_tangent = true
+texture_filter = 5

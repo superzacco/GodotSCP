@@ -50,6 +50,23 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://d2hyye36naqib"
 }
+},
+"nodes": {
+"PATH:914": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:Input-Chamber": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:betweens": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

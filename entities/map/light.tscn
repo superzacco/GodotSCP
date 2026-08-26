@@ -4,9 +4,9 @@
 [ext_resource type="AudioStream" uid="uid://c0j61fvejxs66" path="res://audio/rooms/Light0.ogg" id="2_hxvnp"]
 [ext_resource type="AudioStream" uid="uid://deryhtky2s77l" path="res://audio/rooms/Light1.ogg" id="3_a1pd1"]
 [ext_resource type="AudioStream" uid="uid://cbnuxtx4nx5yn" path="res://audio/rooms/Light2.ogg" id="4_hr5o2"]
-[ext_resource type="PackedScene" uid="uid://dj80x648oqo2y" path="res://rooms/Models/props/emergencylight.blend" id="5_a1pd1"]
 [ext_resource type="Script" uid="uid://co8qc0uung4ub" path="res://entities/map/light_glow_sprite.gd" id="6_bvp15"]
 [ext_resource type="Texture2D" uid="uid://dgf3vd7h386tb" path="res://rooms/Textures/lightsprite.png" id="6_hr5o2"]
+[ext_resource type="PackedScene" uid="uid://cb1x6dakugd8p" path="res://rooms/Models/props/emergencylight.glb" id="7_bvp15"]
 
 [sub_resource type="Animation" id="Animation_gghi3"]
 length = 0.001
@@ -179,8 +179,7 @@ texture_filter = 0
 texture = ExtResource("6_hr5o2")
 script = ExtResource("6_bvp15")
 
-[node name="emergencylight" parent="." instance=ExtResource("5_a1pd1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03, 0)
+[node name="emergencylight2" parent="." instance=ExtResource("7_bvp15")]
 
 [node name="SpotLight3D" type="SpotLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, -0.53085, 0)

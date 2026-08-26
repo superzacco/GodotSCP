@@ -8,37 +8,39 @@
 [ext_resource type="AudioStream" uid="uid://6lqvdnc7dich" path="res://audio/door/DoorClose0.ogg" id="5_4nvya"]
 [ext_resource type="AudioStream" uid="uid://cbg8bi7wyqqc6" path="res://audio/door/DoorClose1.ogg" id="6_y7rbc"]
 [ext_resource type="AudioStream" uid="uid://cbw6tchvkoh1w" path="res://audio/door/DoorClose2.ogg" id="7_vu625"]
-[ext_resource type="PackedScene" uid="uid://urhahy80l7ot" path="res://rooms/Models/door_lcon.blend" id="8_vaui2"]
+[ext_resource type="PackedScene" uid="uid://dbee8ygdtul5x" path="res://rooms/Models/props/door_lcon.glb" id="9_4hbm8"]
 [ext_resource type="PackedScene" uid="uid://cw2qer7dre5cs" path="res://entities/map/codekeypad.tscn" id="9_j6hv4"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ds5uy"]
 
-[node name="code_door" type="StaticBody3D" node_paths=PackedStringArray("animationPlayer") groups=["door"]]
+[node name="code_door" type="StaticBody3D" node_paths=PackedStringArray("animationPlayer", "doorCols", "doorMeshes") groups=["door"]]
 collision_layer = 256
 collision_mask = 256
 script = ExtResource("1_j6hv4")
 doorPanel = ExtResource("2_5qu0i")
-animationPlayer = NodePath("door/AnimationPlayer")
+animationPlayer = NodePath("door_lcon/AnimationPlayer")
 openSounds = Array[AudioStream]([ExtResource("2_bbc0l"), ExtResource("3_5qu0i"), ExtResource("4_f0b8f")])
 closeSounds = Array[AudioStream]([ExtResource("5_4nvya"), ExtResource("6_y7rbc"), ExtResource("7_vu625")])
+doorCols = [NodePath("door_lcon/Armature/Skeleton3D/door2-col/door2/StaticBody3D/CollisionShape3D"), NodePath("door_lcon/Armature/Skeleton3D/door-col/door/StaticBody3D/CollisionShape3D")]
+doorMeshes = [NodePath("door_lcon/Armature/Skeleton3D/doorside_2/doorside_2"), NodePath("door_lcon/Armature/Skeleton3D/doorside_1/doorside_1")]
 
-[node name="door" parent="." instance=ExtResource("8_vaui2")]
+[node name="door_lcon" parent="." instance=ExtResource("9_4hbm8")]
 
-[node name="Skeleton3D" parent="door/Armature" index="0"]
+[node name="Skeleton3D" parent="door_lcon/Armature" index="0"]
 bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
-bones/3/position = Vector3(-1.25574e-10, -0.00166321, 1.42401e-07)
+bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
 
-[node name="door2-col" parent="door/Armature/Skeleton3D" index="0"]
+[node name="door2-col" parent="door_lcon/Armature/Skeleton3D" index="0"]
 transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
 
-[node name="doorside_2" parent="door/Armature/Skeleton3D" index="1"]
+[node name="doorside_2" parent="door_lcon/Armature/Skeleton3D" index="1"]
 transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
 
-[node name="door-col" parent="door/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -1.79464e-07)
+[node name="door-col" parent="door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
 
-[node name="doorside_1" parent="door/Armature/Skeleton3D" index="3"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, 1.42401e-07)
+[node name="doorside_1" parent="door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
 
 [node name="codeKeypad2" parent="." node_paths=PackedStringArray("doorsToControl") instance=ExtResource("9_j6hv4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.11442, -0.0207565, -0.2)
@@ -58,4 +60,4 @@ stream = ExtResource("5_4nvya")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
 shape = SubResource("BoxShape3D_ds5uy")
 
-[editable path="door"]
+[editable path="door_lcon"]
