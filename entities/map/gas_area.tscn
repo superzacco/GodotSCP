@@ -1,15 +1,31 @@
-[gd_scene load_steps=3 format=3 uid="uid://c6o17sfrmg3fe"]
+[gd_scene load_steps=6 format=3 uid="uid://c6o17sfrmg3fe"]
 
 [ext_resource type="Script" uid="uid://cqdxpnyaufsuy" path="res://rooms/light_containment/gas_area.gd" id="1_qmjei"]
+[ext_resource type="PackedScene" uid="uid://eq4mfndcaelc" path="res://entities/map/gas_player.tscn" id="2_c32ug"]
+[ext_resource type="PackedScene" uid="uid://c7lkq6oe0fc2s" path="res://entities/map/gas_emitter.tscn" id="2_cr4db"]
+[ext_resource type="PackedScene" uid="uid://1p5ggu736ps6" path="res://rooms/Models/props/vent.glb" id="2_serq5"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_diou6"]
-size = Vector3(9.8, 3, 9.8)
 
 [node name="GasArea" type="Area3D"]
 script = ExtResource("1_qmjei")
 enabled = true
 
+[node name="GasPlayer" parent="." instance=ExtResource("2_c32ug")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="GasEmitter" parent="." instance=ExtResource("2_cr4db")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+transparency = 0.4
+emitting = true
+amount = 24
+lifetime = 0.75
+fixed_fps = 60
+
+[node name="vent" parent="." instance=ExtResource("2_serq5")]
+
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)
 shape = SubResource("BoxShape3D_diou6")
 
 [node name="PlayerCheck" type="Timer" parent="."]

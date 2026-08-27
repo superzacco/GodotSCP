@@ -7,3 +7,4 @@ transparency = 1
 blend_mode = 4
 albedo_texture = ExtResource("1_i7ep3")
 metallic_specular = 0.0
+texture_filter = 5

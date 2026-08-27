@@ -1,0 +1,38 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://b1gj4wtlwghqy"
+path.s3tc="res://.godot/imported/LConTeslaOffice_concretefloor.jpg-7b04de2566c15e11dd7cf65090423b73.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "e11c89cd41370b40c7b4c0a6393b107a"
+}
+
+[deps]
+
+source_file="res://rooms/Models/LConTeslaOffice_concretefloor.jpg"
+dest_files=["res://.godot/imported/LConTeslaOffice_concretefloor.jpg-7b04de2566c15e11dd7cf65090423b73.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0
