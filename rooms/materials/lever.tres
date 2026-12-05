@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://hen8owupg16o"]
+
+[ext_resource type="Texture2D" uid="uid://boiq5m8vm26w3" path="res://rooms/Textures/mechanical_lever.jpg" id="1_yxojf"]
+
+[resource]
+albedo_texture = ExtResource("1_yxojf")

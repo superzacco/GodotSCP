@@ -1,7 +1,7 @@
 [gd_scene load_steps=10 format=3 uid="uid://b0tm412a5g3hj"]
 
 [ext_resource type="Script" uid="uid://c8elyo2fggdat" path="res://entities/map/checkpoint_lockdown_screen.gd" id="1_p1yda"]
-[ext_resource type="PackedScene" uid="uid://cvl82lpwq2pq4" path="res://rooms/Models/props/camera_monitor.blend" id="2_p1yda"]
+[ext_resource type="PackedScene" uid="uid://2wk8u1iogbl7" path="res://rooms/Models/props/camera_monitor.glb" id="2_p1yda"]
 [ext_resource type="Texture2D" uid="uid://xa6je0h5fgmx" path="res://rooms/Textures/lockdown_lcon.png" id="3_p1yda"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_p1yda"]

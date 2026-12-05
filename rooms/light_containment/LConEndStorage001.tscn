@@ -1,21 +1,26 @@
-[gd_scene load_steps=19 format=3 uid="uid://b541p54qpvnts"]
+[gd_scene load_steps=24 format=3 uid="uid://b541p54qpvnts"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_8qwf2"]
 [ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="2_ojqvf"]
-[ext_resource type="PackedScene" uid="uid://cyd1q2hvseuu1" path="res://rooms/Models/LConStorageEnd001.blend" id="2_u2ami"]
+[ext_resource type="PackedScene" uid="uid://ssrujcxifn7k" path="res://rooms/Models/LConStorageEnd001.glb" id="2_u2ami"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_h8fgo"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_ojqvf"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_gg73u"]
-[ext_resource type="PackedScene" uid="uid://bko55qdmctjdd" path="res://rooms/Models/props/shelf02.blend" id="6_u2ami"]
-[ext_resource type="PackedScene" uid="uid://bvvt0ft5h2acn" path="res://rooms/Models/props/bench.blend" id="7_gg73u"]
+[ext_resource type="PackedScene" uid="uid://cqq74i0qqc0xt" path="res://rooms/Models/props/shelf02.glb" id="6_u2ami"]
+[ext_resource type="PackedScene" uid="uid://f4sbj7ldsntb" path="res://rooms/Models/props/bench.glb" id="7_gg73u"]
 [ext_resource type="PackedScene" uid="uid://c1vyvsa34747c" path="res://entities/items/cards/keycard00.tscn" id="9_2lo4i"]
 [ext_resource type="PackedScene" uid="uid://dcowoxl70jkxy" path="res://entities/items/cards/keycard01.tscn" id="10_4hpky"]
 [ext_resource type="PackedScene" uid="uid://c6vp8lw0ppmo2" path="res://entities/SCPs/049/049-2.blend" id="11_0exjv"]
 [ext_resource type="PackedScene" uid="uid://c4t4udohm0xwt" path="res://entities/bodies/body.tscn" id="11_4hpky"]
+[ext_resource type="PackedScene" uid="uid://drul4b8e8o2yh" path="res://entities/items/papers/documents/049_document.tscn" id="11_kcmmn"]
 [ext_resource type="PackedScene" uid="uid://bw1kb2uio4gqm" path="res://entities/items/papers/postit_note.tscn" id="12_3mggf"]
+[ext_resource type="PackedScene" uid="uid://b621tjxsfnpsj" path="res://entities/items/papers/documents/079_document.tscn" id="12_6h07c"]
 [ext_resource type="Texture2D" uid="uid://dtqdqr2knafmq" path="res://entities/bodies/guard.png" id="12_cykk4"]
 [ext_resource type="Texture2D" uid="uid://d25g35lo45lhu" path="res://entities/bodies/guard_helmet.png" id="13_3mggf"]
+[ext_resource type="PackedScene" uid="uid://3j7rcgrk4ous" path="res://entities/items/papers/documents/096_document.tscn" id="13_v2jet"]
 [ext_resource type="PackedScene" uid="uid://dpq8gq38rdpod" path="res://entities/decals/blood01.tscn" id="14_kcmmn"]
+[ext_resource type="PackedScene" uid="uid://bsrwqrvf76xuk" path="res://entities/items/papers/documents/106_document.tscn" id="14_yp3fg"]
+[ext_resource type="PackedScene" uid="uid://b5pov58cv2r8a" path="res://entities/items/papers/documents/173_document.tscn" id="15_5pwlv"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6exok"]
 albedo_texture = ExtResource("12_cykk4")
@@ -31,6 +36,22 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
 
 [node name="KeycardDoor" parent="." instance=ExtResource("2_ojqvf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0110835, -3.1)
+
+[node name="Skeleton3D" parent="KeycardDoor/door_lcon/Armature" index="0"]
+bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
+bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
+
+[node name="door2-col" parent="KeycardDoor/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+
+[node name="doorside_2" parent="KeycardDoor/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
+
+[node name="door-col" parent="KeycardDoor/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+
+[node name="doorside_1" parent="KeycardDoor/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
 
 [node name="Keycardbutton" parent="KeycardDoor" index="1"]
 keycardLevel = 1
@@ -128,6 +149,26 @@ transform = Transform3D(-0.126857, 0, 0.991922, 0, 1, 0, -0.991922, 0, -0.126857
 [node name="keycard01" parent="Item" instance=ExtResource("10_4hpky")]
 transform = Transform3D(-0.828793, 0, -0.559555, 0, 1, 0, 0.559555, 0, -0.828793, -2.32442, -0.34764, 3.49486)
 
+[node name="049document" parent="Item" instance=ExtResource("11_kcmmn")]
+transform = Transform3D(0.190055, 0, -0.981773, 0, 1, 0, 0.981773, 0, 0.190055, 0.979059, 0.688377, 2.21403)
+chanceToSpawn = 15.0
+
+[node name="079document" parent="Item" instance=ExtResource("12_6h07c")]
+transform = Transform3D(0.977471, 0, 0.211069, 0, 1, 0, -0.211069, 0, 0.977471, 4.39593, -0.811623, 4.35528)
+chanceToSpawn = 15.0
+
+[node name="173 document" parent="Item" instance=ExtResource("15_5pwlv")]
+transform = Transform3D(0.866025, 0, 0.5, 0, 1, 0, -0.5, 0, 0.866025, -2.4215, 0.188377, 4.40207)
+chanceToSpawn = 15.0
+
+[node name="Item" parent="Item" instance=ExtResource("13_v2jet")]
+transform = Transform3D(-0.98307, 0, 0.183231, 0, 1, 0, -0.183231, 0, -0.98307, 4.37957, -0.311623, -1.27059)
+chanceToSpawn = 15.0
+
+[node name="Item2" parent="Item" instance=ExtResource("14_yp3fg")]
+transform = Transform3D(0.5, 0, 0.866025, 0, 1, 0, -0.866025, 0, 0.5, -2.41823, -0.811623, -0.502742)
+chanceToSpawn = 15.0
+
 [node name="HConCheckpointGuardBody" parent="." instance=ExtResource("11_4hpky")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9, -0.779894, 5.8)
 chanceToSpawn = 25.0
@@ -137,6 +178,7 @@ visible = false
 
 [node name="Skeleton3D" parent="HConCheckpointGuardBody/body/Armature" index="0"]
 bones/0/position = Vector3(-0.000411818, 0.890931, 0)
+bones/0/rotation = Quaternion(0.0384142, 1.19121e-07, 4.57933e-09, 0.999262)
 bones/1/rotation = Quaternion(-0.0997562, -7.54273e-14, -2.37838e-08, 0.995012)
 bones/2/rotation = Quaternion(-0.0886509, -1.1874e-07, -1.0568e-08, 0.996063)
 bones/4/rotation = Quaternion(0.0571017, 0.046152, 0.950448, 0.302091)
@@ -152,13 +194,15 @@ bones/13/rotation = Quaternion(0.00222903, 0.0416597, 0.997116, -0.0633954)
 bones/14/rotation = Quaternion(0.0851236, -0.00152616, -0.0121222, 0.996296)
 bones/15/rotation = Quaternion(-0.700468, -0.00324621, -0.0102583, 0.713602)
 bones/16/position = Vector3(-0.174577, 0.48972, -0.521312)
+bones/16/rotation = Quaternion(0.0448546, 0.705683, -0.705683, -0.0448546)
 bones/17/position = Vector3(-0.218809, 0.0623709, 0.0869693)
 bones/17/rotation = Quaternion(0.0341924, 0.70628, 0.70628, 0.0341924)
 bones/18/position = Vector3(0.173753, 0.48972, -0.521312)
 bones/19/position = Vector3(0.217985, 0.0623709, 0.0869693)
+bones/19/rotation = Quaternion(-0.0341924, 0.70628, 0.70628, -0.0341924)
 
 [node name="gasmask" parent="HConCheckpointGuardBody/body/Armature/Skeleton3D" index="0"]
-transform = Transform3D(1, 1.26348e-09, -4.24096e-09, -1.26349e-09, 1, 5.96046e-08, 4.24096e-09, -5.96046e-08, 1, -2.06637e-08, 5.96046e-07, -3.35276e-08)
+transform = Transform3D(1, 1.26342e-09, -4.24e-09, -1.26344e-09, 1, 1.19209e-07, 4.24003e-09, -1.19209e-07, 1, -2.10421e-08, 2.38419e-07, 6.14673e-08)
 
 [node name="postit" parent="HConCheckpointGuardBody" instance=ExtResource("12_3mggf")]
 transform = Transform3D(-0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, -0.965926, -0.69252, 0, -0.19631)
@@ -168,26 +212,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0876513, -0.416621, 0.1139
 
 [node name="049-2" parent="HConCheckpointGuardBody/GuardBody" instance=ExtResource("11_0exjv")]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, 0)
-
-[node name="Skeleton3D" parent="HConCheckpointGuardBody/GuardBody/049-2/Armature" index="0"]
-bones/0/position = Vector3(1.22002e-10, 0.115022, 0.0364691)
-bones/0/rotation = Quaternion(-0.107909, 0.00323999, -0.0390293, 0.993389)
-bones/1/rotation = Quaternion(0.151184, 0.00296214, -0.0762839, 0.985553)
-bones/2/rotation = Quaternion(0.0985435, 1.96307e-09, 2.61164e-08, 0.995133)
-bones/3/rotation = Quaternion(-0.133247, 0.0152299, 0.978146, -0.158883)
-bones/4/rotation = Quaternion(0.235854, -0.146709, 0.0101018, 0.960598)
-bones/5/rotation = Quaternion(0.420846, -0.132811, 0.0834901, 0.893465)
-bones/6/rotation = Quaternion(-0.0558769, 0.247863, 0.965999, 0.0478238)
-bones/7/rotation = Quaternion(0.221387, -0.267608, 0.201189, 0.915913)
-bones/8/rotation = Quaternion(0.0760958, 0.981585, 0.0483635, 0.16841)
-bones/9/position = Vector3(0.0964041, -0.0141647, 0.00302181)
-bones/9/rotation = Quaternion(0.292184, 0.705075, 0.64493, 0.0395441)
-bones/10/rotation = Quaternion(-0.251518, 0.0134738, -0.0291535, 0.96732)
-bones/11/rotation = Quaternion(0.734069, -0.165603, 0.0537267, 0.656378)
-bones/12/position = Vector3(-0.0964041, -0.0141647, 0.00302176)
-bones/12/rotation = Quaternion(-0.26661, 0.645408, 0.71529, 0.0269686)
-bones/13/rotation = Quaternion(-0.12335, 0.0330805, -0.0419861, 0.990923)
-bones/14/rotation = Quaternion(0.759805, -0.0922114, 0.139404, 0.6283)
 
 [node name="scp_049_2" parent="HConCheckpointGuardBody/GuardBody/049-2/Armature/Skeleton3D" index="0"]
 surface_material_override/0 = SubResource("StandardMaterial3D_6exok")
@@ -199,7 +223,7 @@ upper_fade = 0.010769
 lower_fade = 0.0107691
 
 [editable path="KeycardDoor"]
-[editable path="KeycardDoor/door"]
+[editable path="KeycardDoor/door_lcon"]
 [editable path="HConCheckpointGuardBody"]
 [editable path="HConCheckpointGuardBody/body"]
 [editable path="HConCheckpointGuardBody/GuardBody/049-2"]

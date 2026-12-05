@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://bkggfnfyoup03"]
 
-[ext_resource type="PackedScene" uid="uid://dp32xwnaqdtm1" path="res://rooms/Models/LConEnd001.blend" id="1_2lr0b"]
+[ext_resource type="PackedScene" uid="uid://cghhv0xbkeohu" path="res://rooms/Models/LConEnd001.glb" id="1_2lr0b"]
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_f27xb"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="2_3mq42"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_81jdv"]
@@ -20,4 +20,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, -7.5)
 [node name="RoomArea" parent="." instance=ExtResource("3_81jdv")]
 
 [node name="Light" parent="." instance=ExtResource("4_lteed")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.85188, -5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.82717, -4.8)

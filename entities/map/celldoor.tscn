@@ -1,22 +1,18 @@
 [gd_scene load_steps=4 format=3 uid="uid://hbsdij7dutfn"]
 
 [ext_resource type="Script" uid="uid://dowyqsvnp45hg" path="res://entities/map/celldoor.gd" id="1_3rw1a"]
-[ext_resource type="PackedScene" uid="uid://bxmgyck0wts7g" path="res://rooms/Models/celldoor.blend" id="2_mtcmh"]
+[ext_resource type="PackedScene" uid="uid://ccpnn5tr501j" path="res://rooms/Models/props/celldoor.glb" id="2_gl3gt"]
 [ext_resource type="AudioStream" uid="uid://bns07jalibbvv" path="res://audio/door/DoorOpen0.ogg" id="3_mtcmh"]
 
 [node name="celldoor" type="StaticBody3D" node_paths=PackedStringArray("animationPlayer")]
 collision_layer = 256
 collision_mask = 256
 script = ExtResource("1_3rw1a")
-animationPlayer = NodePath("celldoor/AnimationPlayer")
+animationPlayer = NodePath("celldoor2/AnimationPlayer")
 
-[node name="celldoor" parent="." instance=ExtResource("2_mtcmh")]
-
-[node name="StaticBody3D" parent="celldoor/Cube" index="0"]
-collision_layer = 256
-collision_mask = 256
+[node name="celldoor2" parent="." instance=ExtResource("2_gl3gt")]
 
 [node name="Open" type="AudioStreamPlayer3D" parent="."]
 stream = ExtResource("3_mtcmh")
 
-[editable path="celldoor"]
+[editable path="celldoor2"]

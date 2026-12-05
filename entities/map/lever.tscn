@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://gnt4w7c6am81"]
 
-[ext_resource type="PackedScene" uid="uid://cam5sdy2j6eyv" path="res://rooms/Models/props/lever_base.blend" id="1_4xnm7"]
+[ext_resource type="PackedScene" uid="uid://os842h165ohq" path="res://rooms/Models/props/lever_base.glb" id="1_4xnm7"]
 [ext_resource type="Script" uid="uid://bc7rruse68tqd" path="res://entities/map/lever.gd" id="1_s584c"]
 [ext_resource type="AudioStream" uid="uid://1y652k5s2him" path="res://audio/interaction/LeverFlip.ogg" id="3_k4v0b"]
 

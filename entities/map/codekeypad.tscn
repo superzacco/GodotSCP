@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=3 uid="uid://cw2qer7dre5cs"]
 
 [ext_resource type="Script" uid="uid://bm6q272poe8ay" path="res://entities/map/code_keypad.gd" id="1_s85wg"]
-[ext_resource type="PackedScene" uid="uid://h6pqy1u4o10v" path="res://rooms/Models/props/code_button.glb" id="2_s5q7u"]
+[ext_resource type="PackedScene" uid="uid://c55b54tmxxdhn" path="res://rooms/Models/props/code_button.glb" id="2_s5q7u"]
 [ext_resource type="AudioStream" uid="uid://dik34y7uc2hu4" path="res://audio/interaction/keycard.ogg" id="3_0kcnx"]
 [ext_resource type="AudioStream" uid="uid://bubr0tua8g3a1" path="res://audio/interaction/button.ogg" id="4_co7ll"]
 [ext_resource type="AudioStream" uid="uid://cv8klmw5ma6d3" path="res://audio/interaction/keycard_fail.ogg" id="5_4hhs8"]
