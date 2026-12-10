@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfap1namqsts6"
-path.s3tc="res://.godot/imported/handsymbol2.png-86f38822c2cf1bcde5b66af8c29197eb.s3tc.ctex"
+path.s3tc="res://.godot/imported/handsymbol2.png-6aa686d0f6b4a81701262a0615a8640a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://entities/ui/handsymbol2.png"
-dest_files=["res://.godot/imported/handsymbol2.png-86f38822c2cf1bcde5b66af8c29197eb.s3tc.ctex"]
+source_file="res://entities/UI/handsymbol2.png"
+dest_files=["res://.godot/imported/handsymbol2.png-6aa686d0f6b4a81701262a0615a8640a.s3tc.ctex"]
 
 [params]
 

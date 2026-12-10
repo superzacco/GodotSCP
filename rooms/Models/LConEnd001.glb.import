@@ -42,6 +42,13 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://c23fwuw7abcnw"
 }
+},
+"nodes": {
+"PATH:Concrete floor": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

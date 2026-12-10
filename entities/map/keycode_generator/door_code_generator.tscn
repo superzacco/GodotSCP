@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://g3isi4mbi1k"]
+
+[ext_resource type="Texture2D" uid="uid://6xttefdjwcq7" path="res://entities/map/keycode_generator/code_generator_icon.png" id="1_aptmw"]
+[ext_resource type="Script" uid="uid://bee4xns8cyftl" path="res://entities/map/keycode_generator/door_code_generator.gd" id="1_ld2r1"]
+
+[node name="DoorCodeGenerator" type="Sprite3D"]
+pixel_size = 0.0033
+billboard = 1
+texture = ExtResource("1_aptmw")
+script = ExtResource("1_ld2r1")

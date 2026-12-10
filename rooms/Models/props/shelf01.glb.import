@@ -38,6 +38,13 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://ra0sybg28mh"
 }
+},
+"nodes": {
+"PATH:Cube": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

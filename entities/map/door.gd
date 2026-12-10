@@ -24,6 +24,7 @@ var opening: bool = false
 
 func _ready() -> void:
 	if !openOnSpawn: close()
+	else: open()
 	
 	if !Engine.is_editor_hint():
 		await SignalBus.level_generation_finished
@@ -59,7 +60,7 @@ func open():
 
 @rpc("reliable", "call_local", "any_peer")
 func close():
-	if !doorOpen or broken:
+	if (!doorOpen or broken) and !Engine.is_editor_hint():
 		return
 	
 	if openSounds.size() > 0:

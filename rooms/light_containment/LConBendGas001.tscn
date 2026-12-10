@@ -102,13 +102,13 @@ bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
 bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
 
 [node name="door2-col" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.22334, -3.11137e-07)
 
 [node name="doorside_2" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="1"]
 transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
 
 [node name="door-col" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.22334, -3.21865e-07)
 
 [node name="doorside_1" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="3"]
 transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
@@ -127,13 +127,13 @@ bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
 bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
 
 [node name="door2-col" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.22334, -3.11137e-07)
 
 [node name="doorside_2" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="1"]
 transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
 
 [node name="door-col" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.22334, -3.21865e-07)
 
 [node name="doorside_1" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="3"]
 transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
@@ -153,13 +153,13 @@ bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
 bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
 
 [node name="door2-col" parent="Doors/Door3/door_lcon/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.22334, -3.11137e-07)
 
 [node name="doorside_2" parent="Doors/Door3/door_lcon/Armature/Skeleton3D" index="1"]
 transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
 
 [node name="door-col" parent="Doors/Door3/door_lcon/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.22334, -3.21865e-07)
 
 [node name="doorside_1" parent="Doors/Door3/door_lcon/Armature/Skeleton3D" index="3"]
 transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
@@ -181,13 +181,13 @@ bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
 bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
 
 [node name="door2-col" parent="Doors/Door4/door_lcon/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.22334, -3.11137e-07)
 
 [node name="doorside_2" parent="Doors/Door4/door_lcon/Armature/Skeleton3D" index="1"]
 transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
 
 [node name="door-col" parent="Doors/Door4/door_lcon/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.22334, -3.21865e-07)
 
 [node name="doorside_1" parent="Doors/Door4/door_lcon/Armature/Skeleton3D" index="3"]
 transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)

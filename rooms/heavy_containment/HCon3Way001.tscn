@@ -1,8 +1,8 @@
 [gd_scene load_steps=6 format=3 uid="uid://d1awy2dnjptsq"]
 
-[ext_resource type="PackedScene" uid="uid://c702vc2iycdlw" path="res://rooms/Models/HCon3Way001.blend" id="1_2xvbw"]
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_mphla"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="2_h1whc"]
+[ext_resource type="PackedScene" uid="uid://d30c0fixg7eba" path="res://rooms/Models/HCon3Way001.glb" id="2_mphla"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_sn0nm"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="4_wgigo"]
 
@@ -14,7 +14,7 @@ spawnPosFor173 = NodePath("173point")
 [node name="173point" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.49691e-07, 0.5, -4)
 
-[node name="HCon3Way001" parent="." instance=ExtResource("1_2xvbw")]
+[node name="HCon3Way002" parent="." instance=ExtResource("2_mphla")]
 
 [node name="Points" type="Node3D" parent="."]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 0)

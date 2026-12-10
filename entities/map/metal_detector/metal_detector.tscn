@@ -1,0 +1,34 @@
+[gd_scene load_steps=4 format=3 uid="uid://bi86w2rygg2ki"]
+
+[ext_resource type="PackedScene" uid="uid://dml0kk8eflyit" path="res://rooms/Models/props/metal_detector.glb" id="1_cj0vh"]
+[ext_resource type="Script" uid="uid://cgul2incclki3" path="res://entities/map/metal_detector/metal_detector.gd" id="1_mp5qn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mp5qn"]
+size = Vector3(1.5, 2.5, 0.2)
+
+[node name="MetalDetector" type="Node3D" node_paths=PackedStringArray("detectionArea", "light", "lightOnMesh")]
+script = ExtResource("1_mp5qn")
+detectionArea = NodePath("DetectionArea")
+light = NodePath("OmniLight3D")
+lightOnMesh = NodePath("metal_detector/light_on")
+
+[node name="metal_detector" parent="." instance=ExtResource("1_cj0vh")]
+
+[node name="light_on" parent="metal_detector" index="3"]
+visible = false
+
+[node name="DetectionArea" type="Area3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.15, 0)
+shape = SubResource("BoxShape3D_mp5qn")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.00758, 0)
+visible = false
+light_color = Color(1, 0.346577, 0.280009, 1)
+omni_range = 2.5
+
+[connection signal="area_entered" from="DetectionArea" to="." method="_on_detection_area_area_entered"]
+
+[editable path="metal_detector"]

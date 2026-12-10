@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://bxm6mcif6q808"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_265q6"]
-[ext_resource type="PackedScene" uid="uid://cca7stejspw10" path="res://rooms/Models/HCon3Way002.blend" id="2_265q6"]
+[ext_resource type="PackedScene" uid="uid://437vasr0g8hd" path="res://rooms/Models/HCon3Way002.glb" id="2_265q6"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_cnfla"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_reo8j"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_jwy2w"]
@@ -27,13 +27,13 @@ transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -7.5, 
 [node name="RoomArea" parent="." instance=ExtResource("4_reo8j")]
 
 [node name="Light" parent="." instance=ExtResource("5_jwy2w")]
-transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.00419335, 1.87211, -4.94381)
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.00419344, 1.83565, -3.94381)
 brightness = 1.0
 
 [node name="Light2" parent="." instance=ExtResource("5_jwy2w")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 4.50419, 1.87211, -0.0438151)
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 3.20419, 1.83565, 0.256185)
 brightness = 1.0
 
 [node name="Light3" parent="." instance=ExtResource("5_jwy2w")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -4.49581, 1.87211, -0.0438143)
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -3.19581, 1.83565, 0.256186)
 brightness = 1.0

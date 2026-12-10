@@ -1,4 +1,4 @@
-[gd_scene load_steps=52 format=3 uid="uid://dlv8rax26wj3y"]
+[gd_scene load_steps=51 format=3 uid="uid://dlv8rax26wj3y"]
 
 [ext_resource type="Script" uid="uid://cormyjlyl7rw7" path="res://entities/player/player.gd" id="1_qccfk"]
 [ext_resource type="PackedScene" uid="uid://tsvpxcht5mup" path="res://entities/player/models/classd001.blend" id="2_eyb6c"]
@@ -10,13 +10,13 @@
 [ext_resource type="AudioStream" uid="uid://bp3awfsmu8yyc" path="res://audio/character/player/hit_generic.ogg" id="4_2soq1"]
 [ext_resource type="AudioStream" uid="uid://dvo4c6wm8maha" path="res://audio/steps/Step2.ogg" id="4_b2kln"]
 [ext_resource type="Script" uid="uid://mnm27fr2qpv8" path="res://entities/player/interaction.gd" id="4_jnjp4"]
-[ext_resource type="Texture2D" uid="uid://8m5vhfmc17jx" path="res://entities/ui/invslot.png" id="4_ma6qb"]
-[ext_resource type="Texture2D" uid="uid://dfap1namqsts6" path="res://entities/ui/handsymbol2.png" id="5_7cger"]
+[ext_resource type="Texture2D" uid="uid://8m5vhfmc17jx" path="res://entities/UI/invslot.png" id="4_ma6qb"]
+[ext_resource type="Texture2D" uid="uid://dfap1namqsts6" path="res://entities/UI/handsymbol2.png" id="5_7cger"]
 [ext_resource type="Script" uid="uid://if5y2hgoe5tu" path="res://entities/player/blinking.gd" id="5_lyn41"]
 [ext_resource type="AudioStream" uid="uid://bx0dv5n45qni7" path="res://audio/steps/Step3.ogg" id="5_we0b7"]
 [ext_resource type="AudioStream" uid="uid://vtlicw7re5dq" path="res://audio/steps/Step4.ogg" id="6_mtric"]
 [ext_resource type="AudioStream" uid="uid://dvrlqm1vvuhul" path="res://audio/steps/Step5.ogg" id="7_eyb6c"]
-[ext_resource type="PackedScene" uid="uid://xrdd7v6d2fs" path="res://entities/ui/UI.tscn" id="8_8n5i1"]
+[ext_resource type="PackedScene" uid="uid://xrdd7v6d2fs" path="res://entities/UI/UI.tscn" id="8_8n5i1"]
 [ext_resource type="AudioStream" uid="uid://dayl4k61sccyr" path="res://audio/interaction/PickItem.ogg" id="8_26q78"]
 [ext_resource type="AudioStream" uid="uid://dmu3yyhkn0dqj" path="res://audio/steps/Step6.ogg" id="8_221hk"]
 [ext_resource type="Script" uid="uid://c7mscsdfl6h54" path="res://entities/player/player_step_sounds.gd" id="9_3wlsy"]
@@ -27,8 +27,7 @@
 [ext_resource type="Script" uid="uid://bwqlwuy5t4jhx" path="res://entities/player/nearby_lights.gd" id="18_mtric"]
 [ext_resource type="AudioStream" uid="uid://bdonxt4exxue4" path="res://audio/steps/StepPD2.ogg" id="18_wq0jh"]
 [ext_resource type="Script" uid="uid://da4jis578yhi0" path="res://entities/player/overhead_username.gd" id="21_221hk"]
-[ext_resource type="LabelSettings" uid="uid://danhs6c1qv82j" path="res://entities/ui/defaultlabel.tres" id="22_221hk"]
-[ext_resource type="Script" uid="uid://ddqteij1ntt8f" path="res://entities/player/gas_mask_model.gd" id="22_t1t22"]
+[ext_resource type="LabelSettings" uid="uid://danhs6c1qv82j" path="res://entities/UI/defaultlabel.tres" id="22_221hk"]
 [ext_resource type="AudioStream" uid="uid://b14dgdp83yep6" path="res://audio/interaction/PickItemPaper.ogg" id="24_24ehl"]
 [ext_resource type="Script" uid="uid://ctlq37v6sjov8" path="res://entities/player/room_culler.gd" id="26_gt4e4"]
 [ext_resource type="Script" uid="uid://dis8x8spq20qr" path="res://entities/player/voice_chat_player.gd" id="29_vewsg"]
@@ -316,37 +315,9 @@ transform = Transform3D(1, 0, 1.98418e-09, 0, 1, 0, -1.98418e-09, 0, 1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="StuffToRotate/classd001/Armature" index="0"]
 modifier_callback_mode_process = 0
-bones/0/position = Vector3(-0.00138469, 0.166173, 1.01139)
-bones/0/rotation = Quaternion(0.750515, 7.87801e-08, 8.94685e-08, 0.660854)
-bones/1/rotation = Quaternion(-0.0930768, -0.000674593, 0.00506872, 0.995646)
-bones/2/rotation = Quaternion(0.083468, 0.0960717, 0.0134747, 0.991777)
-bones/4/rotation = Quaternion(0.449495, -0.074929, 0.760915, 0.461896)
-bones/5/rotation = Quaternion(-0.097385, 0.0173563, 0.064648, 0.992993)
-bones/6/rotation = Quaternion(-0.0735778, -0.57316, 0.121686, 0.807011)
-bones/7/rotation = Quaternion(-0.0295396, 0.0872803, 0.903063, -0.419508)
-bones/8/rotation = Quaternion(-0.0783141, -0.241247, -0.235183, 0.938273)
-bones/9/rotation = Quaternion(-0.152872, 0.442621, -0.0813282, 0.879831)
-bones/10/rotation = Quaternion(-0.228054, 0.0197755, 0.972688, 0.038453)
-bones/11/rotation = Quaternion(0.244591, 0.00148423, 0.0348316, 0.968999)
-bones/12/rotation = Quaternion(-0.689896, -0.0686807, -0.152272, 0.704372)
-bones/13/rotation = Quaternion(0.0684359, 0.124769, 0.977593, -0.15512)
-bones/14/rotation = Quaternion(0.00293251, -0.00153182, -0.000417607, 0.999994)
-bones/15/rotation = Quaternion(-0.694579, 0.11653, -0.0457634, 0.70844)
-bones/16/position = Vector3(-0.114577, 0.48972, -0.521312)
-bones/16/rotation = Quaternion(0.0448546, 0.705683, -0.705683, -0.0448546)
-bones/17/position = Vector3(-0.255817, 0.0511434, 0.213657)
-bones/17/rotation = Quaternion(0.1681, 0.0920273, 0.979967, 0.0542044)
-bones/18/position = Vector3(0.469401, 0.805079, -0.340071)
-bones/19/position = Vector3(0.404988, 0.0701103, 0.184839)
-bones/19/rotation = Quaternion(-0.0483406, -0.0245828, 0.998528, 0.00119009)
 
 [node name="gasmask" parent="StuffToRotate/classd001/Armature/Skeleton3D" index="0"]
-transform = Transform3D(0.98113, 0.0369386, 0.189786, 0.188867, -0.393178, -0.899855, 0.0413804, 0.91872, -0.392736, -0.0598573, 0.750869, 0.243019)
-
-[node name="gasmask" parent="StuffToRotate/classd001/Armature/Skeleton3D/gasmask" index="0"]
-transform = Transform3D(1, 0, 7.10543e-15, 2.11758e-22, 1, 0, -7.10543e-15, 0, 1, 0, 0, 0)
-visible = false
-script = ExtResource("22_t1t22")
+transform = Transform3D(1, 1.26342e-09, -4.24e-09, -1.26344e-09, 1, 1.19209e-07, 4.24003e-09, -1.19209e-07, 1, -2.10421e-08, 2.38419e-07, 6.14673e-08)
 
 [node name="class_d" parent="StuffToRotate/classd001/Armature/Skeleton3D" index="1"]
 layers = 768

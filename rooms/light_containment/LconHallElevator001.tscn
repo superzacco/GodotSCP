@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_bmfsq"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_gpqgp"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_dvkgj"]
-[ext_resource type="PackedScene" uid="uid://cg5dimq13yhoo" path="res://rooms/Models/LConHallElevator001.blend" id="4_pwl8x"]
+[ext_resource type="PackedScene" uid="uid://chcfj31p8iyy3" path="res://rooms/Models/LConHallElevator001.glb" id="4_pwl8x"]
 [ext_resource type="PackedScene" uid="uid://tph0uqe2gh5r" path="res://entities/map/elevator.tscn" id="6_qtu6s"]
-[ext_resource type="PackedScene" uid="uid://bvvt0ft5h2acn" path="res://rooms/Models/props/bench.blend" id="7_bmfsq"]
+[ext_resource type="PackedScene" uid="uid://f4sbj7ldsntb" path="res://rooms/Models/props/bench.glb" id="7_bmfsq"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="7_vv3vr"]
 
 [node name="LConHallElevator001" type="Node3D" groups=["room"]]

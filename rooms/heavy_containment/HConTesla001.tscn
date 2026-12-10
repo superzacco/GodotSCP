@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://di7vm63q2wksv" path="res://rooms/tesla/tesla_gate.tscn" id="4_4v3or"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="5_17p5d"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="6_ghn4d"]
-[ext_resource type="PackedScene" uid="uid://dbmhcrd36bqns" path="res://rooms/Models/HConTesla001.blend" id="6_qhvhc"]
+[ext_resource type="PackedScene" uid="uid://dmhnloqixrckx" path="res://rooms/Models/HConTesla001.glb" id="6_qhvhc"]
 
 [node name="Tesla" type="Node3D"]
 script = ExtResource("1_qhvhc")

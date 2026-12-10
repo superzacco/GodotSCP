@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://2krnocco57xw"
-path="res://.godot/imported/blinkicon.png-abdbaa99178b0464f4cb6a446ce03645.ctex"
+path="res://.godot/imported/blinkicon.png-c545aefc25819c648943cb281e858f3b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://entities/ui/blinkicon.png"
-dest_files=["res://.godot/imported/blinkicon.png-abdbaa99178b0464f4cb6a446ce03645.ctex"]
+source_file="res://entities/UI/blinkicon.png"
+dest_files=["res://.godot/imported/blinkicon.png-c545aefc25819c648943cb281e858f3b.ctex"]
 
 [params]
 

@@ -3,16 +3,19 @@ extends Node3D
 var facilityMGR: FacilityManager = null
 
 @export var kepads: Array[DoorButton] = []
-@export var code: int = 0
+@export var code: int = -1
 
 func _ready() -> void:
 	await SignalBus.level_generation_finished
 	facilityMGR = GlobalPlayerVariables.facilityManager
 	
+	if !Engine.is_editor_hint():
+		hide()
+	
 	if !multiplayer.is_server():
 		return
 	
-	if code == 0:
+	if code == -1:
 		code = make_code()
 	setup_codes.rpc(code)
 

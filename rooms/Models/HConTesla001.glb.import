@@ -1,0 +1,68 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://dmhnloqixrckx"
+path="res://.godot/imported/HConTesla001.glb-9385367fc6b616fc0dcab63b5dce9d3c.scn"
+
+[deps]
+
+source_file="res://rooms/Models/HConTesla001.glb"
+dest_files=["res://.godot/imported/HConTesla001.glb-9385367fc6b616fc0dcab63b5dce9d3c.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"cf": {
+"use_external/enabled": true,
+"use_external/path": "uid://cd6by70xopuqp"
+},
+"cw": {
+"use_external/enabled": true,
+"use_external/path": "uid://dem1q1cmigkl5"
+},
+"elec": {
+"use_external/enabled": true,
+"use_external/path": "uid://cdvpe0l8x3pht"
+},
+"m3": {
+"use_external/enabled": true,
+"use_external/path": "uid://cnbrtuaj7e3cx"
+},
+"misc_signs_(0)": {
+"use_external/enabled": true,
+"use_external/path": "uid://d3kovyqo1tfvm"
+},
+"mp2": {
+"use_external/enabled": true,
+"use_external/path": "uid://chyvk0uf0khvg"
+},
+"pipes": {
+"use_external/enabled": true,
+"use_external/path": "uid://sc8dl5a7j22o"
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

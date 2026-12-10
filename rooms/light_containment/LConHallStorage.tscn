@@ -1,15 +1,16 @@
-[gd_scene load_steps=13 format=3 uid="uid://6evvbgv0kbkg"]
+[gd_scene load_steps=14 format=3 uid="uid://6evvbgv0kbkg"]
 
-[ext_resource type="PackedScene" uid="uid://bw6celucs6fjf" path="res://rooms/Models/LConStorage001.blend" id="1_6oiug"]
+[ext_resource type="PackedScene" uid="uid://dewou1a3045un" path="res://rooms/Models/LConStorage001.glb" id="1_6oiug"]
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_t0wr1"]
 [ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="2_a7uwg"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="3_a7uwg"]
-[ext_resource type="PackedScene" uid="uid://clio6gtdcd1hb" path="res://rooms/Models/props/table.blend" id="4_ovpt2"]
-[ext_resource type="PackedScene" uid="uid://ces1beju6rp5e" path="res://rooms/Models/props/shelf01.blend" id="5_5bsik"]
+[ext_resource type="AudioStream" uid="uid://6lqvdnc7dich" path="res://audio/door/DoorClose0.ogg" id="4_dmvgf"]
+[ext_resource type="PackedScene" uid="uid://c00f5yblx2ef2" path="res://rooms/Models/props/table.glb" id="4_ovpt2"]
+[ext_resource type="PackedScene" uid="uid://bn7vk315grk2k" path="res://rooms/Models/props/shelf01.glb" id="5_5bsik"]
 [ext_resource type="PackedScene" uid="uid://dcowoxl70jkxy" path="res://entities/items/cards/keycard01.tscn" id="6_0010q"]
 [ext_resource type="PackedScene" uid="uid://drgsi3kpmyncf" path="res://entities/items/cards/keycard02.tscn" id="7_7adat"]
 [ext_resource type="PackedScene" uid="uid://bsj3727s0ov5a" path="res://entities/items/tools/gasmask/gas_mask.tscn" id="8_jgo1u"]
-[ext_resource type="PackedScene" uid="uid://bvvt0ft5h2acn" path="res://rooms/Models/props/bench.blend" id="9_7adat"]
+[ext_resource type="PackedScene" uid="uid://f4sbj7ldsntb" path="res://rooms/Models/props/bench.glb" id="9_7adat"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="10_jgo1u"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="11_2fks4"]
 
@@ -21,6 +22,26 @@ spawnPosFor173 = NodePath("173Pos")
 
 [node name="Door" parent="." instance=ExtResource("2_a7uwg")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -2.29803, 0.0519333, 0.00818944)
+
+[node name="Skeleton3D" parent="Door/door_lcon/Armature" index="0"]
+bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
+bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
+
+[node name="door2-col" parent="Door/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+
+[node name="doorside_2" parent="Door/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
+
+[node name="door-col" parent="Door/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+
+[node name="doorside_1" parent="Door/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
+
+[node name="Close" parent="Door" index="4"]
+stream = ExtResource("4_dmvgf")
+stream_paused = false
 
 [node name="Points" type="Node3D" parent="."]
 
@@ -97,4 +118,4 @@ transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -0.010
 brightness = 0.5
 
 [editable path="Door"]
-[editable path="Door/door"]
+[editable path="Door/door_lcon"]

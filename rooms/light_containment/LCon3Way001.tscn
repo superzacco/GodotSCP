@@ -1,7 +1,7 @@
 [gd_scene load_steps=14 format=3 uid="uid://b2ubs0d7q4xbr"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_frg2d"]
-[ext_resource type="PackedScene" uid="uid://daw4vr32tl8u7" path="res://rooms/Models/LCon3Way001.blend" id="2_ee4n3"]
+[ext_resource type="PackedScene" uid="uid://ju5mmvqghqux" path="res://rooms/Models/LCon3Way001.glb" id="2_ee4n3"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_ee4n3"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_3bxvg"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_1nm3e"]
@@ -46,6 +46,28 @@ chanceToSpawn = 15.0
 
 [node name="body" parent="Body" index="0"]
 transform = Transform3D(0.999701, 0.0244485, -0.000389218, -0.0244485, 0.999194, -0.031825, -0.000389159, 0.031825, 0.999493, 0, 0.0266135, 0)
+
+[node name="Skeleton3D" parent="Body/body/Armature" index="0"]
+bones/0/position = Vector3(-0.000411818, 0.890931, 0)
+bones/1/rotation = Quaternion(-0.0997562, -7.54273e-14, -2.37838e-08, 0.995012)
+bones/2/rotation = Quaternion(-0.0886509, -1.1874e-07, -1.0568e-08, 0.996063)
+bones/4/rotation = Quaternion(-0.373655, -0.02545, 0.183728, 0.908834)
+bones/5/rotation = Quaternion(0.155777, -0.152883, 0.350741, 0.910681)
+bones/6/rotation = Quaternion(-0.0571019, 0.0461521, 0.950448, -0.302091)
+bones/7/rotation = Quaternion(-0.373655, 0.02545, -0.183728, 0.908834)
+bones/8/rotation = Quaternion(0.155777, 0.152883, -0.350742, 0.910681)
+bones/9/rotation = Quaternion(-0.0022297, 0.0416598, 0.997116, 0.0633954)
+bones/10/rotation = Quaternion(0.0851236, 0.00152601, 0.0121223, 0.996296)
+bones/11/rotation = Quaternion(-0.700468, 0.00324596, 0.010258, 0.713602)
+bones/12/rotation = Quaternion(0.00222903, 0.0416597, 0.997116, -0.0633954)
+bones/13/rotation = Quaternion(0.0851236, -0.00152616, -0.0121222, 0.996296)
+bones/14/rotation = Quaternion(-0.700468, -0.00324621, -0.0102583, 0.713602)
+bones/15/rotation = Quaternion(0.0448546, 0.705683, -0.705683, -0.0448546)
+bones/16/position = Vector3(0.173753, 0.48972, -0.521312)
+bones/16/rotation = Quaternion(-0.0448546, 0.705683, -0.705683, 0.0448546)
+bones/17/position = Vector3(-0.218809, 0.0623709, 0.0869693)
+bones/17/rotation = Quaternion(0.0341924, 0.70628, 0.70628, 0.0341924)
+bones/18/position = Vector3(0.217985, 0.0623709, 0.0869693)
 
 [node name="ItemSpawner" parent="Body" instance=ExtResource("10_ndv3d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.754396, 0.496775, 0.934435)

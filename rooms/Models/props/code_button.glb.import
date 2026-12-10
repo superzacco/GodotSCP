@@ -36,11 +36,55 @@ _subresources={
 "materials": {
 "keypad": {
 "use_external/enabled": true,
-"use_external/path": "uid://cn2v6j5wve0cp"
+"use_external/path": "uid://6rl3n8uqt12v"
 },
 "keys": {
 "use_external/enabled": true,
 "use_external/path": "uid://dufh6j26iht48"
+}
+},
+"nodes": {
+"PATH:Buttons/0": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/1": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/2": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/3": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/4": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/5": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/6": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/7": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/8": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/9": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/open": {
+"mesh_instance/layers": 513
+},
+"PATH:Buttons/stop": {
+"mesh_instance/layers": 513
+},
+"PATH:Cube": {
+"mesh_instance/layers": 513
+},
+"PATH:Cube_001": {
+"mesh_instance/layers": 513
 }
 }
 }

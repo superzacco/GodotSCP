@@ -3,14 +3,14 @@
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_0oga3"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_co1fu"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_6vsds"]
-[ext_resource type="PackedScene" uid="uid://bg8s3ptjar70v" path="res://rooms/Models/LConHallOffices001.blend" id="5_0oga3"]
+[ext_resource type="PackedScene" uid="uid://ca36k5ossftw1" path="res://rooms/Models/LConHallOffices001.glb" id="5_0oga3"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_khers"]
-[ext_resource type="PackedScene" uid="uid://bk6sp4pjff341" path="res://rooms/Models/props/officechair.blend" id="6_co1fu"]
-[ext_resource type="PackedScene" uid="uid://bogo1qqfqjh7y" path="res://rooms/Models/props/filecabinet.blend" id="6_e4mrw"]
-[ext_resource type="PackedScene" uid="uid://bko55qdmctjdd" path="res://rooms/Models/props/shelf02.blend" id="7_3i1cp"]
-[ext_resource type="PackedScene" uid="uid://clio6gtdcd1hb" path="res://rooms/Models/props/table.blend" id="7_6vsds"]
-[ext_resource type="PackedScene" uid="uid://ddd37kr5i5jjw" path="res://rooms/Models/props/computer_monitor.blend" id="10_f3rda"]
-[ext_resource type="PackedScene" uid="uid://ccajjv5le4hk2" path="res://rooms/Models/props/computer_tower.blend" id="11_dgoxn"]
+[ext_resource type="PackedScene" uid="uid://bltoj2r4j3gmu" path="res://rooms/Models/props/officechair.glb" id="6_co1fu"]
+[ext_resource type="PackedScene" uid="uid://dwtqxm0p6gpop" path="res://rooms/Models/props/filecabinet.glb" id="6_e4mrw"]
+[ext_resource type="PackedScene" uid="uid://cqq74i0qqc0xt" path="res://rooms/Models/props/shelf02.glb" id="7_3i1cp"]
+[ext_resource type="PackedScene" uid="uid://c00f5yblx2ef2" path="res://rooms/Models/props/table.glb" id="7_6vsds"]
+[ext_resource type="PackedScene" uid="uid://dtecaatffgnvx" path="res://rooms/Models/props/computer_monitor.glb" id="10_f3rda"]
+[ext_resource type="PackedScene" uid="uid://d35tcdvvk4skh" path="res://rooms/Models/props/computer_tower.glb" id="11_dgoxn"]
 [ext_resource type="PackedScene" uid="uid://b5pov58cv2r8a" path="res://entities/items/papers/documents/173_document.tscn" id="12_f3rda"]
 [ext_resource type="PackedScene" uid="uid://c1vyvsa34747c" path="res://entities/items/cards/keycard00.tscn" id="13_dgoxn"]
 [ext_resource type="PackedScene" uid="uid://c8ym5kkq63x8p" path="res://entities/SCPs/485/485_item.tscn" id="14_dgoxn"]
@@ -109,5 +109,4 @@ transform = Transform3D(0.662999, 0, 0.74862, 0, 1, 0, -0.74862, 0, 0.662999, -2
 
 [node name="SCP485" parent="." instance=ExtResource("14_dgoxn")]
 transform = Transform3D(0.833346, 0, 0.552752, 0, 1, 0, -0.552752, 0, 0.833346, -0.545249, -0.31492, -0.707771)
-onlyThisAmtCanExist = 1
 onlyOneString = "485"

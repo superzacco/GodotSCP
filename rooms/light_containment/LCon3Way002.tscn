@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="2_uvy47"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_qn1si"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="4_cdfxp"]
-[ext_resource type="PackedScene" uid="uid://cxag57gkoiwjc" path="res://rooms/Models/LCon3Way002.blend" id="5_xi4cy"]
+[ext_resource type="PackedScene" uid="uid://doshgc4qfslr2" path="res://rooms/Models/LCon3Way002.glb" id="5_xi4cy"]
 
 [node name="LCon3Way002" type="Node3D" groups=["room"]]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
@@ -25,7 +25,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, -7.5)
 [node name="RoomArea" parent="." instance=ExtResource("3_qn1si")]
 
 [node name="Light2" parent="." instance=ExtResource("4_cdfxp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.31135e-07, 1.82672, -1.5)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.31135e-07, 1.78881, -1.5)
 brightness = 0.5
 
 [node name="LCon3Way002" parent="." instance=ExtResource("5_xi4cy")]

@@ -140,8 +140,8 @@ ExtResource("12_qkpxi"): 1
 })
 fillerHConTwoWayHalls = Dictionary[PackedScene, int]({
 ExtResource("13_5q0nq"): 5,
-ExtResource("22_0loja"): 50,
-ExtResource("30_gdvew"): 20,
+ExtResource("22_0loja"): 20,
+ExtResource("30_gdvew"): 50,
 ExtResource("24_r4ag1"): 10
 })
 fillerHConThreeWayHalls = Dictionary[PackedScene, int]({
@@ -267,7 +267,6 @@ spawn_path = NodePath("..")
 
 [node name="LConHall003" parent="Facility/FacilityRegion" instance=ExtResource("12_ids8r")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.5046, 0)
-visible = false
 addSelfToFacility = true
 
 [node name="keycard01" parent="Facility/FacilityRegion/LConHall003" instance=ExtResource("71_ygd8o")]
@@ -275,7 +274,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4501, -0.90118, 0.302447)
 
 [node name="049Chamber" parent="Facility/FacilityRegion" instance=ExtResource("59_tm6hj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.40261, -34.428, 0)
-visible = false
 addSelfToFacility = true
 
 [node name="PlayerSpawner" type="MultiplayerSpawner" parent="Facility"]

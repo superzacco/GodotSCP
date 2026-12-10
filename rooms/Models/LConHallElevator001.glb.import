@@ -1,0 +1,67 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://chcfj31p8iyy3"
+path="res://.godot/imported/LConHallElevator001.glb-3e0a4fe1ba9c6a394f56edd7359f9a39.scn"
+
+[deps]
+
+source_file="res://rooms/Models/LConHallElevator001.glb"
+dest_files=["res://.godot/imported/LConHallElevator001.glb-3e0a4fe1ba9c6a394f56edd7359f9a39.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+_subresources={
+"materials": {
+"MPS": {
+"use_external/enabled": true,
+"use_external/path": "uid://deppjs0tcxpv5"
+},
+"Material": {
+"use_external/enabled": true,
+"use_external/path": "uid://dem1q1cmigkl5"
+},
+"conc": {
+"use_external/enabled": true,
+"use_external/path": "uid://cd6by70xopuqp"
+},
+"ww1": {
+"use_external/enabled": true,
+"use_external/path": "uid://c23fwuw7abcnw"
+},
+"ww3": {
+"use_external/enabled": true,
+"use_external/path": "uid://pg0b5biw7qty"
+}
+},
+"nodes": {
+"PATH:Room": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
+}
+}
+gltf/naming_version=1
+gltf/embedded_image_handling=1

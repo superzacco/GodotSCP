@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://r4xwr1jt8e56"
-path="res://.godot/imported/runicon.png-77de5f227201b5b8c26949bb606a9f95.ctex"
+path="res://.godot/imported/runicon.png-9c638d89195fec03371ed9cd48ea3cbd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://entities/ui/runicon.png"
-dest_files=["res://.godot/imported/runicon.png-77de5f227201b5b8c26949bb606a9f95.ctex"]
+source_file="res://entities/UI/runicon.png"
+dest_files=["res://.godot/imported/runicon.png-9c638d89195fec03371ed9cd48ea3cbd.ctex"]
 
 [params]
 

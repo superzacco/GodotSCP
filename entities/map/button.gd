@@ -6,9 +6,9 @@ signal activated
 @export var animationPlayer: AnimationPlayer
 
 @export var doorsToControl: Array[Door]
+@export var rejectionText: String = "You press the button, but nothing happens."
 @export var rejectionTxtNoKeycard: String = "You need a keycard to open this door."
-@export var rejectionText: String
-@export var rejectionTextKeycard: String
+@export var rejectionTextKeycard: String = "You insert the keycard, but nothing happens."
 @export var wontOpen: bool = false
 @export var disabled: bool = false
 

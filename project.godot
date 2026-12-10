@@ -179,6 +179,8 @@ rightclick={
 
 [layer_names]
 
+3d_render/layer_1="(APPLY WORLD DECALS)"
+3d_render/layer_2="(DO NOT APPLY WORLD DECALS)"
 3d_physics/layer_1="World/Player"
 3d_navigation/layer_1="World"
 3d_physics/layer_2="Items/Interaction/Buttons"

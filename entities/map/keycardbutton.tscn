@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://43b63rsi0bu"]
 
 [ext_resource type="Script" uid="uid://bim4xj0veqqml" path="res://entities/map/button.gd" id="1_03tv8"]
-[ext_resource type="PackedScene" uid="uid://ca60psdd8pb3r" path="res://rooms/Models/props/keycard_button.glb" id="2_eq4w6"]
+[ext_resource type="PackedScene" uid="uid://bfr1wj8gpbnjj" path="res://rooms/Models/props/keycard_button.glb" id="2_eq4w6"]
 [ext_resource type="AudioStream" uid="uid://dik34y7uc2hu4" path="res://audio/interaction/keycard.ogg" id="3_iorrf"]
 [ext_resource type="AudioStream" uid="uid://bubr0tua8g3a1" path="res://audio/interaction/button.ogg" id="4_2c2s2"]
 [ext_resource type="AudioStream" uid="uid://cv8klmw5ma6d3" path="res://audio/interaction/keycard_fail.ogg" id="4_of0dn"]
@@ -16,6 +16,7 @@ size = Vector3(0.25, 0.4, 0.1)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_03tv8")
+rejectionTextKeycard = "You insert the keycard, but nothing happens."
 buttonType = 1
 
 [node name="keycard_button" parent="." instance=ExtResource("2_eq4w6")]

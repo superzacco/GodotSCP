@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://c5u47f2nm250v"]
+[gd_scene load_steps=12 format=3 uid="uid://c5u47f2nm250v"]
 
 [ext_resource type="Script" uid="uid://b4hkt371bto7b" path="res://entities/map/door.gd" id="1_k0b0q"]
 [ext_resource type="AudioStream" uid="uid://sel20olb4ej" path="res://audio/door/ElevatorOpen0.ogg" id="2_32xy4"]
@@ -7,9 +7,8 @@
 [ext_resource type="AudioStream" uid="uid://dqlnhcil2dsdb" path="res://audio/door/ElevatorClose0.ogg" id="5_351km"]
 [ext_resource type="AudioStream" uid="uid://botuq87hxxeoo" path="res://audio/door/ElevatorClose1.ogg" id="6_shu0q"]
 [ext_resource type="AudioStream" uid="uid://byjtps1lpig5x" path="res://audio/door/ElevatorClose2.ogg" id="7_5xeaa"]
-[ext_resource type="PackedScene" uid="uid://bkdx7mrq3i8fg" path="res://rooms/Models/props/elevator_door.glb" id="8_d6s0s"]
+[ext_resource type="PackedScene" uid="uid://wx0fuxmf0lel" path="res://rooms/Models/props/elevator_door.glb" id="8_d6s0s"]
 [ext_resource type="AudioStream" uid="uid://bns07jalibbvv" path="res://audio/door/DoorOpen0.ogg" id="10_lhu1w"]
-[ext_resource type="AudioStream" uid="uid://6lqvdnc7dich" path="res://audio/door/DoorClose0.ogg" id="11_8w5a3"]
 [ext_resource type="AudioStream" uid="uid://cq3n6dw3jwkfx" path="res://audio/scps/173/DoorOpen173.ogg" id="12_48vdd"]
 [ext_resource type="PackedScene" uid="uid://3fj6oi00l83" path="res://entities/map/elevator_button.tscn" id="12_k0b0q"]
 
@@ -37,7 +36,7 @@ bus = &"Sound Effects"
 attenuation_filter_db = 0.0
 
 [node name="Close" type="AudioStreamPlayer3D" parent="."]
-stream = ExtResource("11_8w5a3")
+stream = ExtResource("6_shu0q")
 attenuation_model = 3
 volume_db = -6.0
 bus = &"Sound Effects"

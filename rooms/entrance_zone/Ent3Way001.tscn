@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="2_4k4g6"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="3_fgs8u"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="4_ci413"]
-[ext_resource type="PackedScene" uid="uid://1k8ujsy7wb22" path="res://rooms/Models/Ent3Way001.blend" id="5_2vqjk"]
+[ext_resource type="PackedScene" uid="uid://c34ix110ts0ol" path="res://rooms/Models/Ent3Way001.glb" id="5_2vqjk"]
 
 [node name="EntHall001" type="Node3D"]
 script = ExtResource("1_2vqjk")

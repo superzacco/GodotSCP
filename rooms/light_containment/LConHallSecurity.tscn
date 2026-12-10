@@ -1,19 +1,21 @@
-[gd_scene load_steps=15 format=3 uid="uid://cwnm4r4t5d1r4"]
+[gd_scene load_steps=17 format=3 uid="uid://cwnm4r4t5d1r4"]
 
 [ext_resource type="PackedScene" uid="uid://dh0aj5tcd68wg" path="res://util/teleport_point.tscn" id="2_feel7"]
-[ext_resource type="PackedScene" uid="uid://yxdd6pk75vvr" path="res://rooms/Models/LConHallSecurity.blend" id="2_q2jgq"]
+[ext_resource type="PackedScene" uid="uid://gnep31ksi715" path="res://rooms/Models/LConHallSecurity.glb" id="2_q2jgq"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_7poyc"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_nr1gn"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_pndu1"]
-[ext_resource type="PackedScene" uid="uid://clh1jetdbvjpl" path="res://rooms/Models/props/metal_detector.blend" id="6_ysalm"]
-[ext_resource type="PackedScene" uid="uid://bk6sp4pjff341" path="res://rooms/Models/props/officechair.blend" id="7_0lvga"]
-[ext_resource type="PackedScene" uid="uid://dbjb5srvh6e8t" path="res://rooms/Models/props/barrier_3m.blend" id="7_7poyc"]
-[ext_resource type="PackedScene" uid="uid://clio6gtdcd1hb" path="res://rooms/Models/props/table.blend" id="8_pp006"]
-[ext_resource type="PackedScene" uid="uid://bvvt0ft5h2acn" path="res://rooms/Models/props/bench.blend" id="9_avfiv"]
-[ext_resource type="PackedScene" uid="uid://bogo1qqfqjh7y" path="res://rooms/Models/props/filecabinet.blend" id="11_feel7"]
+[ext_resource type="PackedScene" uid="uid://bltoj2r4j3gmu" path="res://rooms/Models/props/officechair.glb" id="7_0lvga"]
+[ext_resource type="PackedScene" uid="uid://drfs6g3tdgx6o" path="res://rooms/Models/props/barrier_3m.glb" id="7_7poyc"]
+[ext_resource type="PackedScene" uid="uid://c3kdkf6sa7br0" path="res://rooms/Models/props/surveillance_sign.glb" id="7_583kw"]
+[ext_resource type="PackedScene" uid="uid://bi86w2rygg2ki" path="res://entities/map/metal_detector/metal_detector.tscn" id="7_feel7"]
+[ext_resource type="PackedScene" uid="uid://c00f5yblx2ef2" path="res://rooms/Models/props/table.glb" id="8_pp006"]
+[ext_resource type="PackedScene" uid="uid://f4sbj7ldsntb" path="res://rooms/Models/props/bench.glb" id="9_avfiv"]
+[ext_resource type="PackedScene" uid="uid://dwtqxm0p6gpop" path="res://rooms/Models/props/filecabinet.glb" id="11_feel7"]
 [ext_resource type="PackedScene" uid="uid://7l4nci6wjc8r" path="res://entities/map/keycard_door.tscn" id="12_pp006"]
 [ext_resource type="PackedScene" uid="uid://gnt4w7c6am81" path="res://entities/map/lever.tscn" id="13_avfiv"]
 [ext_resource type="Script" uid="uid://f7uakbpm57cu" path="res://rooms/light_containment/security_room.gd" id="13_feel7"]
+[ext_resource type="AudioStream" uid="uid://6lqvdnc7dich" path="res://audio/door/DoorClose0.ogg" id="14_vvgtx"]
 
 [node name="LConSecurityHall" type="Node3D" groups=["room"]]
 script = ExtResource("13_feel7")
@@ -67,8 +69,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, -7.5)
 
 [node name="Props" type="Node3D" parent="."]
 
-[node name="metal_detector" parent="Props" instance=ExtResource("6_ysalm")]
-transform = Transform3D(-0.928414, 0, -0.371546, 0, 1, 0, 0.371546, 0, -0.928414, -1.64293, 0.25124, 0.137011)
+[node name="surveillance_sign" parent="Props" instance=ExtResource("7_583kw")]
+transform = Transform3D(0.501154, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 5.474, 1.16, -2.70308)
+
+[node name="MetalDetector" parent="Props" instance=ExtResource("7_feel7")]
+transform = Transform3D(-0.82809, 0, -0.560596, 0, 1, 0, 0.560596, 0, -0.82809, -2.22979, 0.242704, -0.0980273)
 
 [node name="officechair" parent="Props" instance=ExtResource("7_0lvga")]
 transform = Transform3D(0.253539, 0, 0.967325, 0, 1, 0, -0.967325, 0, 0.253539, -5.50207, -1.15223, 4.06533)
@@ -83,29 +88,61 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.31833, -0.648736, -7)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.07658, -0.648736, -7)
 
 [node name="barrier_3m" parent="Props" instance=ExtResource("7_7poyc")]
-transform = Transform3D(0.705562, 0, 0.708648, 0, 1, 0, -0.708648, 0, 0.705562, 0.573258, -0.115593, -1.62903)
+transform = Transform3D(0.910567, 0, 0.550306, 0, 1, 0, -0.600135, 0, 0.834963, 0.161472, -0.115593, -1.89134)
 
 [node name="filecabinet" parent="Props" instance=ExtResource("11_feel7")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -6.18303, -0.652436, 1.55618)
 
 [node name="barrier_3m2" parent="Props" instance=ExtResource("7_7poyc")]
-transform = Transform3D(1.40214, 0, 0.00167546, 0, 1, 0, -0.00234924, 0, 0.999999, -4.53449, -0.115593, 0.345018)
+transform = Transform3D(1.16302, 0, -0.181759, 0, 1, 0, 0.215028, 0, 0.983077, -4.81993, -0.115593, -0.222801)
 
 [node name="Doors" type="Node3D" parent="."]
 
 [node name="KeycardDoor" parent="Doors" instance=ExtResource("12_pp006")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.38561, 3.22382, -1.51267)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.649, 3.23935, -1.51267)
+
+[node name="Skeleton3D" parent="Doors/KeycardDoor/door_lcon/Armature" index="0"]
+bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
+bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
+
+[node name="door2-col" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+
+[node name="doorside_2" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
+
+[node name="door-col" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+
+[node name="doorside_1" parent="Doors/KeycardDoor/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
 
 [node name="Keycardbutton" parent="Doors/KeycardDoor" index="1"]
 transform = Transform3D(1.31134e-07, 0, 1, 0, 1, 0, -1, 0, 1.31134e-07, 1.03955, 0, 0.784002)
 keycardLevel = 3
 
 [node name="Keycardbutton2" parent="Doors/KeycardDoor" index="2"]
-transform = Transform3D(-2.18557e-07, 8.74228e-08, -1, 1.14641e-14, 1, 8.74228e-08, 1, 7.64274e-15, -2.18557e-07, -1.09253, 0, -0.681848)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.06923, 2.53554e-09, -0.252613)
 keycardLevel = 3
 
 [node name="KeycardDoor2" parent="Doors" instance=ExtResource("12_pp006")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.31051, 3.24984, 3.38997)
+
+[node name="Skeleton3D" parent="Doors/KeycardDoor2/door_lcon/Armature" index="0"]
+bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
+bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
+
+[node name="door2-col" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
+
+[node name="doorside_2" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 1.12666, -2.10321e-14)
+
+[node name="door-col" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 0.223337, -3.21865e-07)
+
+[node name="doorside_1" parent="Doors/KeycardDoor2/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -1.12666, 2.84217e-16)
 
 [node name="Keycardbutton" parent="Doors/KeycardDoor2" index="1"]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 1.23398, 0, 0.258565)
@@ -114,6 +151,9 @@ keycardLevel = 3
 [node name="Keycardbutton2" parent="Doors/KeycardDoor2" index="2"]
 transform = Transform3D(-2.18557e-07, 8.74228e-08, -1, 1.14641e-14, 1, 8.74228e-08, 1, 7.64274e-15, -2.18557e-07, -1.14463, 0, -0.850374)
 keycardLevel = 3
+
+[node name="Close" parent="Doors/KeycardDoor2" index="4"]
+stream = ExtResource("14_vvgtx")
 
 [node name="SecurityRoom" type="Node3D" parent="."]
 
@@ -124,6 +164,6 @@ lockAfterActivating = true
 [connection signal="lever_activated" from="SecurityRoom/Lever" to="." method="checkpoint_unlock_lever_flipped"]
 
 [editable path="Doors/KeycardDoor"]
-[editable path="Doors/KeycardDoor/door"]
+[editable path="Doors/KeycardDoor/door_lcon"]
 [editable path="Doors/KeycardDoor2"]
-[editable path="Doors/KeycardDoor2/door"]
+[editable path="Doors/KeycardDoor2/door_lcon"]

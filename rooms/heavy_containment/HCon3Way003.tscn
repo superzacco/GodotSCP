@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3 uid="uid://q8e3pdinf228"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_wo41y"]
-[ext_resource type="PackedScene" uid="uid://46shb701ppa5" path="res://rooms/Models/HCon3Way003.blend" id="2_wo41y"]
+[ext_resource type="PackedScene" uid="uid://4ot7qicu0qdi" path="res://rooms/Models/HCon3Way003.glb" id="2_wo41y"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_tl2n1"]
 [ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_eas7v"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_dju6e"]

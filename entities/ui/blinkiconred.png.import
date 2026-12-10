@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3dq2bagvoda4"
-path="res://.godot/imported/blinkiconred.png-845db96259f5a01c1e2a813a4af9c3c1.ctex"
+path="res://.godot/imported/blinkiconred.png-40173092a6b20f65665ab3e9a9d73bd2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://entities/ui/blinkiconred.png"
-dest_files=["res://.godot/imported/blinkiconred.png-845db96259f5a01c1e2a813a4af9c3c1.ctex"]
+source_file="res://entities/UI/blinkiconred.png"
+dest_files=["res://.godot/imported/blinkiconred.png-40173092a6b20f65665ab3e9a9d73bd2.ctex"]
 
 [params]
 
