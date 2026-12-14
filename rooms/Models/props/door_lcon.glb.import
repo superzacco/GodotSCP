@@ -42,6 +42,23 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://h7xmxtd7ufxv"
 }
+},
+"nodes": {
+"PATH:Armature/Skeleton3D/door-col/door": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:Armature/Skeleton3D/door2-col/door2": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:doorframe": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

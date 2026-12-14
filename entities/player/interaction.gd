@@ -27,7 +27,8 @@ func _input(event: InputEvent) -> void:
 	if !is_multiplayer_authority():
 		return
 	
-	if event.is_action_pressed("interact") and nearestInteractable != null:
+	if event.is_action_pressed("interact") \
+		and nearestInteractable != null and !GlobalPlayerVariables.immutableMenuOpen:
 		on_click_interactable()
 
 

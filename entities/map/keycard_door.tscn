@@ -55,8 +55,7 @@ doorsToControl = [NodePath("..")]
 stream = ExtResource("4_g8fdx")
 
 [node name="Close" type="AudioStreamPlayer3D" parent="."]
-stream = ExtResource("7_vbm6u")
-stream_paused = true
+stream = ExtResource("6_xcrkh")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 0)

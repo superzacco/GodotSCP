@@ -1,4 +1,4 @@
-extends AudioStreamPlayer3D
+extends AudioStreamPlayer
 
 
 func _ready() -> void:
@@ -6,7 +6,7 @@ func _ready() -> void:
 	SignalBus.come_back_sounds.connect(come_back)
 
 func shut_up():
-	self.stop()
+	stop()
 
 func come_back():
-	self.play()
+	play()

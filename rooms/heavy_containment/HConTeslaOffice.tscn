@@ -28,8 +28,8 @@ transform = Transform3D(-0.647, 0, -9.61843e-08, 0, 1.2, 0, 9.76943e-08, 0, -0.6
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1.95, 0.07, 3.8)
 
 [node name="Skeleton3D" parent="Door/door_lcon/Armature" index="0"]
-bones/0/position = Vector3(-3.41486e-08, 1.12666, 2.84217e-16)
-bones/3/position = Vector3(-8.50607e-08, -1.12666, 2.84217e-16)
+bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
+bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
 
 [node name="door2-col" parent="Door/door_lcon/Armature/Skeleton3D" index="0"]
 transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -0.223337, -3.11137e-07)
@@ -48,9 +48,6 @@ keycardLevel = 3
 
 [node name="Keycardbutton2" parent="Door" index="2"]
 keycardLevel = 3
-
-[node name="Close" parent="Door" index="4"]
-stream_paused = false
 
 [node name="Points" type="Node3D" parent="."]
 

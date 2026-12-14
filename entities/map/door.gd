@@ -11,8 +11,7 @@ class_name Door
 @export var openOnSpawn: bool = false:
 	set(v):
 		openOnSpawn = v
-		if openOnSpawn: animationPlayer.play("open")
-		if !openOnSpawn: animationPlayer.play("close")
+		if is_node_ready(): set_to_state(openOnSpawn)
 
 @export var closableBy079: bool = false
 @export var openableBy173: bool = false
@@ -23,19 +22,19 @@ var doorOpen: bool = false
 var opening: bool = false
 
 func _ready() -> void:
-	if !openOnSpawn: close()
-	else: open()
-	
-	if !Engine.is_editor_hint():
-		await SignalBus.level_generation_finished
-		if !openOnSpawn: close()
+	set_to_state(openOnSpawn)
 	
 	if multiplayer.is_server():
-		if ZFunc.randInPercent(4) and closableBy079 == true:
+		var doorRng := RandomNumberGenerator.new()
+		doorRng.seed = hash(str(GameManager.seed) + str(get_path()))
+		if doorRng.randf_range(0, 100) <= 4 and closableBy079 == true:
 			open.rpc()
-	
-	if openOnSpawn:
-		open()
+
+func set_to_state(isOpen: bool):
+	if !animationPlayer: return
+	animationPlayer.play("open" if isOpen else "close")
+	animationPlayer.seek(animationPlayer.current_animation_length, true)
+	doorOpen = isOpen
 
 @rpc("reliable", "call_local", "any_peer")
 func toggle_door():

@@ -1,7 +1,10 @@
-[gd_scene load_steps=3 format=3 uid="uid://in88povndonb"]
+[gd_scene load_steps=4 format=3 uid="uid://in88povndonb"]
 
-[ext_resource type="Script" uid="uid://ci4tjr8gfmvrd" path="res://entities/ui/inventory_screen.gd" id="1_molo7"]
-[ext_resource type="PackedScene" uid="uid://coiiycrsxeol7" path="res://entities/ui/inventoryslot.tscn" id="2_molo7"]
+[ext_resource type="Script" uid="uid://ci4tjr8gfmvrd" path="res://entities/UI/inventory_screen.gd" id="1_molo7"]
+[ext_resource type="PackedScene" uid="uid://coiiycrsxeol7" path="res://entities/UI/inventoryslot.tscn" id="2_molo7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_molo7"]
+bg_color = Color(0, 0, 0, 0.196078)
 
 [node name="InventoryScreen" type="Control" node_paths=PackedStringArray("slotsNode")]
 layout_mode = 3
@@ -15,17 +18,21 @@ size_flags_vertical = 4
 script = ExtResource("1_molo7")
 slotsNode = NodePath("Slots")
 
-[node name="Slots" type="GridContainer" parent="."]
+[node name="Panel" type="Panel" parent="."]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -128.0
-offset_top = -80.0
-offset_right = 128.0
-offset_bottom = 80.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_molo7")
+
+[node name="Slots" type="GridContainer" parent="."]
+layout_mode = 2
+offset_left = 512.0
+offset_top = 280.0
+offset_right = 768.0
+offset_bottom = 440.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/h_separation = 32

@@ -70,6 +70,23 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://byf4byblbixrw"
 }
+},
+"nodes": {
+"PATH:catwalk": {
+"generate/physics": true,
+"physics/layer": 35,
+"physics/mask": 3
+},
+"PATH:electromagnet-control/Skeleton3D/electromagnet-col/electromagnet": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:rooom": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

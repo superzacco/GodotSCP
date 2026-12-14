@@ -319,6 +319,9 @@ modifier_callback_mode_process = 0
 [node name="gasmask" parent="StuffToRotate/classd001/Armature/Skeleton3D" index="0"]
 transform = Transform3D(1, 1.26342e-09, -4.24e-09, -1.26344e-09, 1, 1.19209e-07, 4.24003e-09, -1.19209e-07, 1, -2.10421e-08, 2.38419e-07, 6.14673e-08)
 
+[node name="gasmask" parent="StuffToRotate/classd001/Armature/Skeleton3D/gasmask" index="0"]
+visible = false
+
 [node name="class_d" parent="StuffToRotate/classd001/Armature/Skeleton3D" index="1"]
 layers = 768
 

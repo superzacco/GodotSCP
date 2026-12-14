@@ -21,7 +21,7 @@ var lookingEnabled: bool = true
 
 var sprintJuice: float = 100
 var blinkJuice: float = 100
-var sensitivity: float = 0.67
+var sensitivity: float = 1.0
 
 var nearbyRoomLights: Array[RoomLight]
 var inPocketDimension: bool = false

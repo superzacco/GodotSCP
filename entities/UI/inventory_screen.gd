@@ -43,15 +43,15 @@ func _input(event: InputEvent) -> void:
 	if !is_multiplayer_authority():
 		return
 	
-	if Input.is_action_just_pressed("inventory"):
-		if inventoryOpen:
-			close_inventory()
-		else:
-			if GlobalPlayerVariables.immutableMenuOpen: return
-			open_inventory()
+	#if Input.is_action_just_pressed("inventory"):
+		#if inventoryOpen:
+			#close_inventory()
+		#else:
+			#if GlobalPlayerVariables.immutableMenuOpen: return
+			#open_inventory()
 	
-	if Input.is_action_just_released("quit") and inventoryOpen:
-		close_inventory()
+	#if Input.is_action_just_released("quit") and inventoryOpen:
+		#close_inventory()
 	
 	if Input.is_action_just_pressed("interact") and inventoryOpen:
 		if GlobalPlayerVariables.hoveredSlot != null:
@@ -187,10 +187,12 @@ func swap_item(prevSlot: InventorySlot, newSlot: InventorySlot):
 		prevSlot.slotText.text = temporaryItem.inventoryName
 
 
+signal inventory_item_equip
 func equip_item(item: Item):
 	if !item.equippable:
 		return
 	
+	inventory_item_equip.emit()
 	item.equipped = true
 	
 	var itemTypes := Item.ItemType

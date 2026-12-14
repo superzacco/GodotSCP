@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="4_38gao"]
 [ext_resource type="PackedScene" uid="uid://dt8gg4qen5i7k" path="res://rooms/Models/EntEnd001.glb" id="5_bkcqj"]
 
-
 [node name="EntHall001" type="Node3D"]
 script = ExtResource("1_bkcqj")
 

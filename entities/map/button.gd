@@ -120,5 +120,6 @@ func activate_things():
 	if extraToControl != null:
 		extraToControl.activate()
 	
+	if !multiplayer.get_remote_sender_id() == multiplayer.get_unique_id(): return
 	for door: Door in doorsToControl:
-		door.toggle_door.rpc()
+			door.toggle_door.rpc()

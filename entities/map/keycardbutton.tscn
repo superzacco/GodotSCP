@@ -16,7 +16,6 @@ size = Vector3(0.25, 0.4, 0.1)
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_03tv8")
-rejectionTextKeycard = "You insert the keycard, but nothing happens."
 buttonType = 1
 
 [node name="keycard_button" parent="." instance=ExtResource("2_eq4w6")]
@@ -51,3 +50,5 @@ bus = &"Sound Effects"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0018982, 0.0022583, 0.0112529)
 shape = SubResource("BoxShape3D_of0dn")
+
+[editable path="keycard_button"]

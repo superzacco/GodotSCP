@@ -36,7 +36,7 @@ bus = &"Sound Effects"
 attenuation_filter_db = 0.0
 
 [node name="Close" type="AudioStreamPlayer3D" parent="."]
-stream = ExtResource("6_shu0q")
+stream = ExtResource("7_5xeaa")
 attenuation_model = 3
 volume_db = -6.0
 bus = &"Sound Effects"

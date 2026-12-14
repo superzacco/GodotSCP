@@ -26,12 +26,12 @@ func _physics_process(delta: float) -> void:
 	if can_move():
 		update_handle_pos.rpc(clamp(handle.rotation_degrees.x, 2.0, 178.0))
 	
-	if handle.rotation_degrees.x > 160.0 and !leverActivated:
-		lock_handle_up.rpc()
-	if handle.rotation_degrees.x < 20.0 and leverActivated:
-		lock_handle_down.rpc()
-	
-	if !interacting:
+	if interacting:
+		if handle.rotation_degrees.x > 160.0 and !leverActivated:
+			lock_handle_up.rpc()
+		if handle.rotation_degrees.x < 20.0 and leverActivated:
+			lock_handle_down.rpc()
+	else:
 		if leverActivated:
 			handle.rotation_degrees.x = lerp(handle.rotation_degrees.x, 175.0, .1)
 		else:
@@ -56,7 +56,7 @@ func can_move() -> bool:
 	return true
 
 
-@rpc("any_peer", "call_local", "unreliable")
+@rpc("any_peer", "call_local", "reliable")
 func lock_handle_up():
 	lever_activated.emit()
 	
@@ -65,7 +65,7 @@ func lock_handle_up():
 	interacting = false
 
 
-@rpc("any_peer", "call_local", "unreliable")
+@rpc("any_peer", "call_local", "reliable")
 func lock_handle_down():
 	lever_deactivated.emit()
 	

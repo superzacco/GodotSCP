@@ -1,27 +1,82 @@
-[gd_scene load_steps=23 format=3 uid="uid://xrdd7v6d2fs"]
+[gd_scene load_steps=34 format=3 uid="uid://xrdd7v6d2fs"]
 
 [ext_resource type="Texture2D" uid="uid://ltthbch67w2c" path="res://entities/items/tools/gasmask/gasmaskoverlay.png" id="1_1viem"]
-[ext_resource type="PackedScene" uid="uid://wp2hdd66ssek" path="res://entities/ui/console.tscn" id="1_oefnm"]
-[ext_resource type="PackedScene" uid="uid://in88povndonb" path="res://entities/ui/inventory_screen.tscn" id="2_suasf"]
-[ext_resource type="PackedScene" uid="uid://byhqb7aruaxym" path="res://entities/ui/pause_menu.tscn" id="3_djdyh"]
-[ext_resource type="Texture2D" uid="uid://cnmyvh6rwbwrl" path="res://entities/ui/heldItem.png" id="3_rqao8"]
-[ext_resource type="Script" uid="uid://bn30dqa22rgfe" path="res://entities/ui/gas_mask_overlay.gd" id="3_xfjp2"]
-[ext_resource type="Script" uid="uid://csco5m1d83kxb" path="res://entities/ui/sprintandblinkmeters.gd" id="4_3l1o5"]
-[ext_resource type="PackedScene" uid="uid://bag6p3urio3y0" path="res://entities/ui/readable_papers_ui.tscn" id="4_k0imp"]
-[ext_resource type="PackedScene" uid="uid://bjfo7losv4148" path="res://entities/ui/version_info.tscn" id="6_xuvmb"]
-[ext_resource type="Texture2D" uid="uid://cwtnu1jfg1yq2" path="res://entities/ui/barssmall.png" id="8_ssjkm"]
-[ext_resource type="Texture2D" uid="uid://2krnocco57xw" path="res://entities/ui/blinkicon.png" id="8_u7ke3"]
-[ext_resource type="Texture2D" uid="uid://dgbidklhovw1r" path="res://entities/ui/outlinesmall.png" id="9_bkcom"]
-[ext_resource type="Texture2D" uid="uid://c3dq2bagvoda4" path="res://entities/ui/blinkiconred.png" id="9_lpd0h"]
+[ext_resource type="PackedScene" uid="uid://wp2hdd66ssek" path="res://entities/UI/console.tscn" id="1_oefnm"]
+[ext_resource type="PackedScene" uid="uid://in88povndonb" path="res://entities/UI/inventory_screen.tscn" id="2_suasf"]
+[ext_resource type="PackedScene" uid="uid://byhqb7aruaxym" path="res://entities/UI/pause_menu.tscn" id="3_djdyh"]
+[ext_resource type="Texture2D" uid="uid://cnmyvh6rwbwrl" path="res://entities/UI/heldItem.png" id="3_rqao8"]
+[ext_resource type="Script" uid="uid://bn30dqa22rgfe" path="res://entities/UI/gas_mask_overlay.gd" id="3_xfjp2"]
+[ext_resource type="Script" uid="uid://csco5m1d83kxb" path="res://entities/UI/sprintandblinkmeters.gd" id="4_3l1o5"]
+[ext_resource type="PackedScene" uid="uid://bag6p3urio3y0" path="res://entities/UI/readable_papers_ui.tscn" id="4_k0imp"]
+[ext_resource type="PackedScene" uid="uid://bjfo7losv4148" path="res://entities/UI/version_info.tscn" id="6_xuvmb"]
+[ext_resource type="Texture2D" uid="uid://cwtnu1jfg1yq2" path="res://entities/UI/barssmall.png" id="8_ssjkm"]
+[ext_resource type="Texture2D" uid="uid://2krnocco57xw" path="res://entities/UI/blinkicon.png" id="8_u7ke3"]
+[ext_resource type="Texture2D" uid="uid://dgbidklhovw1r" path="res://entities/UI/outlinesmall.png" id="9_bkcom"]
+[ext_resource type="Texture2D" uid="uid://c3dq2bagvoda4" path="res://entities/UI/blinkiconred.png" id="9_lpd0h"]
 [ext_resource type="Texture2D" uid="uid://bdh3xaxpbh8i2" path="res://entities/player/vignette.png" id="9_rqao8"]
-[ext_resource type="Texture2D" uid="uid://r4xwr1jt8e56" path="res://entities/ui/runicon.png" id="10_c6tuf"]
-[ext_resource type="LabelSettings" uid="uid://danhs6c1qv82j" path="res://entities/ui/defaultlabel.tres" id="10_t3by6"]
-[ext_resource type="Texture2D" uid="uid://b23heykbvlrkx" path="res://entities/ui/brightbarssmall.png" id="10_txpl5"]
-[ext_resource type="Script" uid="uid://df3nr6nsrp5kn" path="res://entities/ui/screen_text.gd" id="11_uwlwq"]
-[ext_resource type="Texture2D" uid="uid://bxggraj21k2dq" path="res://entities/ui/320px-Bigrigsovertheroadracing-yourewinner.png" id="16_2jsk5"]
-[ext_resource type="Script" uid="uid://dd05lm145jayr" path="res://entities/ui/win_screen.gd" id="16_ks708"]
-[ext_resource type="PackedScene" uid="uid://bxli2atpce1tr" path="res://entities/ui/debug_info.tscn" id="18_svwow"]
-[ext_resource type="LabelSettings" uid="uid://c34uqg2lfcw6k" path="res://entities/ui/label_bigger.tres" id="18_xuvmb"]
+[ext_resource type="Texture2D" uid="uid://r4xwr1jt8e56" path="res://entities/UI/runicon.png" id="10_c6tuf"]
+[ext_resource type="LabelSettings" uid="uid://danhs6c1qv82j" path="res://entities/UI/defaultlabel.tres" id="10_t3by6"]
+[ext_resource type="Texture2D" uid="uid://b23heykbvlrkx" path="res://entities/UI/brightbarssmall.png" id="10_txpl5"]
+[ext_resource type="Script" uid="uid://df3nr6nsrp5kn" path="res://entities/UI/screen_text.gd" id="11_uwlwq"]
+[ext_resource type="Script" uid="uid://qdqi0h1qh541" path="res://entities/UI/tab_menu.gd" id="15_cwrds"]
+[ext_resource type="Texture2D" uid="uid://bxggraj21k2dq" path="res://entities/UI/320px-Bigrigsovertheroadracing-yourewinner.png" id="16_2jsk5"]
+[ext_resource type="Script" uid="uid://dd05lm145jayr" path="res://entities/UI/win_screen.gd" id="16_ks708"]
+[ext_resource type="PackedScene" uid="uid://bxli2atpce1tr" path="res://entities/UI/debug_info.tscn" id="18_svwow"]
+[ext_resource type="LabelSettings" uid="uid://c34uqg2lfcw6k" path="res://entities/UI/label_bigger.tres" id="18_xuvmb"]
+[ext_resource type="Script" uid="uid://bdylyjlbnn81m" path="res://entities/UI/codex.gd" id="19_81ibw"]
+[ext_resource type="FontFile" uid="uid://bctoxrpor4uxp" path="res://fonts/monospace.medium.ttf" id="19_n1ioj"]
+[ext_resource type="Theme" uid="uid://bpjx0hwrgykuq" path="res://resources/codex_menu.tres" id="20_4tmei"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_81ibw"]
+bg_color = Color(0, 0, 0, 0.0980392)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n1ioj"]
+content_margin_left = 8.0
+content_margin_top = 16.0
+content_margin_right = 8.0
+content_margin_bottom = 16.0
+bg_color = Color(0, 0, 0, 0.196078)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4tmei"]
+bg_color = Color(0, 0, 0, 0.196078)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n1ioj"]
+content_margin_left = 64.0
+content_margin_top = 32.0
+content_margin_bottom = 32.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m46mt"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(1, 0, 0, 0.294118)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ipkeh"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(1, 0.282353, 0.282353, 0.196078)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_67ac3"]
+content_margin_left = 8.0
+content_margin_top = 3.0
+content_margin_right = 8.0
+content_margin_bottom = 3.0
+bg_color = Color(1, 0, 0, 0.294118)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
 
 [node name="UI" type="Control"]
 layout_mode = 3
@@ -56,10 +111,6 @@ mouse_filter = 2
 texture = ExtResource("1_1viem")
 expand_mode = 2
 script = ExtResource("3_xfjp2")
-
-[node name="RedablePapersUI" parent="." instance=ExtResource("4_k0imp")]
-visible = false
-layout_mode = 1
 
 [node name="Meters" type="Control" parent="." node_paths=PackedStringArray("blinkMeter", "sprintMeter", "blinkIcon")]
 layout_mode = 1
@@ -170,7 +221,23 @@ horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("11_uwlwq")
 
-[node name="HeldItemFrame" type="TextureRect" parent="."]
+[node name="DebugInfo" parent="." instance=ExtResource("18_svwow")]
+visible = false
+layout_mode = 1
+
+[node name="Inv&Info" type="Control" parent="." node_paths=PackedStringArray("invScreen", "codex", "buttons")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("15_cwrds")
+invScreen = NodePath("InventoryScreen")
+codex = NodePath("Codex")
+buttons = NodePath("Buttons")
+
+[node name="HeldItemFrame" type="TextureRect" parent="Inv&Info"]
 visible = false
 layout_mode = 1
 anchors_preset = 8
@@ -188,7 +255,7 @@ mouse_filter = 2
 texture = ExtResource("3_rqao8")
 expand_mode = 1
 
-[node name="Item" type="TextureRect" parent="HeldItemFrame"]
+[node name="Item" type="TextureRect" parent="Inv&Info/HeldItemFrame"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -197,14 +264,162 @@ grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 2
 
-[node name="DebugInfo" parent="." instance=ExtResource("18_svwow")]
-visible = false
-layout_mode = 1
-
-[node name="InventoryScreen" parent="." node_paths=PackedStringArray("equippedItemFrame") instance=ExtResource("2_suasf")]
+[node name="InventoryScreen" parent="Inv&Info" node_paths=PackedStringArray("equippedItemFrame") instance=ExtResource("2_suasf")]
 visible = false
 layout_mode = 1
 equippedItemFrame = NodePath("../HeldItemFrame")
+
+[node name="Codex" type="PanelContainer" parent="Inv&Info" node_paths=PackedStringArray("infoButtonsVBOX", "infoTextBox")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_81ibw")
+script = ExtResource("19_81ibw")
+codexTheme = ExtResource("20_4tmei")
+infoButtonsVBOX = NodePath("MarginContainer/HBoxContainer/ButtonsScroll/InfoButtons")
+infoTextBox = NodePath("MarginContainer/HBoxContainer/TextHolder/TextScroll/Label")
+
+[node name="MarginContainer" type="MarginContainer" parent="Inv&Info/Codex"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 42
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Inv&Info/Codex/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ButtonsScroll" type="ScrollContainer" parent="Inv&Info/Codex/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.6
+theme_override_styles/panel = SubResource("StyleBoxFlat_n1ioj")
+
+[node name="InfoButtons" type="VBoxContainer" parent="Inv&Info/Codex/MarginContainer/HBoxContainer/ButtonsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="NothingKnown" type="Label" parent="Inv&Info/Codex/MarginContainer/HBoxContainer/ButtonsScroll/InfoButtons"]
+layout_mode = 2
+text = "Nothing known..."
+label_settings = ExtResource("18_xuvmb")
+horizontal_alignment = 1
+
+[node name="TextHolder" type="Control" parent="Inv&Info/Codex/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextScroll" type="ScrollContainer" parent="Inv&Info/Codex/MarginContainer/HBoxContainer/TextHolder"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -375.0
+offset_top = -323.0
+offset_right = 375.0
+offset_bottom = 323.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_4tmei")
+scroll_vertical_custom_step = 16.0
+vertical_scroll_mode = 4
+
+[node name="Label" type="Label" parent="Inv&Info/Codex/MarginContainer/HBoxContainer/TextHolder/TextScroll"]
+custom_minimum_size = Vector2(128, 256)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("19_n1ioj")
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("StyleBoxEmpty_n1ioj")
+text = "o physical interaction with SCP-106 is allowed at any time. All physical interaction must be approved by no less than a two-thirds vote from O5-Command. Any such interaction must be undertaken in AR-II maximum security sites, after a general non-essential staff evacuation. All staff (Research, Security, Class D, etc.) are to remain at least sixty meters away from the containment cell at all times, except in the event of breach events.
+
+SCP-106 is to be contained in a sealed container, comprised of lead-lined steel. The container will be sealed within forty layers of identical material, each layer separated by no less than 36cm of empty space. Support struts between layers are to be randomly spaced. Container is to remain suspended no less than 60cm from any surface by ELO-IID electromagnetic supports.
+
+Secondary containment area is to be comprised of sixteen spherical “cells”, each filled with various fluids and a random assembly of surfaces and supports. Secondary containment is to be fitted with light systems, capable of flooding the entire assembly with no less than 80,000 lumens of light instantly with no direct human involvement. Both containment areas are to remain under 24 hour surveillance.
+
+Any corrosion observed on any containment cell surfaces, staff members, or other site locations within two hundred meters of SCP-106 are to be reported to Site Security immediately. Any objects or personnel lost to SCP-106 are to be deemed missing/KIA. No recovery attempts are to be made under any circumstances.
+
+Note: Continued research and observation have shown that, when faced with highly complex/random assemblies of structures, SCP-106 can be “confused”, showing a marked delay on entry and exit from said structure. SCP-106 has also shown an aversion to direct, sudden light. This is not manifested in any form of physical damage, but a rapid exit in to the “pocket dimension” generated on solid surfaces.
+
+These observations, along with those of lead-aversion and liquid confusion, have reduced the general escape incidents by 43%. The “primary” cells have also been effective in recovery incidents requiring Recall Protocol ██ -███ -█. Observation is ongoing.
+106door.png
+
+Corrosion damage on the initial recovery cell. Containment procedures have since been revised.
+
+Description: SCP-106 appears to be an elderly humanoid, with a general appearance of advanced decomposition. This appearance may vary, but the “rotting” quality is observed in all forms. SCP-106 is not exceptionally agile, and will remain motionless for days at a time, waiting for prey. SCP-106 is also capable of scaling any vertical surface and can remain suspended upside down indefinitely. When attacking, SCP-106 will attempt to incapacitate prey by damaging major organs, muscle groups, or tendons, then pull disabled prey into its pocket dimension. SCP-106 appears to prefer human prey items in the 10-25 years of age bracket.
+
+SCP-106 causes a “corrosion” effect in all solid matter it touches, engaging a physical breakdown in materials several seconds after contact. This is observed as rusting, rotting, and cracking of materials, and the creation of a black, mucus-like substance similar to the material coating SCP-106. This effect is particularly detrimental to living tissues, and is assumed to be a “pre-digestion” action. Corrosion continues for six hours after contact, after which the effect appears to “burn out”.
+
+SCP-106 is capable of passing through solid matter, leaving behind a large patch of its corrosive mucus. SCP-106 is able to “vanish” inside solid matter, entering what is assumed to be a form of “pocket dimension”. SCP-106 is then able to exit this dimension from any point connected to the initial entry point (examples: “entering” the inner wall of a room, and “exiting” the outer wall. Entering a wall, and exiting from the ceiling). It is unknown if this is the point of origin for SCP-106, or a simple “lair” created by SCP-106.
+
+Limited observation of this “pocket dimension” has shown it to be comprised mostly of halls and rooms, with [DATA EXPUNGED] entry. This activity can continue for days, with some subjected individuals being released for the express purpose of hunting, recapture, [DATA EXPUNGED]."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="HideText" type="Button" parent="Inv&Info/Codex/MarginContainer/HBoxContainer/TextHolder"]
+modulate = Color(1, 0.462745, 0, 1)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -45.0
+offset_top = 2.0
+offset_right = -10.0
+offset_bottom = 28.0
+grow_horizontal = 0
+focus_mode = 0
+theme = ExtResource("20_4tmei")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_m46mt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ipkeh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m46mt")
+theme_override_styles/normal = SubResource("StyleBoxFlat_67ac3")
+text = "<<"
+text_direction = 1
+
+[node name="Buttons" type="MarginContainer" parent="Inv&Info"]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -84.0
+offset_right = 84.0
+offset_bottom = 28.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/margin_top = 8
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Inv&Info/Buttons"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="InventoryButton" type="Button" parent="Inv&Info/Buttons/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("20_4tmei")
+text = "Inventory"
+
+[node name="CodexButton" type="Button" parent="Inv&Info/Buttons/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("20_4tmei")
+text = "Codex"
+
+[node name="RedablePapersUI" parent="." instance=ExtResource("4_k0imp")]
+visible = false
+layout_mode = 1
 
 [node name="WinScreen" type="Control" parent="."]
 visible = false
@@ -254,7 +469,12 @@ visible = false
 layout_mode = 1
 
 [node name="Console" parent="." instance=ExtResource("1_oefnm")]
+visible = false
 layout_mode = 1
 
 [node name="VersionInfo" parent="." instance=ExtResource("6_xuvmb")]
 layout_mode = 1
+
+[connection signal="pressed" from="Inv&Info/Codex/MarginContainer/HBoxContainer/TextHolder/HideText" to="Inv&Info/Codex" method="_on_hide_text_pressed"]
+[connection signal="pressed" from="Inv&Info/Buttons/HBoxContainer/InventoryButton" to="Inv&Info" method="_on_inventory_button_pressed"]
+[connection signal="pressed" from="Inv&Info/Buttons/HBoxContainer/CodexButton" to="Inv&Info" method="_on_codex_button_pressed"]

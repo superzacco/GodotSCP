@@ -62,6 +62,23 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://du66fhqd4k44f"
 }
+},
+"nodes": {
+"PATH:elevator": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:pillars": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:room": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

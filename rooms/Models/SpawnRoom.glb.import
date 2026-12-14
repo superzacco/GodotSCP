@@ -74,6 +74,28 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://pg0b5biw7qty"
 }
+},
+"nodes": {
+"PATH:4-way": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:catwalk": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:cells": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:chamber-173": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

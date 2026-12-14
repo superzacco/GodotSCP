@@ -10,6 +10,7 @@ signal hide_main_menu
 signal facility_manager_ready
 
 # // COMMUNICATION // #
+signal add_codex_knowledge(knowledgeBtnText: String, knowledgeText: String)
 signal show_interaction_text(text: String)
 signal equip_paper(texture: Texture2D)
 signal setup_pd_release_point(point: PDReleasePoint)

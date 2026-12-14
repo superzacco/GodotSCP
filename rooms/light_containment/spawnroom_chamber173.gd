@@ -1,5 +1,6 @@
 extends Room
 
+@export var fullsiteLockdown: AudioStreamPlayer
 @export var doorsToMaybeOpen: Array[Door] = []
 
 func _ready() -> void:
@@ -9,3 +10,5 @@ func _ready() -> void:
 	await SignalBus.level_generation_finished
 	for door: Door in doorsToMaybeOpen:
 		if ZFunc.randInPercent(50): door.open.rpc()
+	fullsiteLockdown.play()
+	

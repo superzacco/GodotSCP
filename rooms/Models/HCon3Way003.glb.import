@@ -54,6 +54,18 @@ _subresources={
 "use_external/enabled": true,
 "use_external/path": "uid://pguvw301x06s"
 }
+},
+"nodes": {
+"PATH:concrete_pillars": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+},
+"PATH:metalhall": {
+"generate/physics": true,
+"physics/layer": 3,
+"physics/mask": 3
+}
 }
 }
 gltf/naming_version=1

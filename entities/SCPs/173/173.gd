@@ -211,8 +211,7 @@ func try_relocate(playAmbiance := false, delay := true):
 		return
 	if roomPlyrDist > tooFarFromPlayers or roomPlyrDist < tooCloseToPlayers:
 		print("too close or too far from players! dist: %s" % roomPlyrDist)
-		if roomPlyrDist > tooFarFromPlayers:
-			try_relocate()
+		try_relocate()
 		return
 	if nearbyRooms.size() <= 0:
 		print("no nearby rooms!")

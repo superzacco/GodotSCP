@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://byhqb7aruaxym"]
 
-[ext_resource type="Script" uid="uid://b1mtd25g2dii2" path="res://entities/ui/pause_menu.gd" id="1_5mxpo"]
-[ext_resource type="Script" uid="uid://bphqnip4y53yd" path="res://entities/ui/options_ui.gd" id="2_163qp"]
+[ext_resource type="Script" uid="uid://b1mtd25g2dii2" path="res://entities/UI/pause_menu.gd" id="1_5mxpo"]
+[ext_resource type="Script" uid="uid://bphqnip4y53yd" path="res://entities/UI/options_ui.gd" id="2_163qp"]
 [ext_resource type="FontFile" uid="uid://c7notye3b6ea3" path="res://fonts/courier-typewriter.ttf" id="2_mhw3w"]
 
 [node name="PauseMenu" type="Control" node_paths=PackedStringArray("primaryMenu", "optionsMenu")]
@@ -205,15 +205,14 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_fonts/font = ExtResource("2_mhw3w")
 theme_override_font_sizes/font_size = 16
-text = "0.67"
+text = "1.00"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="SensSlider" type="HSlider" parent="Panel/OptionsContainer/SensContainer/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_vertical = 6
-step = 5.0
-value = 30.0
+value = 50.0
 
 [node name="PttContainer" type="MarginContainer" parent="Panel/OptionsContainer"]
 layout_mode = 2

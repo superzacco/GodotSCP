@@ -112,11 +112,11 @@ func _process(delta: float) -> void:
 			knob.rotation_degrees.z = lerp(knob.rotation_degrees.z, -90.0, 0.25)
 	
 	knob.rotation.z = clamp(knob.rotation.z, deg_to_rad(-90), deg_to_rad(90))
-	update_values.rpc(knobSetting, knob.rotation_degrees.z)
+	if clickingOnKnob: _update_values.rpc(knobSetting, knob.rotation_degrees.z)
 
 
-@rpc("reliable", "any_peer", "call_local")
-func update_values(setting: int, rotation: float):
+@rpc("unreliable_ordered", "any_peer", "call_local")
+func _update_values(setting: int, rotation: float):
 	knobSetting = setting
 	knob.rotation_degrees.z = rotation
 

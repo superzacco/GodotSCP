@@ -5,14 +5,13 @@ var lobby_ID: int = 0
 var lobby_members: Array = []
 
 var menuLobbyList: Control
+const LOBBY_MODE := "SCP Game Test"
 
-var peer = SteamMultiplayerPeer.new()
+var peer: SteamMultiplayerPeer
 
 
 
 func _init() -> void:
-	peer.lobby_created.connect(_on_lobby_created)
-	Steam.lobby_created.connect(_on_lobby_created)
 	Steam.lobby_match_list.connect(_on_lobby_match_list)
 	Steam.lobby_joined.connect(_on_lobby_joined)
 	Steam.join_requested.connect(_on_lobby_join_requested)
@@ -27,11 +26,16 @@ func _init() -> void:
 
 func create_lobby():
 	if lobby_ID == 0:
-		peer = SteamMultiplayerPeer.new()
+		_make_new_peer()
 		peer.create_lobby(SteamMultiplayerPeer.LOBBY_TYPE_PUBLIC)
 		multiplayer.multiplayer_peer = peer
 	else:
 		print("You are already hosting a lobby! -- "+ str(lobby_ID))
+
+
+func _make_new_peer() -> void:
+	peer = SteamMultiplayerPeer.new()
+	peer.lobby_created.connect(_on_lobby_created)
 
 
 func check_command_line() -> void:
@@ -60,17 +64,13 @@ func _on_lobby_created(connect: int, this_lobby_id: int) -> void:
 		
 		# Set some lobby data
 		Steam.setLobbyData(lobby_ID, "name", SteamManager.steamUsername +"'s Lobby")
-		Steam.setLobbyData(lobby_ID, "mode", "SCP Game Test")
-		
-		# Allow P2P connections to fallback to being relayed through Steam if needed
-		var set_relay: bool = Steam.allowP2PPacketRelay(true)
-		print("Allowing Steam to be relay backup: %s" % set_relay)
+		Steam.setLobbyData(lobby_ID, "mode", LOBBY_MODE)
 
 
 func on_open_lobby_list_pressed() -> void:
 	# Set distance to worldwide
 	Steam.addRequestLobbyListDistanceFilter(Steam.LOBBY_DISTANCE_FILTER_WORLDWIDE)
-	
+	Steam.addRequestLobbyListStringFilter("mode", LOBBY_MODE, Steam.LOBBY_COMPARISON_EQUAL)
 	
 	print("Requesting a lobby list")
 	Steam.requestLobbyList()
@@ -113,6 +113,7 @@ func join_lobby(this_lobby_id: int) -> void:
 	lobby_members.clear()
 	
 	# Make the lobby join request to Steam
+	_make_new_peer()
 	peer.connect_lobby(this_lobby_id)
 	multiplayer.multiplayer_peer = peer
 
@@ -135,9 +136,6 @@ func _on_lobby_joined(this_lobby_id: int, _permissions: int, _locked: bool, resp
 			
 		# Get the lobby members
 		get_lobby_members()
-		
-		# Make the initial handshake
-		make_p2p_handshake()
 		
 		print("Successfully Joined Lobby! " + str(lobby_ID))
 		print(lobby_members)
@@ -167,28 +165,13 @@ func _on_lobby_joined(this_lobby_id: int, _permissions: int, _locked: bool, resp
 
 
 func leave_lobby() -> void:
-	# If in a lobby, leave it
-	if lobby_ID != 0:
-		# Send leave request to Steam
-		Steam.leaveLobby(lobby_ID)
-		peer.close()
-		peer = OfflineMultiplayerPeer.new()
-		# Wipe the Steam lobby ID then display the default lobby ID and player list title
-		lobby_ID = 0
-		#multiplayer.multiplayer_peer = null
-		
-		# Close session with all users
-	for this_member in lobby_members:
-		# Make sure this isn't your Steam ID
-		if this_member['steam_id'] != SteamManager.steamID:
-			
-			# Close the P2P session using the Networking class
-			Steam.closeP2PSessionWithUser(this_member['steam_id'])
-		
-		# Clear the local lobby list
-		lobby_members.clear()
-		
-		print("Left Lobby!")
+	if lobby_ID == 0: return
+	Steam.leaveLobby(lobby_ID)
+	peer.close()
+	multiplayer.multiplayer_peer = OfflineMultiplayerPeer.new()
+	lobby_members.clear()
+	print("left lobby %s" % lobby_ID)
+	lobby_ID = 0
 
 
 func get_lobby_members() -> void:
@@ -208,29 +191,3 @@ func get_lobby_members() -> void:
 		
 		# Add them to the list
 		lobby_members.append({"steam_id":member_steam_id, "steam_name":member_steam_name})
-
-
-func send_p2p_packet(this_target: int, packet_data: Dictionary) -> void:
-	# Set the send_type and channel
-	var send_type: int = Steam.P2P_SEND_RELIABLE
-	var channel: int = 0
-	
-	# Create a data array to send the data through
-	var this_data: PackedByteArray
-	this_data.append_array(var_to_bytes(packet_data))
-	
-	# If sending a packet to everyone
-	if this_target == 0:
-		# If there is more than one user, send packets
-		if lobby_members.size() > 1:
-		# Loop through all members that aren't you
-			for this_member in lobby_members:
-				if this_member['steam_id'] != SteamManager.steamID:
-					Steam.sendP2PPacket(this_member['steam_id'], this_data, send_type, channel)
-				
-				# Else send it to someone specific
-				else:
-					Steam.sendP2PPacket(this_target, this_data, send_type, channel)
-func make_p2p_handshake() -> void:
-	print("Sending P2P handshake to the lobby")
-	send_p2p_packet(0, {"message": "handshake", "from": SteamManager.steamID})
