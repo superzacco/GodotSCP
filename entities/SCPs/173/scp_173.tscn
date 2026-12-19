@@ -34,13 +34,12 @@ properties/1/path = NodePath(".:rotation")
 properties/1/spawn = true
 properties/1/replication_mode = 1
 
-[node name="Scp173" type="CharacterBody3D" node_paths=PackedStringArray("agent", "relocateTimer", "processTimer", "visuallyObscuredMarkers", "stoneScrapingPlayer") groups=["elevatorpassenger", "spectatable"]]
+[node name="Scp173" type="CharacterBody3D" node_paths=PackedStringArray("agent", "relocateTimer", "processTimer", "groundRay", "visuallyObscuredMarkers", "stoneScrapingPlayer") groups=["elevatorpassenger", "spectatable"]]
 collision_layer = 256
 collision_mask = 257
 axis_lock_angular_x = true
 axis_lock_angular_z = true
 script = ExtResource("1_clhkt")
-enabled = null
 timeBeforeRelocate = 20.0
 speed = 375.0
 agent = NodePath("NavigationAgent3D")
@@ -49,6 +48,7 @@ tooFarFromPlayers = 55.0
 breakDoorChance = 10.0
 relocateTimer = NodePath("RelocateTimer")
 processTimer = NodePath("TenTimesASecond")
+groundRay = NodePath("GroundRay")
 visuallyObscuredMarkers = [NodePath("VisuallyObscuredMarkers/1"), NodePath("VisuallyObscuredMarkers/2"), NodePath("VisuallyObscuredMarkers/3"), NodePath("VisuallyObscuredMarkers/4")]
 stoneScrapingPlayer = NodePath("StoneScraping")
 neckSnapSounds = Array[AudioStream]([ExtResource("2_l0rpv"), ExtResource("3_l2l7v"), ExtResource("4_p8ad7")])
@@ -57,6 +57,9 @@ relocationSounds = Array[AudioStream]([ExtResource("5_p8ad7"), ExtResource("6_aq
 [node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.398404, 0.82891, 0.885156)
 aabb = AABB(-0.846248, -1.53184, -1.01123, 0.921496, 2.10968, 0.312465)
+
+[node name="GroundRay" type="RayCast3D" parent="."]
+target_position = Vector3(0, -0.75, 0)
 
 [node name="Col1" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0156808, 0.252599, 0.0293652)

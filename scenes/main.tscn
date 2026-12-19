@@ -261,19 +261,68 @@ spawn_path = NodePath("..")
 [node name="FacilityRegion" type="NavigationRegion3D" parent="Facility"]
 navigation_mesh = ExtResource("70_ksmap")
 
-[node name="FacilitySpawner" type="MultiplayerSpawner" parent="Facility/FacilityRegion"]
-spawn_path = NodePath("..")
+[node name="OneOffRooms" type="Node3D" parent="Facility/FacilityRegion"]
 
-[node name="LConHall003" parent="Facility/FacilityRegion" instance=ExtResource("12_ids8r")]
+[node name="LConHall003" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("12_ids8r")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.5046, 0)
 addSelfToFacility = true
 
-[node name="keycard01" parent="Facility/FacilityRegion/LConHall003" instance=ExtResource("71_ygd8o")]
+[node name="keycard01" parent="Facility/FacilityRegion/OneOffRooms/LConHall003" instance=ExtResource("71_ygd8o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4501, -0.90118, 0.302447)
 
-[node name="049Chamber" parent="Facility/FacilityRegion" instance=ExtResource("59_tm6hj")]
+[node name="049Chamber" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("59_tm6hj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.40261, -34.428, 0)
 addSelfToFacility = true
+
+[node name="Door" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("2_jscy8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.6, -7.5)
+
+[node name="door2-col" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
+
+[node name="doorside_2" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
+
+[node name="door-col" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
+
+[node name="doorside_1" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+
+[node name="Button" parent="Facility/FacilityRegion/OneOffRooms/Door" index="1"]
+wontOpen = true
+
+[node name="Button2" parent="Facility/FacilityRegion/OneOffRooms/Door" index="2"]
+wontOpen = true
+disabled = true
+
+[node name="Door2" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("2_jscy8")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 38.6, 7.5)
+
+[node name="door2-col" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
+
+[node name="doorside_2" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
+
+[node name="door-col" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
+
+[node name="doorside_1" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+
+[node name="Button" parent="Facility/FacilityRegion/OneOffRooms/Door2" index="1"]
+wontOpen = true
+
+[node name="Button2" parent="Facility/FacilityRegion/OneOffRooms/Door2" index="2"]
+wontOpen = true
+disabled = true
+
+[node name="PocketDimension" parent="Facility/FacilityRegion" instance=ExtResource("72_xrs0c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 23, -229)
+
+[node name="FacilitySpawner" type="MultiplayerSpawner" parent="Facility/FacilityRegion"]
+spawn_path = NodePath("..")
 
 [node name="PlayerSpawner" type="MultiplayerSpawner" parent="Facility"]
 spawn_path = NodePath("../PlayerSpawn")
@@ -289,9 +338,6 @@ spawn_path = NodePath("..")
 [node name="PlayerSpawn" type="Node3D" parent="Facility"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124, 2.15, -41)
 
-[node name="PocketDimension" parent="." instance=ExtResource("72_xrs0c")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 23, -229)
-
 [node name="SCPs" type="Node3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.9918, 1.52588e-05, -63.2393)
 
@@ -302,3 +348,8 @@ enabled = false
 
 [node name="SCP096" parent="SCPs" instance=ExtResource("81_ndrjj")]
 enabled = false
+
+[editable path="Facility/FacilityRegion/OneOffRooms/Door"]
+[editable path="Facility/FacilityRegion/OneOffRooms/Door/door_lcon"]
+[editable path="Facility/FacilityRegion/OneOffRooms/Door2"]
+[editable path="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon"]

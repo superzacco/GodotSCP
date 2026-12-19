@@ -33,6 +33,20 @@ animation/remove_immutable_tracks=true
 animation/import_rest_as_RESET=false
 import_script/path=""
 _subresources={
+"materials": {
+"office ceiling": {
+"use_external/enabled": true,
+"use_external/path": "uid://b7uo56mwii1vn"
+},
+"tiles": {
+"use_external/enabled": true,
+"use_external/path": "uid://byf4byblbixrw"
+},
+"ww": {
+"use_external/enabled": true,
+"use_external/path": "uid://du66fhqd4k44f"
+}
+},
 "nodes": {
 "PATH:Concrete floor": {
 "generate/physics": true,

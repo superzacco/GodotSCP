@@ -1,6 +1,7 @@
 extends Sprite3D
 
 var playerCam: Camera3D = null
+var defaultScale := self.scale
 
 func _ready() -> void:
 	await SignalBus.level_generation_finished
@@ -16,8 +17,14 @@ func _physics_process(delta: float) -> void:
 	
 	if can_ray_see_player_camera():
 		show()
+		_flicker()
 	else:
 		hide()
+
+
+func _flicker():
+	var flickedScale := defaultScale.length() + randf_range(-0.05	, 0.05)
+	scale = Vector3(flickedScale, flickedScale, flickedScale)
 
 
 func can_ray_see_player_camera() -> bool:

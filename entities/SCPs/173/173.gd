@@ -13,6 +13,7 @@ extends CharacterBody3D
 
 @export var relocateTimer: Timer
 @export var processTimer: Timer
+@export var groundRay: RayCast3D
 @export var visuallyObscuredMarkers: Array[Marker3D]
 @export var stoneScrapingPlayer: AudioStreamPlayer3D
 @export var neckSnapSounds: Array[AudioStream]
@@ -90,7 +91,9 @@ func process_server():
 		agent.target_position = find_closest_player().global_position
 		nextPathPos = agent.get_next_path_position() - global_position
 		velocity = (nextPathPos.normalized() * speed)
+		if !groundRay.is_colliding(): velocity += Vector3(0, -0.02, 0)
 		move_and_slide()
+		
 		
 		self.look_at(agent.target_position)
 		self.rotation.x = 0
@@ -171,6 +174,7 @@ func relocate(room: Room, playAmbiance: bool = false):
 		self.global_position = room.global_position
 	else:
 		self.global_position = room.spawnPosFor173.global_position
+	if multiplayer.is_server(): self.rotation_degrees.y += randi_range(-90, 270)
 	
 	if playAmbiance == true:
 		GlobalPlayerVariables.ambienceManager.play_ambience(ZFunc.rand_from(relocationSounds))
