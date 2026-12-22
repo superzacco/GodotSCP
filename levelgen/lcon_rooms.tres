@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="ZoneRoomSet" load_steps=22 format=3 uid="uid://db2yf88rfn2e7"]
+
+[ext_resource type="PackedScene" uid="uid://cprgdtnc3bad7" path="res://rooms/light_containment/LConBend001.tscn" id="1_nw2y6"]
+[ext_resource type="PackedScene" uid="uid://bkggfnfyoup03" path="res://rooms/light_containment/LConEnd001.tscn" id="2_8glps"]
+[ext_resource type="PackedScene" uid="uid://b541p54qpvnts" path="res://rooms/light_containment/LConEndStorage001.tscn" id="3_dq2cf"]
+[ext_resource type="PackedScene" uid="uid://c51e2qcf67eci" path="res://rooms/light_containment/LCon4Way001.tscn" id="4_aqu4n"]
+[ext_resource type="PackedScene" uid="uid://orri5ldfyoc7" path="res://rooms/light_containment/LCon4Way002.tscn" id="5_i4wom"]
+[ext_resource type="PackedScene" uid="uid://denjqd6filqia" path="res://rooms/light_containment/LConHall001.tscn" id="6_646cb"]
+[ext_resource type="PackedScene" uid="uid://dmlmovv3qtocd" path="res://rooms/light_containment/LConHall002.tscn" id="7_yjftp"]
+[ext_resource type="PackedScene" uid="uid://b88uvhs20lxyn" path="res://rooms/light_containment/LConHallOffice001.tscn" id="8_ly52v"]
+[ext_resource type="PackedScene" uid="uid://b2ubs0d7q4xbr" path="res://rooms/light_containment/LCon3Way001.tscn" id="9_littn"]
+[ext_resource type="PackedScene" uid="uid://diugygficpf1s" path="res://rooms/light_containment/LCon3Way002.tscn" id="10_y3irj"]
+[ext_resource type="PackedScene" uid="uid://bckxtfpowonvq" path="res://rooms/light_containment/LConBendGas001.tscn" id="11_v3apr"]
+[ext_resource type="PackedScene" uid="uid://dw3hwsiih5tal" path="res://rooms/light_containment/914_chamber.tscn" id="12_3f4un"]
+[ext_resource type="PackedScene" uid="uid://2tmrt17xnndd" path="res://rooms/checkpoint/HConToEntCheckpoint.tscn" id="13_op4vh"]
+[ext_resource type="PackedScene" uid="uid://cq36u66dwnw6w" path="res://rooms/light_containment/LConTeslaOffice.tscn" id="14_7euka"]
+[ext_resource type="PackedScene" uid="uid://cuqrl2w7xfb23" path="res://rooms/light_containment/LconHall003.tscn" id="15_fkt5s"]
+[ext_resource type="PackedScene" uid="uid://dxnhftdwber4s" path="res://rooms/light_containment/LConTestingChamber001.tscn" id="16_row8j"]
+[ext_resource type="PackedScene" uid="uid://6evvbgv0kbkg" path="res://rooms/light_containment/LConHallStorage.tscn" id="17_0v15c"]
+[ext_resource type="PackedScene" uid="uid://dcydi3hgkvmsu" path="res://rooms/light_containment/LConTesla001.tscn" id="18_n4bdn"]
+[ext_resource type="PackedScene" uid="uid://diwit81i4xr4" path="res://rooms/light_containment/LconHallElevator001.tscn" id="19_oj3cc"]
+[ext_resource type="PackedScene" uid="uid://cwnm4r4t5d1r4" path="res://rooms/light_containment/LConHallSecurity.tscn" id="20_dde7v"]
+[ext_resource type="Script" uid="uid://b8s28cot8gih" path="res://levelgen/zone_room_set.gd" id="21_ly5gl"]
+
+[resource]
+script = ExtResource("21_ly5gl")
+zoneName = "LCon"
+necessaryEnds = Array[PackedScene]([ExtResource("3_dq2cf"), ExtResource("3_dq2cf"), ExtResource("12_3f4un"), ExtResource("13_op4vh"), ExtResource("13_op4vh")])
+necessaryHalls = Array[PackedScene]([ExtResource("14_7euka"), ExtResource("15_fkt5s"), ExtResource("15_fkt5s"), ExtResource("16_row8j"), ExtResource("17_0v15c"), ExtResource("18_n4bdn"), ExtResource("18_n4bdn"), ExtResource("19_oj3cc"), ExtResource("8_ly52v"), ExtResource("20_dde7v")])
+necessaryThreeWays = Array[PackedScene]([])
+necessaryFourWays = Array[PackedScene]([])
+necessaryBends = Array[PackedScene]([ExtResource("11_v3apr")])
+fillerEnds = Dictionary[PackedScene, int]({
+ExtResource("2_8glps"): 50,
+ExtResource("3_dq2cf"): 15
+})
+fillerHalls = Dictionary[PackedScene, int]({
+ExtResource("6_646cb"): 75,
+ExtResource("7_yjftp"): 100,
+ExtResource("8_ly52v"): 4
+})
+fillerThreeWays = Dictionary[PackedScene, int]({
+ExtResource("9_littn"): 25,
+ExtResource("10_y3irj"): 15
+})
+fillerFourWays = Dictionary[PackedScene, int]({
+ExtResource("4_aqu4n"): 10,
+ExtResource("5_i4wom"): 4
+})
+fillerBends = Dictionary[PackedScene, int]({
+ExtResource("1_nw2y6"): 1
+})

@@ -138,7 +138,7 @@ func go_kill_random_npc():
 	if !multiplayer.is_server():
 		return
 	
-	var map: GenerateLevel = GameManager.map
+	var map: FacilityGenerator = GameManager.map
 	var LConRooms: Array = map.get_rooms_in_slice(1, map.LContoHConCheckpointLine-1)
 	var randomRoom: Room = ZFunc.rand_from(LConRooms)
 	

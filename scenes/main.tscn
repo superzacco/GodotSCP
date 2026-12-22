@@ -1,81 +1,40 @@
-[gd_scene load_steps=94 format=3 uid="uid://iyctvu16a6uw"]
+[gd_scene load_steps=53 format=3 uid="uid://iyctvu16a6uw"]
 
-[ext_resource type="Script" uid="uid://cli3usb286dqn" path="res://levelgen/generate_level.gd" id="1_yc10j"]
+[ext_resource type="Script" uid="uid://b56oee8jsaepf" path="res://levelgen/main.gd" id="1_2cjbq"]
+[ext_resource type="Script" uid="uid://cli3usb286dqn" path="res://levelgen/facility_generator.gd" id="1_yc10j"]
 [ext_resource type="PackedScene" uid="uid://cut7dojaypgd5" path="res://entities/map/door.tscn" id="2_jscy8"]
 [ext_resource type="PackedScene" uid="uid://cx1ergchu2j1f" path="res://rooms/light_containment/spawnroom.tscn" id="3_pm3ni"]
 [ext_resource type="PackedScene" uid="uid://c0ltomxgby0du" path="res://rooms/checkpoint/LConToHconCheckpoint.tscn" id="4_fv21b"]
-[ext_resource type="PackedScene" uid="uid://dw3hwsiih5tal" path="res://rooms/light_containment/914_chamber.tscn" id="4_og1vs"]
-[ext_resource type="PackedScene" uid="uid://cq36u66dwnw6w" path="res://rooms/light_containment/LConTeslaOffice.tscn" id="4_y6deb"]
-[ext_resource type="PackedScene" uid="uid://2tmrt17xnndd" path="res://rooms/checkpoint/HConToEntCheckpoint.tscn" id="5_bu4jf"]
-[ext_resource type="PackedScene" uid="uid://cuqrl2w7xfb23" path="res://rooms/light_containment/LconHall003.tscn" id="5_og1vs"]
-[ext_resource type="PackedScene" uid="uid://bkggfnfyoup03" path="res://rooms/light_containment/LConEnd001.tscn" id="6_2wyq8"]
-[ext_resource type="PackedScene" uid="uid://bckxtfpowonvq" path="res://rooms/light_containment/LConBendGas001.tscn" id="7_2f3dj"]
-[ext_resource type="PackedScene" uid="uid://b541p54qpvnts" path="res://rooms/light_containment/LConEndStorage001.tscn" id="7_b6ruc"]
-[ext_resource type="PackedScene" uid="uid://denjqd6filqia" path="res://rooms/light_containment/LConHall001.tscn" id="7_vxglm"]
-[ext_resource type="PackedScene" uid="uid://dmlmovv3qtocd" path="res://rooms/light_containment/LConHall002.tscn" id="8_2f3dj"]
-[ext_resource type="PackedScene" uid="uid://dxnhftdwber4s" path="res://rooms/light_containment/LConTestingChamber001.tscn" id="8_cjqg0"]
-[ext_resource type="PackedScene" uid="uid://6evvbgv0kbkg" path="res://rooms/light_containment/LConHallStorage.tscn" id="9_vchkt"]
-[ext_resource type="PackedScene" uid="uid://b2ubs0d7q4xbr" path="res://rooms/light_containment/LCon3Way001.tscn" id="9_yq6so"]
-[ext_resource type="PackedScene" uid="uid://c51e2qcf67eci" path="res://rooms/light_containment/LCon4Way001.tscn" id="10_fv21b"]
-[ext_resource type="PackedScene" uid="uid://dcydi3hgkvmsu" path="res://rooms/light_containment/LConTesla001.tscn" id="10_txyw0"]
-[ext_resource type="PackedScene" uid="uid://cprgdtnc3bad7" path="res://rooms/light_containment/LConBend001.tscn" id="11_tel4y"]
 [ext_resource type="PackedScene" uid="uid://diwit81i4xr4" path="res://rooms/light_containment/LconHallElevator001.tscn" id="12_ids8r"]
-[ext_resource type="PackedScene" uid="uid://c6ao02qwvnt4g" path="res://rooms/heavy_containment/HConEnd001.tscn" id="12_qkpxi"]
-[ext_resource type="PackedScene" uid="uid://7ro1b7portdx" path="res://rooms/heavy_containment/HConHall001.tscn" id="13_5q0nq"]
-[ext_resource type="PackedScene" uid="uid://bgye3c3incbt3" path="res://rooms/heavy_containment/HConTesla001.tscn" id="13_o7ddy"]
-[ext_resource type="PackedScene" uid="uid://d1awy2dnjptsq" path="res://rooms/heavy_containment/HCon3Way001.tscn" id="14_dgi5k"]
-[ext_resource type="PackedScene" uid="uid://b88uvhs20lxyn" path="res://rooms/light_containment/LConHallOffice001.tscn" id="14_xaipn"]
-[ext_resource type="PackedScene" uid="uid://cwnm4r4t5d1r4" path="res://rooms/light_containment/LConHallSecurity.tscn" id="15_11yus"]
-[ext_resource type="PackedScene" uid="uid://dmrarvt6khysl" path="res://rooms/heavy_containment/HCon049Hall.tscn" id="15_dnhof"]
-[ext_resource type="PackedScene" uid="uid://cjfp5f2ovtgme" path="res://rooms/heavy_containment/HCon4Way001.tscn" id="15_j8jky"]
-[ext_resource type="PackedScene" uid="uid://da131wpnhnun4" path="res://rooms/heavy_containment/HConHallElevatorStorage.tscn" id="16_j4bwh"]
-[ext_resource type="PackedScene" uid="uid://bv2x1o14vua8t" path="res://rooms/entrance_zone/EntHallOffice001.tscn" id="16_kf5aa"]
-[ext_resource type="PackedScene" uid="uid://bnv1cjjk013a" path="res://rooms/heavy_containment/HConBend001.tscn" id="16_kmb1v"]
-[ext_resource type="PackedScene" uid="uid://cqulx25h6s2au" path="res://rooms/entrance_zone/EntGateA.tscn" id="16_t5ykj"]
-[ext_resource type="PackedScene" uid="uid://cy2cgoivlh5a0" path="res://rooms/heavy_containment/HConTeslaOffice.tscn" id="17_2s0kr"]
-[ext_resource type="PackedScene" uid="uid://smerb04nxfsx" path="res://rooms/heavy_containment/HCon096Chamber.tscn" id="17_b6ruc"]
-[ext_resource type="PackedScene" uid="uid://kpr4ocxg4x8d" path="res://rooms/entrance_zone/EntGateB.tscn" id="17_e755i"]
 [ext_resource type="Script" uid="uid://db03c0j2wevjv" path="res://levelgen/facility_manager.gd" id="17_fuf3a"]
 [ext_resource type="Script" uid="uid://bcaxsm54phpgx" path="res://multiplayer/multiplayer_spawner.gd" id="18_og1vs"]
 [ext_resource type="Environment" uid="uid://3hc4e6f8vcah" path="res://entities/graphics.tres" id="18_pibwh"]
 [ext_resource type="Script" uid="uid://d32la25i6r8nw" path="res://util/music_ambiance_manager.gd" id="18_pm3ni"]
 [ext_resource type="Script" uid="uid://dd4rvwmhcar75" path="res://multiplayer/spectator_manager.gd" id="19_2f3dj"]
-[ext_resource type="PackedScene" uid="uid://dvb65pgdkem5x" path="res://rooms/heavy_containment/HCon106Chamber.tscn" id="19_63lxy"]
 [ext_resource type="Script" uid="uid://bqrvo2pd8bolh" path="res://levelgen/world_environment.gd" id="19_c6pm6"]
 [ext_resource type="AudioStream" uid="uid://bs5rf6svm0df2" path="res://audio/ambient/LCZmusic.ogg" id="19_y6deb"]
 [ext_resource type="PackedScene" uid="uid://dlv8rax26wj3y" path="res://entities/player/player.tscn" id="20_5he1u"]
-[ext_resource type="PackedScene" uid="uid://diugygficpf1s" path="res://rooms/light_containment/LCon3Way002.tscn" id="20_augu2"]
 [ext_resource type="AudioStream" uid="uid://cnvs2q0kqaot4" path="res://audio/horror/small_horror_03.ogg" id="20_y6deb"]
 [ext_resource type="PackedScene" uid="uid://ci25vwa1xs255" path="res://entities/player/spectatorCamera.tscn" id="20_yq6so"]
 [ext_resource type="PackedScene" uid="uid://bwbgwlp2jepq" path="res://entities/SCPs/173/scp_173.tscn" id="21_5poiv"]
-[ext_resource type="PackedScene" uid="uid://clegh7vjl7vod" path="res://rooms/heavy_containment/HConHall002.tscn" id="22_0loja"]
-[ext_resource type="PackedScene" uid="uid://orri5ldfyoc7" path="res://rooms/light_containment/LCon4Way002.tscn" id="22_tm6hj"]
-[ext_resource type="PackedScene" uid="uid://dasm70153x3ph" path="res://rooms/entrance_zone/EntEnd001.tscn" id="23_nvyfr"]
-[ext_resource type="PackedScene" uid="uid://by48wlc60hvev" path="res://rooms/heavy_containment/HConHallGas001.tscn" id="24_r4ag1"]
-[ext_resource type="PackedScene" uid="uid://bhbhaindio14i" path="res://rooms/entrance_zone/EntHall001.tscn" id="24_ty1g6"]
-[ext_resource type="PackedScene" uid="uid://cipmn1xaonh7y" path="res://rooms/entrance_zone/Ent3Way001.tscn" id="25_bjg73"]
-[ext_resource type="PackedScene" uid="uid://2m7c1q81nxo7" path="res://rooms/entrance_zone/Ent4Way001.tscn" id="26_bu4jf"]
 [ext_resource type="AudioStream" uid="uid://b124ybbn0bjvr" path="res://audio/ambient/general/Ambient0.ogg" id="26_cjqg0"]
-[ext_resource type="PackedScene" uid="uid://dsicv4e5vbnmg" path="res://rooms/entrance_zone/EntCheckpointEntrance.tscn" id="26_fjhjs"]
-[ext_resource type="PackedScene" uid="uid://c27fnwp1k4213" path="res://rooms/entrance_zone/EntBend001.tscn" id="27_o7ddy"]
 [ext_resource type="AudioStream" uid="uid://bc2vehp2j6lys" path="res://audio/ambient/fullsitelockdown.ogg" id="27_tel4y"]
 [ext_resource type="AudioStream" uid="uid://boomnik4hkl8" path="res://audio/ambient/general/Ambient2.ogg" id="28_txyw0"]
 [ext_resource type="AudioStream" uid="uid://du1viwv50yw06" path="res://audio/ambient/general/Ambient3.ogg" id="29_vc5cj"]
-[ext_resource type="PackedScene" uid="uid://dop2o8hoak366" path="res://rooms/heavy_containment/HConHall003.tscn" id="30_gdvew"]
 [ext_resource type="AudioStream" uid="uid://bj4nahfvgd5bm" path="res://audio/ambient/general/Ambient4.ogg" id="30_nvyfr"]
 [ext_resource type="AudioStream" uid="uid://b6p3tjnxsh4ji" path="res://audio/ambient/general/Ambient6.ogg" id="31_ty1g6"]
 [ext_resource type="AudioStream" uid="uid://csds7k22y3o6e" path="res://audio/ambient/general/Ambient7.ogg" id="32_j2jfr"]
-[ext_resource type="PackedScene" uid="uid://bxm6mcif6q808" path="res://rooms/heavy_containment/HCon3Way002.tscn" id="32_xljpf"]
 [ext_resource type="AudioStream" uid="uid://uqkjms4xaosg" path="res://audio/ambient/general/Ambient8.ogg" id="33_bjg73"]
 [ext_resource type="AudioStream" uid="uid://clbr6345jrfgm" path="res://audio/ambient/general/Ambient9.ogg" id="34_bu4jf"]
 [ext_resource type="AudioStream" uid="uid://dnjktgqqin8ai" path="res://audio/ambient/general/Ambient10.ogg" id="35_o7ddy"]
 [ext_resource type="AudioStream" uid="uid://beh0bjchplonr" path="res://audio/ambient/general/Ambient11.ogg" id="36_0loja"]
-[ext_resource type="PackedScene" uid="uid://q8e3pdinf228" path="res://rooms/heavy_containment/HCon3Way003.tscn" id="36_ih3m7"]
 [ext_resource type="AudioStream" uid="uid://6ptbofc0qoy2" path="res://audio/ambient/general/Ambient12.ogg" id="37_ids8r"]
 [ext_resource type="AudioStream" uid="uid://cwe831m64fk8d" path="res://audio/ambient/general/Ambient13.ogg" id="38_dnhof"]
-[ext_resource type="PackedScene" uid="uid://dd2h2f2obyym1" path="res://rooms/heavy_containment/HCon4Way002.tscn" id="41_vtx2l"]
-[ext_resource type="PackedScene" uid="uid://cyedco7kof7mg" path="res://rooms/heavy_containment/HConBend002.tscn" id="45_bfu41"]
+[ext_resource type="Script" uid="uid://b8s28cot8gih" path="res://levelgen/zone_room_set.gd" id="52_4ue30"]
+[ext_resource type="Resource" uid="uid://db2yf88rfn2e7" path="res://levelgen/lcon_rooms.tres" id="53_k42av"]
 [ext_resource type="AudioStream" uid="uid://ceabcywibvtxy" path="res://audio/scps/079/Broadcast0.ogg" id="54_a82wo"]
+[ext_resource type="Resource" uid="uid://dck7s3xm1vxqa" path="res://levelgen/hcon_rooms.tres" id="54_gr8w0"]
+[ext_resource type="Resource" uid="uid://bhqx3qlj4hp8e" path="res://levelgen/ent_rooms.tres" id="55_673bd"]
 [ext_resource type="AudioStream" uid="uid://bdx62o7eplbrs" path="res://audio/scps/079/Broadcast1.ogg" id="55_gdvew"]
 [ext_resource type="AudioStream" uid="uid://b3ax04pxempad" path="res://audio/scps/079/Broadcast2.ogg" id="56_kjtvk"]
 [ext_resource type="AudioStream" uid="uid://dbd1eugkc68ye" path="res://audio/scps/079/Broadcast3.ogg" id="57_xrs0c"]
@@ -97,86 +56,12 @@
 
 [sub_resource type="Compositor" id="Compositor_xljpf"]
 
-[node name="Main" type="Node3D" node_paths=PackedStringArray("facilityMultiplayerSpawner", "doorMultiplayerSpawner", "navigationRegion", "doorsNode")]
+[node name="Main" type="Node3D" node_paths=PackedStringArray("facilityGenerator", "generators", "navigationRegion")]
 top_level = true
-script = ExtResource("1_yc10j")
-facilityMultiplayerSpawner = NodePath("Facility/FacilityRegion/FacilitySpawner")
-doorMultiplayerSpawner = NodePath("Facility/Doors/DoorSpawner")
+script = ExtResource("1_2cjbq")
+facilityGenerator = NodePath("Facility/FacilityGenerator")
+generators = [NodePath("Facility/FacilityGenerator")]
 navigationRegion = NodePath("Facility/FacilityRegion")
-doorsNode = NodePath("Facility/Doors")
-door = ExtResource("2_jscy8")
-spawnRoom = ExtResource("3_pm3ni")
-temporaryShapeRoom = ExtResource("10_fv21b")
-LContoHConCheckpoint = ExtResource("4_fv21b")
-necessaryLConEndRooms = Array[PackedScene]([ExtResource("7_b6ruc"), ExtResource("7_b6ruc"), ExtResource("4_og1vs"), ExtResource("5_bu4jf"), ExtResource("5_bu4jf")])
-necessaryLConTwoWayHalls = Array[PackedScene]([ExtResource("4_y6deb"), ExtResource("5_og1vs"), ExtResource("5_og1vs"), ExtResource("8_cjqg0"), ExtResource("9_vchkt"), ExtResource("10_txyw0"), ExtResource("10_txyw0"), ExtResource("12_ids8r"), ExtResource("14_xaipn"), ExtResource("15_11yus")])
-necessaryLConBends = Array[PackedScene]([ExtResource("7_2f3dj")])
-necessaryHConEndRooms = Array[PackedScene]([ExtResource("17_b6ruc"), ExtResource("19_63lxy"), ExtResource("5_bu4jf")])
-necessaryHConTwoWayHalls = Array[PackedScene]([ExtResource("13_o7ddy"), ExtResource("13_o7ddy"), ExtResource("15_dnhof"), ExtResource("16_j4bwh"), ExtResource("17_2s0kr"), ExtResource("24_r4ag1"), ExtResource("24_r4ag1"), ExtResource("24_r4ag1")])
-necessaryEntEndRooms = Array[PackedScene]([ExtResource("16_t5ykj"), ExtResource("17_e755i"), ExtResource("26_fjhjs"), ExtResource("26_fjhjs"), ExtResource("26_fjhjs")])
-necessaryEntTwoWayHalls = Array[PackedScene]([ExtResource("16_kf5aa")])
-fillerLConEndRooms = Dictionary[PackedScene, int]({
-ExtResource("6_2wyq8"): 50,
-ExtResource("7_b6ruc"): 15
-})
-fillerLConTwoWayHalls = Dictionary[PackedScene, int]({
-ExtResource("7_vxglm"): 75,
-ExtResource("8_2f3dj"): 100,
-ExtResource("14_xaipn"): 4
-})
-fillerLConThreeWayHalls = Dictionary[PackedScene, int]({
-ExtResource("9_yq6so"): 25,
-ExtResource("20_augu2"): 15
-})
-fillerLConFourWayHalls = Dictionary[PackedScene, int]({
-ExtResource("10_fv21b"): 10,
-ExtResource("22_tm6hj"): 4
-})
-fillerLConBends = Dictionary[PackedScene, int]({
-ExtResource("11_tel4y"): 1
-})
-fillerHConEndRooms = Dictionary[PackedScene, int]({
-ExtResource("12_qkpxi"): 1
-})
-fillerHConTwoWayHalls = Dictionary[PackedScene, int]({
-ExtResource("13_5q0nq"): 5,
-ExtResource("22_0loja"): 20,
-ExtResource("30_gdvew"): 50
-})
-fillerHConThreeWayHalls = Dictionary[PackedScene, int]({
-ExtResource("14_dgi5k"): 15,
-ExtResource("32_xljpf"): 5,
-ExtResource("36_ih3m7"): 100
-})
-fillerHConFourWayHalls = Dictionary[PackedScene, int]({
-ExtResource("15_j8jky"): 5,
-ExtResource("41_vtx2l"): 50
-})
-fillerHConBends = Dictionary[PackedScene, int]({
-ExtResource("16_kmb1v"): 1,
-ExtResource("45_bfu41"): 15
-})
-fillerEntEndRooms = Dictionary[PackedScene, int]({
-ExtResource("23_nvyfr"): 1
-})
-fillerEntTwoWayHalls = Dictionary[PackedScene, int]({
-ExtResource("24_ty1g6"): 1
-})
-fillerEntThreeWayHalls = Dictionary[PackedScene, int]({
-ExtResource("25_bjg73"): 1
-})
-fillerEntFourWayHalls = Dictionary[PackedScene, int]({
-ExtResource("26_bu4jf"): 1
-})
-fillerEntBends = Dictionary[PackedScene, int]({
-ExtResource("27_o7ddy"): 1
-})
-mapWidth = 15
-mapHeight = 25
-connnectingHallLength = 3
-amountOfConnectingHalls = 4
-LContoHConCheckpointLine = 6
-HContoEntranceCheckpointLine = 12
 
 [node name="SpectatorScreenManager" type="Node" parent="."]
 script = ExtResource("19_2f3dj")
@@ -253,6 +138,25 @@ script = ExtResource("19_c6pm6")
 
 [node name="Facility" type="Node3D" parent="."]
 
+[node name="FacilityGenerator" type="Node3D" parent="Facility" node_paths=PackedStringArray("facilityMultiplayerSpawner", "doorMultiplayerSpawner", "navigationRegion", "doorsNode", "roomsParent", "doorsParent")]
+script = ExtResource("1_yc10j")
+facilityMultiplayerSpawner = NodePath("../FacilityRegion/FacilitySpawner")
+doorMultiplayerSpawner = NodePath("../Doors/DoorSpawner")
+navigationRegion = NodePath("../FacilityRegion")
+doorsNode = NodePath("../Doors")
+spawnRoom = ExtResource("3_pm3ni")
+LContoHConCheckpoint = ExtResource("4_fv21b")
+connnectingHallLength = 3
+amountOfConnectingHalls = 4
+LContoHConCheckpointLine = 6
+HContoEntranceCheckpointLine = 12
+roomsParent = NodePath("../FacilityRegion")
+doorsParent = NodePath("../Doors")
+door = ExtResource("2_jscy8")
+zones = Array[ExtResource("52_4ue30")]([ExtResource("53_k42av"), ExtResource("54_gr8w0"), ExtResource("55_673bd")])
+mapWidth = 15
+mapHeight = 25
+
 [node name="Doors" type="Node3D" parent="Facility"]
 
 [node name="DoorSpawner" type="MultiplayerSpawner" parent="Facility/Doors"]
@@ -261,11 +165,66 @@ spawn_path = NodePath("..")
 [node name="FacilityRegion" type="NavigationRegion3D" parent="Facility"]
 navigation_mesh = ExtResource("70_ksmap")
 
+[node name="HVY\\BIO Containment" type="Node3D" parent="Facility/FacilityRegion"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.05347, 3.81427, 0.72057)
+
 [node name="OneOffRooms" type="Node3D" parent="Facility/FacilityRegion"]
 
 [node name="LConHall003" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("12_ids8r")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.5046, 0)
 addSelfToFacility = true
+
+[node name="Door" parent="Facility/FacilityRegion/OneOffRooms/LConHall003" instance=ExtResource("2_jscy8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0953979, -7.5)
+
+[node name="Skeleton3D" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door/door_lcon/Armature" index="0"]
+bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
+bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
+
+[node name="door2-col" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
+
+[node name="doorside_2" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
+
+[node name="door-col" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
+
+[node name="doorside_1" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+
+[node name="Button" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door" index="1"]
+wontOpen = true
+
+[node name="Button2" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door" index="2"]
+wontOpen = true
+disabled = true
+
+[node name="Door2" parent="Facility/FacilityRegion/OneOffRooms/LConHall003" instance=ExtResource("2_jscy8")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0.0953979, 7.5)
+
+[node name="Skeleton3D" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2/door_lcon/Armature" index="0"]
+bones/0/position = Vector3(0, 0.00166321, -1.83286e-07)
+bones/3/position = Vector3(-1.2556e-10, -0.00166321, -1.83286e-07)
+
+[node name="door2-col" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2/door_lcon/Armature/Skeleton3D" index="0"]
+transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
+
+[node name="doorside_2" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2/door_lcon/Armature/Skeleton3D" index="1"]
+transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
+
+[node name="door-col" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2/door_lcon/Armature/Skeleton3D" index="2"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
+
+[node name="doorside_1" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2/door_lcon/Armature/Skeleton3D" index="3"]
+transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
+
+[node name="Button" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2" index="1"]
+wontOpen = true
+
+[node name="Button2" parent="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2" index="2"]
+wontOpen = true
+disabled = true
 
 [node name="keycard01" parent="Facility/FacilityRegion/OneOffRooms/LConHall003" instance=ExtResource("71_ygd8o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4501, -0.90118, 0.302447)
@@ -273,50 +232,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4501, -0.90118, 0.302447)
 [node name="049Chamber" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("59_tm6hj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.40261, -34.428, 0)
 addSelfToFacility = true
-
-[node name="Door" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("2_jscy8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 38.6, -7.5)
-
-[node name="door2-col" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
-
-[node name="doorside_2" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="1"]
-transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
-
-[node name="door-col" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
-
-[node name="doorside_1" parent="Facility/FacilityRegion/OneOffRooms/Door/door_lcon/Armature/Skeleton3D" index="3"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
-
-[node name="Button" parent="Facility/FacilityRegion/OneOffRooms/Door" index="1"]
-wontOpen = true
-
-[node name="Button2" parent="Facility/FacilityRegion/OneOffRooms/Door" index="2"]
-wontOpen = true
-disabled = true
-
-[node name="Door2" parent="Facility/FacilityRegion/OneOffRooms" instance=ExtResource("2_jscy8")]
-transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 38.6, 7.5)
-
-[node name="door2-col" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="0"]
-transform = Transform3D(-1.19209e-07, -1, -1.25172e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.25172e-07, 1, 1.5, -1.34834, -4.94423e-07)
-
-[node name="doorside_2" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="1"]
-transform = Transform3D(-1.19209e-07, -1, -1.62921e-07, 1, -1.19209e-07, -2.30472e-07, 2.30472e-07, -1.62921e-07, 1, 1.5, 0.00166321, -1.83286e-07)
-
-[node name="door-col" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="2"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, 1.34834, -5.05151e-07)
-
-[node name="doorside_1" parent="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon/Armature/Skeleton3D" index="3"]
-transform = Transform3D(7.54979e-08, -1, 8.14604e-08, 1, 7.54979e-08, 2.0067e-07, -2.0067e-07, 8.14604e-08, 1, 1.5, -0.00166332, -1.83286e-07)
-
-[node name="Button" parent="Facility/FacilityRegion/OneOffRooms/Door2" index="1"]
-wontOpen = true
-
-[node name="Button2" parent="Facility/FacilityRegion/OneOffRooms/Door2" index="2"]
-wontOpen = true
-disabled = true
 
 [node name="PocketDimension" parent="Facility/FacilityRegion" instance=ExtResource("72_xrs0c")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 23, -229)
@@ -344,12 +259,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.9918, 1.52588e-05, -63.23
 [node name="scp106" parent="SCPs" instance=ExtResource("73_kjtvk")]
 
 [node name="Scp173" parent="SCPs" instance=ExtResource("21_5poiv")]
-enabled = false
 
 [node name="SCP096" parent="SCPs" instance=ExtResource("81_ndrjj")]
-enabled = false
+enabled = null
+animationSpeed = null
 
-[editable path="Facility/FacilityRegion/OneOffRooms/Door"]
-[editable path="Facility/FacilityRegion/OneOffRooms/Door/door_lcon"]
-[editable path="Facility/FacilityRegion/OneOffRooms/Door2"]
-[editable path="Facility/FacilityRegion/OneOffRooms/Door2/door_lcon"]
+[editable path="Facility/FacilityRegion/OneOffRooms/LConHall003/Door"]
+[editable path="Facility/FacilityRegion/OneOffRooms/LConHall003/Door/door_lcon"]
+[editable path="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2"]
+[editable path="Facility/FacilityRegion/OneOffRooms/LConHall003/Door2/door_lcon"]

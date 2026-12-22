@@ -1,7 +1,7 @@
 extends Node
 
 var startingCell
-var map: GenerateLevel
+var map: FacilityGenerator
 var rng: RandomNumberGenerator
 var seed: int
 

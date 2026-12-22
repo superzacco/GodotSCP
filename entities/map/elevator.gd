@@ -26,7 +26,6 @@ var disabledStr: String = "The elevator does not seem to function."
 
 
 func _ready() -> void:
-	rng.seed = GameManager.seed
 	SignalBus.connect("connect_elevator", elevator_setup)
 	
 	await SignalBus.level_generation_finished
@@ -42,7 +41,10 @@ func elevator_setup(passedElevator: Elevator):
 			destination = otherElevator.ownDestination
 			
 			if atCurrentFloor == false:
-				if ZFunc.randInPercent(20):
+				# Seeded per elevator, so every player gets the same result
+				# no matter which node became ready first.
+				rng.seed = hash([GameManager.seed, id, Vector3i(global_position.round())])
+				if rng.randf() < 0.2:
 					atCurrentFloor = true
 	
 	#print("")

@@ -270,6 +270,7 @@ layout_mode = 1
 equippedItemFrame = NodePath("../HeldItemFrame")
 
 [node name="Codex" type="PanelContainer" parent="Inv&Info" node_paths=PackedStringArray("infoButtonsVBOX", "infoTextBox")]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0

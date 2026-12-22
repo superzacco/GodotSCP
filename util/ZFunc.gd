@@ -29,7 +29,6 @@ func pick_from_list(weightedDict: Dictionary, rng: RandomNumberGenerator = UtilR
 	if rng.seed == 0:
 		rng.seed = GameManager.seed
 		
-	weightedDict.keys().sort()
 	var sortedKeys: Array = weightedDict.keys()
 	
 	var totalWeight: int = 0

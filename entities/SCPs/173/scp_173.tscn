@@ -55,8 +55,6 @@ neckSnapSounds = Array[AudioStream]([ExtResource("2_l0rpv"), ExtResource("3_l2l7
 relocationSounds = Array[AudioStream]([ExtResource("5_p8ad7"), ExtResource("6_aqo5w")])
 
 [node name="VisibleOnScreenNotifier3D" type="VisibleOnScreenNotifier3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.398404, 0.82891, 0.885156)
-aabb = AABB(-0.846248, -1.53184, -1.01123, 0.921496, 2.10968, 0.312465)
 
 [node name="GroundRay" type="RayCast3D" parent="."]
 target_position = Vector3(0, -0.75, 0)
@@ -139,8 +137,6 @@ debug_enabled = true
 [node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="."]
 replication_config = SubResource("SceneReplicationConfig_u3wo6")
 
-[connection signal="screen_entered" from="VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_entered"]
-[connection signal="screen_exited" from="VisibleOnScreenNotifier3D" to="." method="_on_visible_on_screen_notifier_3d_screen_exited"]
 [connection signal="body_entered" from="NeckSnapArea" to="." method="_on_neck_snap_area_body_entered"]
 [connection signal="body_exited" from="NeckSnapArea" to="." method="_on_neck_snap_area_body_exited"]
 [connection signal="body_entered" from="DoorDetectionArea" to="." method="_on_door_detection_area_body_entered"]

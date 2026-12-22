@@ -26,11 +26,6 @@ var nearPlayer: bool = false
 var playersInKillRange: Array[Player] = []
 var nearDoor: Door 
 
-func _on_visible_on_screen_notifier_3d_screen_entered() -> void:
-	pass
-func _on_visible_on_screen_notifier_3d_screen_exited() -> void:
-	pass
-
 
 func _ready() -> void:
 	SignalBus.teleport_173_to_player.connect(teleport_to_player)
@@ -38,7 +33,6 @@ func _ready() -> void:
 	SignalBus.relocate_173.connect(try_relocate)
 	
 	processTimer.timeout.connect(process_one)
-
 
 var nextPathPos := Vector3.ZERO
 func process_one():
@@ -49,19 +43,6 @@ func process_one():
 		GlobalPlayerVariables.debugInfo.blinking173 = players_blinking()
 		GlobalPlayerVariables.debugInfo.looking173 = !players_looking()
 		GlobalPlayerVariables.debugInfo.nearPlayer173 = nearPlayer
-
-
-func process_client():
-	var selfID: int = multiplayer.get_unique_id()
-	var onScreen: bool = $VisibleOnScreenNotifier3D.is_on_screen()
-	var blinking: bool = GlobalPlayerVariables.blinking
-	
-	for player in playersInRadius:
-		if player.get_multiplayer_authority() == multiplayer.get_unique_id():
-			send_to_server.rpc(selfID, onScreen, blinking)
-			return
-	
-	clear_state_of_player.rpc(multiplayer.get_unique_id())
 
 
 @rpc("any_peer", "call_local", "reliable")
@@ -79,12 +60,14 @@ func process_server():
 	
 	if GlobalPlayerVariables.debugInfo != null:
 		GlobalPlayerVariables.debugInfo.relocationTimer = relocateTimer.time_left
-		#print("Players combination: %s" % players_combination())
-		#print("Players looking: %s" % players_looking())
-		#print("Players blinking: %s" % players_blinking())
+		print("Players combination: %s" % players_combination())
+		print("Players looking: %s" % players_looking())
+		print("Players blinking: %s" % players_blinking())
 	
 	nearPlayer = true if playersInRadius.size() > 0 else false
-	if (players_blinking() or !players_looking() or players_combination() or view_obstructed()) and nearPlayer:
+	if (players_blinking() or !players_looking() or \
+		players_combination() or view_obstructed()) and nearPlayer:
+		
 		print("rying move")
 		try_kill_players()
 		
@@ -107,6 +90,19 @@ func process_server():
 		return
 	
 	stop_scraping.rpc()
+
+func process_client():
+	var selfID: int = multiplayer.get_unique_id()
+	var onScreen: bool = $VisibleOnScreenNotifier3D.is_on_screen()
+	var blinking: bool = GlobalPlayerVariables.blinking
+	
+	for player in playersInRadius:
+		if player.get_multiplayer_authority() == multiplayer.get_unique_id():
+			send_to_server.rpc(selfID, onScreen, blinking)
+			return
+	
+	clear_state_of_player.rpc(multiplayer.get_unique_id())
+
 
 
 #region // CONDITIONALS FOR THE SERVER
@@ -279,6 +275,8 @@ func return_peers_in_radius() -> Array[int]:
 @rpc("any_peer", "call_local", "reliable")
 func teleport_to_player(position: Vector3):
 	self.global_position = position
+	await get_tree().create_timer(1.0).timeout
+	enabled = true
 
 
 func _on_door_detection_area_body_entered(body: Node3D) -> void:

@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="ZoneRoomSet" load_steps=11 format=3 uid="uid://bhqx3qlj4hp8e"]
+
+[ext_resource type="PackedScene" uid="uid://c27fnwp1k4213" path="res://rooms/entrance_zone/EntBend001.tscn" id="1_l2vyb"]
+[ext_resource type="PackedScene" uid="uid://dasm70153x3ph" path="res://rooms/entrance_zone/EntEnd001.tscn" id="2_lyge4"]
+[ext_resource type="PackedScene" uid="uid://2m7c1q81nxo7" path="res://rooms/entrance_zone/Ent4Way001.tscn" id="3_mq1pf"]
+[ext_resource type="PackedScene" uid="uid://bhbhaindio14i" path="res://rooms/entrance_zone/EntHall001.tscn" id="4_vuhyj"]
+[ext_resource type="PackedScene" uid="uid://cipmn1xaonh7y" path="res://rooms/entrance_zone/Ent3Way001.tscn" id="5_i7dkd"]
+[ext_resource type="PackedScene" uid="uid://cqulx25h6s2au" path="res://rooms/entrance_zone/EntGateA.tscn" id="6_srf0b"]
+[ext_resource type="PackedScene" uid="uid://kpr4ocxg4x8d" path="res://rooms/entrance_zone/EntGateB.tscn" id="7_cw5e2"]
+[ext_resource type="PackedScene" uid="uid://dsicv4e5vbnmg" path="res://rooms/entrance_zone/EntCheckpointEntrance.tscn" id="8_okhwi"]
+[ext_resource type="PackedScene" uid="uid://bv2x1o14vua8t" path="res://rooms/entrance_zone/EntHallOffice001.tscn" id="9_0lkkx"]
+[ext_resource type="Script" uid="uid://b8s28cot8gih" path="res://levelgen/zone_room_set.gd" id="10_510a7"]
+
+[resource]
+script = ExtResource("10_510a7")
+zoneName = "Ent"
+necessaryEnds = Array[PackedScene]([ExtResource("6_srf0b"), ExtResource("7_cw5e2"), ExtResource("8_okhwi"), ExtResource("8_okhwi"), ExtResource("8_okhwi")])
+necessaryHalls = Array[PackedScene]([ExtResource("9_0lkkx")])
+necessaryThreeWays = Array[PackedScene]([])
+necessaryFourWays = Array[PackedScene]([])
+necessaryBends = Array[PackedScene]([])
+fillerEnds = Dictionary[PackedScene, int]({
+ExtResource("2_lyge4"): 1
+})
+fillerHalls = Dictionary[PackedScene, int]({
+ExtResource("4_vuhyj"): 1
+})
+fillerThreeWays = Dictionary[PackedScene, int]({
+ExtResource("5_i7dkd"): 1
+})
+fillerFourWays = Dictionary[PackedScene, int]({
+ExtResource("3_mq1pf"): 1
+})
+fillerBends = Dictionary[PackedScene, int]({
+ExtResource("1_l2vyb"): 1
+})
