@@ -169,7 +169,7 @@ flickerSounds = Array[AudioStream]([ExtResource("2_hxvnp"), ExtResource("3_a1pd1
 
 [node name="LightGlowSprite" type="Sprite3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0624244, 0)
-transparency = 0.26373
+transparency = 0.4
 cast_shadow = 0
 pixel_size = 0.004
 billboard = 1

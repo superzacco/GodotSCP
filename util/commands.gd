@@ -66,7 +66,9 @@ func spawn_item(itemString: String):
 func make_item(itemString: String, spawnPos: Vector3):
 	var itemToSpawn: PackedScene = ItemManager.items[itemString]
 	var spawnedItem: Item = itemToSpawn.instantiate()
+	spawnedItem.supplyString = ""
 	get_tree().root.add_child(spawnedItem)
+	SignalBus.reparent_item.emit(spawnedItem)
 	spawnedItem.global_position = spawnPos
 
 

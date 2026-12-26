@@ -25,9 +25,9 @@ enum ItemType {
 }
 
 @export_group("Map Setup")
-@export var otherSpawnPoints: Array[Marker3D]
-@export var onlyThisAmtCanExist: int = 0
-@export var onlyOneString: String
+@export var otherSpawnPoints: Array[Node3D]
+@export var maxWorldItemSupply: int = 0
+@export var supplyString: String
 @export var chanceToSpawn: float = 100
 
 var equipped: bool = false
@@ -35,29 +35,32 @@ var equipped: bool = false
 
 
 func _ready() -> void:
-	check_if_only_one()
-	setup_item()
+	_check_global_supply()
+	_setup_item()
 
 
 
-func check_if_only_one():
-	if onlyThisAmtCanExist <= 0:
+func _check_global_supply():
+	if !supplyString: return
+	var dict := ItemManager.limitedSupplyItems
+	
+	if !dict.has(supplyString): ItemManager.limitedSupplyItems[supplyString] = 1
+	elif dict[supplyString] == maxWorldItemSupply:
+		delete_item()
 		return
+	else: ItemManager.limitedSupplyItems[supplyString] += 1
 	
-	var amtSeen: int = 0
-	var array: Array[String] = ItemManager.certainAmtArray
-	
-	for str: String in array:
-		if str == onlyOneString:
-			amtSeen += 1
-	
-	if amtSeen >= onlyThisAmtCanExist:
-		delete_item.rpc(); return
-	
-	array.append(onlyOneString)
+	#for str: String in array:
+		#if str == supplyString:
+			#amtSeen += 1
+	#
+	#if amtSeen >= maxWorldItemSupply:
+		#delete_item.rpc(); return
+	#
+	#array.append(supplyString)
 
 
-func setup_item():
+func _setup_item():
 	if itemID != 0:
 		return
 	
@@ -88,6 +91,7 @@ func set_id(id: int):
 
 @rpc("authority", "call_local", "reliable")
 func delete_item():
+	ItemManager.remove_item_from_dict(self)
 	queue_free()
 
 

@@ -24,7 +24,7 @@ extends Node
 	"item485": load("res://entities/SCPs/485/485_item.tscn")
 }
 
-var certainAmtArray: Array[String] = []
+var limitedSupplyItems: Dictionary[String, int] = {}
 var itemDict: Dictionary[int, Item] = {}
 
 func add_item_to_dict(item: Item):

@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://cu6sq0r6wgfia"]
+
+[ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_12yed"]
+[ext_resource type="PackedScene" uid="uid://d0sxwjl1fjgj5" path="res://rooms/Models/BioHall001.glb" id="2_t7swy"]
+[ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="3_qdbfv"]
+[ext_resource type="PackedScene" uid="uid://rd0nm6gs0c5d" path="res://rooms/room_area.tscn" id="4_m6gwy"]
+[ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="5_jhgac"]
+
+[node name="BioHall001" type="Node3D"]
+script = ExtResource("1_12yed")
+
+[node name="BioHall001" parent="." instance=ExtResource("2_t7swy")]
+
+[node name="Points" type="Node3D" parent="."]
+
+[node name="point1" parent="Points" instance=ExtResource("3_qdbfv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, 7.5)
+
+[node name="point2" parent="Points" instance=ExtResource("3_qdbfv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.14512, -7.5)
+
+[node name="RoomArea" parent="." instance=ExtResource("4_m6gwy")]
+
+[node name="Light" parent="." instance=ExtResource("5_jhgac")]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 2.22036, 0.34131, 4)
+brightness = 0.75
+
+[node name="Light2" parent="." instance=ExtResource("5_jhgac")]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, 2.22036, 0.34131, -4)
+brightness = 0.75
+
+[node name="Light3" parent="." instance=ExtResource("5_jhgac")]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -2.21508, 0.34131, 4)
+brightness = 0.75
+
+[node name="Light4" parent="." instance=ExtResource("5_jhgac")]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, -2.21508, 0.34131, -4)
+brightness = 0.75
+
+[node name="Props" type="Node3D" parent="."]

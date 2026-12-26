@@ -64,6 +64,7 @@ class_name RoomLight
 
 
 func _ready() -> void:
+	sprite.transparency = 0.4
 	spotlight.light_energy = brightness
 	omnilight.light_energy = omniBrightness
 	

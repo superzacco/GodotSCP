@@ -18,8 +18,8 @@ inventoryName = "SCP-485"
 itemName = "item485"
 equippable = true
 functionItem = NodePath("485")
-onlyThisAmtCanExist = 1
-onlyOneString = "scp_485"
+maxWorldItemSupply = 1
+supplyString = "scp485"
 
 [node name="485" parent="." index="2" instance=ExtResource("2_xgiph")]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)

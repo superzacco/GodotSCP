@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://ber1caih0xeqn"]
+
+[ext_resource type="Texture2D" uid="uid://bkbfw3cqdymv3" path="res://rooms/Textures/cloth.jpg" id="1_8inkr"]
+[ext_resource type="Texture2D" uid="uid://d1k2hrlgcm2mx" path="res://rooms/Textures/normals/cloth.png" id="2_8inkr"]
+
+[resource]
+albedo_texture = ExtResource("1_8inkr")
+normal_enabled = true
+normal_scale = -1.0
+normal_texture = ExtResource("2_8inkr")
+texture_filter = 5

@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://cuqrl2w7xfb23"]
+[gd_scene load_steps=10 format=3 uid="uid://cuqrl2w7xfb23"]
 
 [ext_resource type="Script" uid="uid://dkow0rxwvx8b1" path="res://rooms/room.gd" id="1_rkwrc"]
 [ext_resource type="PackedScene" uid="uid://ywd465j3m17b" path="res://levelgen/roomconnectionpoint.tscn" id="2_oqvsy"]
@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://cqq74i0qqc0xt" path="res://rooms/Models/props/shelf02.glb" id="6_oqvsy"]
 [ext_resource type="PackedScene" uid="uid://dfpkrpoexgo65" path="res://entities/map/light.tscn" id="6_rkwrc"]
 [ext_resource type="PackedScene" uid="uid://f4sbj7ldsntb" path="res://rooms/Models/props/bench.glb" id="7_rkwrc"]
+[ext_resource type="PackedScene" uid="uid://c1vyvsa34747c" path="res://entities/items/cards/keycard00.tscn" id="8_rm72h"]
+[ext_resource type="PackedScene" uid="uid://c5odt8unglqcq" path="res://rooms/Models/props/trash_can.glb" id="8_xbm6k"]
 
 [node name="LConHall003" type="Node3D"]
 script = ExtResource("1_rkwrc")
@@ -87,6 +89,27 @@ transform = Transform3D(-3.49691e-08, 0, -0.8, 0, 0.8, 0, 0.8, 0, -3.49691e-08, 
 transform = Transform3D(-3.49691e-08, 0, -0.8, 0, 0.8, 0, 0.8, 0, -3.49691e-08, -2.33667, -0.865468, -1.79742)
 
 [node name="bench" parent="prop" instance=ExtResource("7_rkwrc")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -1.13858, -0.636767, -0.8)
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -1.13858, -0.636767, -0.4)
+
+[node name="trash_can" parent="prop" instance=ExtResource("8_xbm6k")]
+transform = Transform3D(-0.995963, 0, 0.0897634, 0, 1, 0, -0.0897634, 0, -0.995963, -1.14058, -0.790275, 1.27825)
 
 [node name="items" type="Node3D" parent="."]
+
+[node name="keycard00" parent="items" node_paths=PackedStringArray("otherSpawnPoints") instance=ExtResource("8_rm72h")]
+transform = Transform3D(0.5, 0, -0.866025, 0, 1, 0, 0.866025, 0, 0.5, -3.35493, 0.0164796, 5.30874)
+otherSpawnPoints = [NodePath("Marker3D"), NodePath("Marker3D2"), NodePath("Marker3D3"), NodePath("Marker3D4")]
+maxWorldItemSupply = 1
+supplyString = "lconhall3_keycard0"
+
+[node name="Marker3D" type="Marker3D" parent="items/keycard00"]
+transform = Transform3D(0.0878165, 0, -0.996137, 0, 1, 0, 0.996137, 0, 0.0878165, -0.7, -0.772545, 1.21244)
+
+[node name="Marker3D2" type="Marker3D" parent="items/keycard00"]
+transform = Transform3D(0.0878165, 0, -0.996137, 0, 1, 0, 0.996137, 0, 0.0878165, -4.29235, -0.379573, -0.551367)
+
+[node name="Marker3D3" type="Marker3D" parent="items/keycard00"]
+transform = Transform3D(0.0878165, 0, -0.996137, 0, 1, 0, 0.996137, 0, 0.0878165, -5.16671, 0.0696115, -2.54203)
+
+[node name="Marker3D4" type="Marker3D" parent="items/keycard00"]
+transform = Transform3D(0.0878165, 0, -0.996137, 0, 1, 0, 0.996137, 0, 0.0878165, -8.96461, -0.715378, -5.85594)

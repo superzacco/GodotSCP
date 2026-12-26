@@ -103,8 +103,8 @@ func _input(event: InputEvent) -> void:
 					println("missing <scp>", Commands.errorColor)
 				else:
 					Commands.summon(commandStringArray[1])
-			"test":
-				print(GlobalPlayerVariables.facilityManager.HConEntCheckpoints)
+			"itemsupplydict":
+				println("%s" % ItemManager.limitedSupplyItems)
 		
 		inputField.clear()
 	

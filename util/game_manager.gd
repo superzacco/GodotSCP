@@ -26,8 +26,7 @@ func make_seed():
 
 
 func _physics_process(delta: float) -> void:
-	if gameStarted:
-		gameTime += delta
+	if gameStarted: gameTime += delta
 
 
 func get_player_by_id(id: int) -> Player:
@@ -43,12 +42,24 @@ func quit_to_menu():
 	get_tree().change_scene_to_packed(mainMenu)
 
 
+func reset_round():
+	gameTime = 0.0
+	
+	ItemManager.itemDict.clear()
+	ItemManager.limitedSupplyItems.clear()
+	
+	GlobalPlayerVariables.nearbyRoomLights.clear()
+	GlobalPlayerVariables.godEnabled = false
+	GlobalPlayerVariables.immutableNonMenuOpen = false
+
+
 func clear_state():
 	GlobalPlayerVariables.blinkingEnabled = true
 	GlobalPlayerVariables.consoleOpen = false
 	GlobalPlayerVariables.lookingEnabled = true
 	GlobalPlayerVariables.roomCullingEnabled = true
 	GlobalPlayerVariables.immutableMenuOpen = false
+	GlobalPlayerVariables.immutableNonMenuOpen = false
 	
 	if GlobalPlayerVariables.noclipEnabled:
 		Commands.noclip()

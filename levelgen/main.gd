@@ -5,6 +5,10 @@ extends Node3D
 @export var navigationRegion: NavigationRegion3D
 
 
+func _enter_tree() -> void:
+	GameManager.clear_state()
+
+
 func _ready() -> void:
 	GameManager.map = facilityGenerator
 	for gen in generators:
@@ -17,8 +21,6 @@ func _ready() -> void:
 	for gen in generators:
 		gen.generate(GameManager.seed)
 	
-	# Must happen before level_generation_finished: FacilityManager looks
-	# for chamber096 / chamber106 in this list as soon as the signal fires.
 	for gen in generators:
 		for room in gen.finishedRooms:
 			if room != null:
